@@ -1,0 +1,19 @@
+modules:
+  jira:globalPage:
+    - key: nexustwin-hello-world-page
+      resource: main
+      resolver:
+        function: resolver
+      title: NexusTwin
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/hello-world/build
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/7a001f6e-5911-433e-899d-6a46c3e4293a
