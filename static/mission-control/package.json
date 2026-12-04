@@ -1,0 +1,41 @@
+{
+  "name": "nexustwin-mission-control",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@forge/bridge": "7.4.0",
+    "@xyflow/react": "13.0.3",
+    "lucide-react": "1.87.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "3.11.3",
+    "zod": "4.6.7",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "@types/react": "18.3.32",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "prosemirror-view": "1.42.3"
+  }
+}

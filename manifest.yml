@@ -10,7 +10,7 @@ modules:
       handler: index.handler
 resources:
   - key: main
-    path: static/hello-world/build
+    path: static/mission-control/build
 app:
   runtime:
     name: nodejs24.x
