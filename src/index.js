@@ -1,3 +1,4 @@
+import { registerJiraResolvers } from './resolvers/jira.js';
 import { registerScenarioResolvers } from './resolvers/scenarios.js';
 
 import Resolver from '@forge/resolver';
@@ -33,5 +34,6 @@ resolver.define('system:health', () => ({
 
 registerGraphResolvers(resolver);
 registerScenarioResolvers(resolver);
+registerJiraResolvers(resolver);
 
 export const handler = resolver.getDefinitions();

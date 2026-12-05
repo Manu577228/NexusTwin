@@ -548,3 +548,13 @@ button:disabled {
     grid-template-columns: 1fr;
   }
 }
+
+.scenario-controls input {
+  background: #111b2e;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  padding: 12px;
+  border-radius: 8px;
+  font: inherit;
+  max-width: 180px;
+}

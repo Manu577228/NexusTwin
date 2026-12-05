@@ -15,6 +15,9 @@ import GraphDashboard from
 import BlackSwanLab from
   '../features/blackswan/BlackSwanLab';
 
+import JiraIntelligence from
+  '../features/integrations/JiraIntelligence';
+
 export default function App() {
   const [page, setPage] = useState<PageId>('overview');
 
@@ -30,16 +33,13 @@ export default function App() {
         <GraphDashboard />
       ) : page === 'blackswan' ? (
         <BlackSwanLab />
+      ) : page === 'integrations' ? (
+        <JiraIntelligence />
       ) : (
         <section className="graph-panel">
-          <span className="eyebrow">
-            PLANNED MODULE
-          </span>
-
+          <span className="eyebrow">PLANNED MODULE</span>
           <h2>{current?.label}</h2>
-
           <p>This module is not implemented yet.</p>
-
           <button onClick={() => setPage('overview')}>
             Return to Mission Control
           </button>
