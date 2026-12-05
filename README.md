@@ -4,6 +4,8 @@
 <p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
 <p align="center"><a href="docs/DEMO.md">Judge walkthrough</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/ALGORITHMS.md">Algorithms</a> · <a href="docs/INSTALLATION.md">Installation</a> · <a href="docs/TESTING.md">Evidence</a></p>
 
+<p align="center"><a href="https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
+
 <p align="center"><sub><b>CONTENTS</b> &nbsp;01 <a href="#the-thesis">Thesis</a> · 02 <a href="#technology-stack">Stack</a> · 03 <a href="#installation">Install</a> · 04 <a href="#experience-in-90-seconds">90 seconds</a> · 05 <a href="#the-intelligence-loop">Loop</a> · 06 <a href="#algorithmic-engineering">Algorithms</a> · 07 <a href="#system-architecture">Architecture</a> · 08 <a href="#atlassian-rovo">Rovo</a> · 09 <a href="#security-and-evidence">Evidence</a> · 10 <a href="#repository-map">Map</a> · 11 <a href="#limitations-and-credits">Limits</a></sub></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-01.svg" width="100%" alt="Chapter 1: The thesis"></p>
