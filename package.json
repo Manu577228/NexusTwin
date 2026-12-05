@@ -4,17 +4,22 @@
   "main": "index.js",
   "license": "MIT",
   "private": true,
-  "devDependencies": {
-    "eslint": "^8.56.0",
-    "eslint-plugin-react-hooks": "^4.6.0"
-  },
   "dependencies": {
     "@forge/api": "^8.5.1",
+    "@forge/kvs": "^2.1.3",
     "@forge/resolver": "2.0.2"
   },
   "type": "module",
   "scripts": {
     "test": "node --test tests/unit/*.test.mjs",
     "lint": "forge lint"
+  },
+  "overrides": {
+    "@forge/manifest": {
+      "glob": {
+        ".": "14.0.6",
+        "minimatch": "11.0.10"
+      }
+    }
   }
 }

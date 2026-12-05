@@ -1,7 +1,20 @@
+import { registerContractResolvers } from './resolvers/contracts.js';
+import { registerDecisionResolvers } from './resolvers/decisions.js';
+import { registerRiskResolvers } from './resolvers/risk.js';
+import { registerIntelligenceResolvers } from './resolvers/intelligence.js';
 import { registerJiraResolvers } from './resolvers/jira.js';
 import { registerScenarioResolvers } from './resolvers/scenarios.js';
 
-import Resolver from '@forge/resolver';
+import ResolverModule from '@forge/resolver';
+
+const Resolver =
+    typeof ResolverModule === 'function'
+        ? ResolverModule
+        : ResolverModule.default;
+
+if (typeof Resolver !== 'function') {
+    throw new Error('Forge resolver initialization failed');
+}
 
 import {
     registerGraphResolvers
@@ -20,13 +33,13 @@ resolver.define('system:health', () => ({
 
     engines: {
         nexusGraph: 'available',
-        nexusState: 'planned',
+        nexusState: 'available',
         blackSwan: 'available',
         nexusCascade: 'available',
-        nexusSim: 'planned',
-        chronos: 'planned',
-        nexusOptimize: 'planned',
-        axiom: 'planned'
+        nexusSim: 'available',
+        chronos: 'available',
+        nexusOptimize: 'available',
+        axiom: 'available'
     },
 
     timestamp: new Date().toISOString()
@@ -35,5 +48,12 @@ resolver.define('system:health', () => ({
 registerGraphResolvers(resolver);
 registerScenarioResolvers(resolver);
 registerJiraResolvers(resolver);
+registerIntelligenceResolvers(resolver);
+registerRiskResolvers(resolver);
+registerDecisionResolvers(resolver);
+registerContractResolvers(resolver);
 
 export const handler = resolver.getDefinitions();
+
+export { analyzeOrganization }
+    from './integrations/rovo/NexusAgent.js';
