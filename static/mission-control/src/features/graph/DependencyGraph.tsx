@@ -12,7 +12,7 @@ import type {
   Node, Edge, NodeProps
 } from '@xyflow/react';
 
-import ELK from 'elkjs/lib/elk.bundled.js';
+
 
 import {
   Network, ArrowRight, ArrowDown, Box,
@@ -25,7 +25,7 @@ import type {
 
 import '@xyflow/react/dist/style.css';
 
-const elk = new ELK();
+
 
 const WIDTH = 240;
 const HEIGHT = 100;
@@ -149,6 +149,13 @@ export default function DependencyGraph({
 
     async function arrange() {
       try {
+        
+        const { default: ELK } = await import(
+          'elkjs/lib/elk.bundled.js'
+        );
+
+        const elk = new ELK();
+
         const result = await elk.layout({
           id: 'organization',
           layoutOptions: {
