@@ -149,7 +149,7 @@ export default function DependencyGraph({
 
     async function arrange() {
       try {
-        
+
         const { default: ELK } = await import(
           'elkjs/lib/elk.bundled.js'
         );
