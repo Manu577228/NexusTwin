@@ -179,3 +179,5 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
  .primary-button:not(:disabled):active { translate:none; }
  .metric:hover .metric-title svg,.workflow-card:hover svg,.primary-button:hover svg,.secondary-action:hover svg { transform:none; }
 }
+
+.studio-title {display:flex;align-items:center;justify-content:space-between;gap:16px}.studio-title > svg {color:var(--nx-accent);flex-shrink:0}.studio-tabs {display:flex;gap:8px;flex-wrap:wrap}.studio-tabs button {display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--nx-border);background:var(--nx-surface);color:var(--nx-text);border-radius:3px;cursor:pointer;font:600 11px var(--atlas-mono)}.studio-tabs button.active {background:var(--nx-accent);color:white;border-color:var(--nx-accent)}.studio-tabs button svg {transition:transform .3s var(--atlas-ease)}.studio-tabs button:hover svg {transform:rotate(-8deg) scale(1.1)}@media(prefers-reduced-motion:reduce){.studio-tabs button:hover svg{transform:none}}
