@@ -171,7 +171,7 @@ export default function AppShell({
           <div className="topbar-actions">
             <span className="environment-label">
               <span className="status-dot"/>
-              Forge workspace
+              Forge workspace · UI 03
             </span>
             <span className="keyboard-hint" title="Toggle sidebar">
               <Command size={13}/> B

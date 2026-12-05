@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { invoke } from '@forge/bridge';
+import { Activity, GitBranch, Workflow, ShieldCheck, ArrowRight } from 'lucide-react';
 
 import type { GraphNode, GraphSnapshot } from
   '../../types/graph';
@@ -76,8 +77,17 @@ interface IntelligenceResult {
   };
 }
 
-export default function IntelligenceStudio() {
-  const [projectKey, setProjectKey] = useState('');
+type Mode = 'simulation' | 'chronos' | 'optimization' | 'verification';
+const views = {
+  simulation: { title: 'Rehearse the impossible.', label: 'NEXUSSIM / SIMULATION STUDIO', description: 'Model disruption and estimate release outcomes under illustrative uncertainty.', icon: Activity },
+  chronos: { title: 'Compare alternate futures.', label: 'CHRONOS / COUNTERFACTUAL TIMELINES', description: 'Compare baseline, disrupted and recovered release timelines using the same experiment.', icon: GitBranch },
+  optimization: { title: 'Engineer the recovery.', label: 'NEXUSOPTIMIZE / RECOVERY OPTIMIZER', description: 'Search mitigation combinations under your effort budget and deadline constraints.', icon: Workflow },
+  verification: { title: 'Verify before you act.', label: 'AXIOM / CONSTRAINT VERIFICATION', description: 'Inspect modeled constraint compliance and rejected candidate evidence.', icon: ShieldCheck }
+} as const;
+export default function IntelligenceStudio({ mode, onNavigate }: { mode: Mode; onNavigate: (mode: Mode) => void }) {
+  const view = views[mode];
+  const Icon = view.icon;
+  const [projectKey, setProjectKey] = useState('DEMO');
   const [loadedProject, setLoadedProject] = useState('');
   const [nodes, setNodes] = useState<GraphNode[]>([]);
   const [selected, setSelected] = useState<string[]>([]);
@@ -94,6 +104,30 @@ export default function IntelligenceStudio() {
   const [result, setResult] =
     useState<IntelligenceResult | null>(null);
 
+  async function runDemo() {
+    setLoading(true);
+    setError('');
+    setResult(null);
+    try {
+      const snapshot = await getGraphSnapshot();
+      const id = snapshot.nodes.find(node => node.id === 'PAY-101')?.id ?? snapshot.nodes[0]?.id;
+      if (!id) throw new Error('Demo graph contains no components.');
+      setProjectKey('DEMO');
+      setLoadedProject('');
+      setNodes(snapshot.nodes);
+      setSelected([id]);
+      setDelay(8); setDeadline(15); setBudget(10); setProbability(90);
+      setStrict(false); setSaveExperiment(false);
+      const response = await invoke<IntelligenceResult>('intelligence:run', {
+        nodeIds: [id], delay: 8, deadline: 15, maxCost: 10,
+        minProbability: .9, requireWorstCase: false, saveDecision: false
+      });
+      setResult('body' in response ? response.body : response);
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : 'Demo experiment failed');
+    } finally { setLoading(false); }
+  }
+
   async function loadGraph() {
     setLoading(true);
     setError('');
@@ -102,7 +136,8 @@ export default function IntelligenceStudio() {
     setNodes([]);
 
     try {
-      const key = projectKey.trim().toUpperCase();
+      const requested = projectKey.trim().toUpperCase();
+      const key = requested === 'DEMO' ? '' : requested;
       let snapshot: GraphSnapshot;
 
       if (key) {
@@ -122,7 +157,9 @@ export default function IntelligenceStudio() {
       }
 
       setNodes(snapshot.nodes);
+      setSelected(snapshot.nodes.length ? [snapshot.nodes.find(node => node.id === 'PAY-101')?.id ?? snapshot.nodes[0].id] : []);
       setLoadedProject(key);
+      if (!snapshot.nodes.length) setError('The selected project contains no available components.');
     } catch (err: unknown) {
       setError(err instanceof Error
         ? err.message : 'Unable to load graph');
@@ -183,20 +220,15 @@ export default function IntelligenceStudio() {
     <div className="blackswan-page">
       <section className="overview-hero">
         <span className="eyebrow">
-          NEXUSSIM / CHRONOS / NEXUSOPTIMIZE / AXIOM
+          {view.label}
         </span>
-
-        <h1>Rehearse the impossible.</h1>
-
-        <p>
-          Model disruption, evaluate recovery strategies
-          and verify organizational constraints.
-        </p>
+        <div className="studio-title"><h1>{view.title}</h1><Icon size={38} strokeWidth={1.3}/></div>
+        <p>{view.description}</p>
 
         <div className="scenario-controls">
           <input
             aria-label="Jira project key"
-            placeholder="Empty = AtlasPay demo"
+            placeholder="DEMO or Jira project key"
             disabled={loading}
             value={projectKey}
             onChange={e => setProjectKey(e.target.value)}
@@ -207,14 +239,23 @@ export default function IntelligenceStudio() {
             disabled={loading}
             onClick={loadGraph}
           >
-            Load organizational graph
+            {loading ? "Working…" : "Load organizational graph"}
           </button>
+          <button className="secondary-action" disabled={loading} onClick={runDemo}>Run sample experiment <ArrowRight size={15}/></button>
         </div>
       </section>
 
+      <nav className="studio-tabs" aria-label="Experiment workspaces">
+        {(Object.keys(views) as Mode[]).map(id => {
+          const TabIcon = views[id].icon;
+          return <button key={id} className={mode === id ? 'active' : ''} aria-current={mode === id ? 'page' : undefined} onClick={() => onNavigate(id)}><TabIcon size={17}/>{views[id].label.split(' / ')[0]}</button>;
+        })}
+      </nav>
+      {!result && !loading && <section className="graph-panel"><Icon size={28}/><h3>{mode === 'chronos' ? 'No timeline calculated yet' : mode === 'optimization' ? 'No recovery search executed yet' : mode === 'verification' ? 'No verification evidence yet' : 'Start with an experiment'}</h3><p>Run the synthetic AtlasPay sample to see actual calculated evidence immediately, or configure a custom experiment below. No decision is saved by the sample.</p><button className="primary-button" onClick={runDemo}>Run sample experiment <ArrowRight size={15}/></button></section>}
+      {loading && <p role="status">Calculating or loading experiment evidence…</p>}
       {nodes.length > 0 && (
         <section className="graph-panel">
-          <h3>Configure disruption experiment</h3>
+          <h3>{mode === 'simulation' ? 'Configure disruption experiment' : 'Shared experiment configuration'}</h3>
 
           <p>
             Source: {loadedProject || 'Synthetic AtlasPay'}
@@ -364,7 +405,7 @@ export default function IntelligenceStudio() {
             ))}
           </div>
 
-          <section className="graph-panel">
+          {(mode === 'simulation' || mode === 'chronos') && <section className="graph-panel">
             <span className="eyebrow">CHRONOS</span>
             <h3>Counterfactual release timelines</h3>
 
@@ -382,7 +423,7 @@ export default function IntelligenceStudio() {
               </BarChart>
             </ResponsiveContainer>
 
-            <p>Violet: mean · Cyan: P90 · Units: days</p>
+            <p>Graphite: mean · Red: P90 · Units: days</p>
 
             {([
               ['Baseline', result.timelines.baseline],
@@ -398,11 +439,11 @@ export default function IntelligenceStudio() {
                 </strong>
               </div>
             ))}
-          </section>
+          </section>}
 
-          <section className="graph-panel">
+          {(mode === 'optimization' || mode === 'verification') && <section className="graph-panel">
             <span className="eyebrow">
-              NEXUSOPTIMIZE / AXIOM
+              {mode === 'optimization' ? 'NEXUSOPTIMIZE' : 'AXIOM'}
             </span>
 
             <h3>
@@ -434,7 +475,9 @@ export default function IntelligenceStudio() {
               </>
             )}
 
+            {mode === 'verification' && <div className="verification-banner">{result.optimization.best?.verification.verified ? 'Selected strategy satisfies the encoded constraints.' : 'No verified strategy was selected.'}</div>}
             <h3>Rejected strategy evidence</h3>
+            {result.optimization.counterexamples.length === 0 && <p>No rejected candidates were recorded before selection.</p>}
 
             {result.optimization.counterexamples.map(
               (candidate, index) => (
@@ -465,7 +508,7 @@ export default function IntelligenceStudio() {
               task durations, uncertainty and mitigation costs,
               not calibrated historical forecasts.
             </small>
-          </section>
+          </section>}
         </>
       )}
     </div>

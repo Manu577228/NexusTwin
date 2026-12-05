@@ -52,12 +52,8 @@ export default function App() {
     item => item.id === page
   );
 
-  const intelligencePages: PageId[] = [
-    'simulation',
-    'chronos',
-    'optimization',
-    'verification'
-  ];
+  const isIntelligence = page === 'simulation' || page === 'chronos' ||
+    page === 'optimization' || page === 'verification';
 
   return (
     <AppShell page={page} onNavigate={setPage}>
@@ -82,8 +78,8 @@ export default function App() {
           <AgentCenter />
         ) : page === 'contracts' ? (
           <ContractStudio />
-        ) : intelligencePages.includes(page) ? (
-          <IntelligenceStudio />
+        ) : isIntelligence ? (
+          <IntelligenceStudio mode={page} onNavigate={setPage} />
         ) : (
           <section className="graph-panel">
             <span className="eyebrow">PLANNED MODULE</span>
