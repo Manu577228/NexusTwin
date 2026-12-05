@@ -1,1 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430"><rect width="1200" height="430" fill="#111111"/><path d="M36 36H1164V394H36Z" fill="none" stroke="#575757"/><path d="M48 83H1152M48 346H1152" stroke="#575757"/><text x="64" y="65" fill="#efefef" font-family="monospace" font-size="16" letter-spacing="4">NEXUSTWIN / ENGINEERING DOSSIER</text><text x="1138" y="65" text-anchor="end" fill="#ec5353" font-family="monospace" font-size="16">VOL. 01 · 2026</text><text x="64" y="200" fill="#faf9f5" font-family="Georgia,serif" font-size="100" letter-spacing="-5">NexusTwin.</text><text x="70" y="246" fill="#dddddd" font-family="sans-serif" font-size="24">Organizational resilience intelligence</text><text x="70" y="302" fill="#f66" font-family="Georgia,serif" font-style="italic" font-size="29">Break the simulation. Not the organization.</text><g stroke="#e05252" stroke-width="2" fill="none"><path d="M865 135L970 215L1085 144M970 215L1090 280M865 135L860 292L970 215"/><circle cx="970" cy="215" r="57" stroke="#555"/><circle cx="970" cy="215" r="82" stroke="#333"/></g><g fill="#111" stroke="#f5f5f5" stroke-width="2"><circle cx="865" cy="135" r="12"/><circle cx="1085" cy="144" r="12"/><circle cx="860" cy="292" r="12"/><circle cx="1090" cy="280" r="12"/><circle cx="970" cy="215" r="18" fill="#e05252" stroke="#e05252"/></g><text x="68" y="375" font-family="monospace" font-size="14" fill="#eee" letter-spacing="2">OBSERVE / DISRUPT / SIMULATE / VERIFY / APPROVE</text><text x="1138" y="375" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#eee">Manu Bharadwaj</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d"><title id="t">NexusTwin — Break the simulation. Not the organization.</title><desc id="d">Editorial cover: a seven-node directed dependency graph with a crimson disruption path from PAY-101 to five downstream nodes; an upstream gateway node stays gray.</desc>
+<defs><marker id="nx-ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#B91F2C"/></marker><marker id="nx-ar-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#777777"/></marker></defs>
+<rect width="1200" height="560" fill="#F5F3ED"/>
+<line x1="0" y1="0" x2="0" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="100" y1="0" x2="100" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="200" y1="0" x2="200" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="300" y1="0" x2="300" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="400" y1="0" x2="400" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="500" y1="0" x2="500" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="600" y1="0" x2="600" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="700" y1="0" x2="700" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="800" y1="0" x2="800" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="900" y1="0" x2="900" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1000" y1="0" x2="1000" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1100" y1="0" x2="1100" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="1200" y1="0" x2="1200" y2="560" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="0" y1="0" x2="1200" y2="0" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="0" y1="100" x2="1200" y2="100" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="0" y1="300" x2="1200" y2="300" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="0" y1="400" x2="1200" y2="400" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<line x1="0" y1="500" x2="1200" y2="500" stroke="#101010" stroke-opacity="0.07" stroke-width="1"/>
+<rect x="0" y="0" width="1200" height="14" fill="#101010"/><rect x="0" y="0" width="120" height="14" fill="#B91F2C"/>
+<text x="48" y="58" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" letter-spacing="2.4" fill="#323232">NEXUS / COVER / FIG. 00</text>
+<text x="1152" y="58" text-anchor="end" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" letter-spacing="2.4" fill="#323232">ATLASSIAN FORGE · CODEGEIST 2026</text>
+<line x1="48" y1="74" x2="1152" y2="74" stroke="#101010" stroke-width="1.5"/>
+<text x="44" y="236" font-family="'Bodoni Moda','Playfair Display',Georgia,'Times New Roman',serif" font-size="104" font-weight="700" letter-spacing="-2" fill="#101010">Nexus</text>
+<text x="44" y="336" font-family="'Bodoni Moda','Playfair Display',Georgia,'Times New Roman',serif" font-size="104" font-style="italic" font-weight="400" letter-spacing="-2" fill="#B91F2C">Twin</text>
+<line x1="48" y1="372" x2="108" y2="372" stroke="#B91F2C" stroke-width="4"/>
+<text x="48" y="408" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3.2" fill="#101010">ORGANIZATIONAL RESILIENCE</text>
+<text x="48" y="434" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3.2" fill="#101010">INTELLIGENCE</text>
+<text x="48" y="478" font-family="'Bodoni Moda','Playfair Display',Georgia,'Times New Roman',serif" font-size="22" font-style="italic" fill="#323232">Break the simulation. Not the organization.</text>
+<text x="620" y="120" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="11" letter-spacing="2" fill="#777777">FIG. 00 — SCHEMATIC DEPENDENCY TOPOLOGY (ILLUSTRATIVE)</text>
+<line x1="620" y1="132" x2="1152" y2="132" stroke="#323232" stroke-width="1"/>
+<line x1="668.0" y1="300.0" x2="750.0" y2="300.0" stroke="#777777" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#nx-ar-gray)"/>
+<line x1="784.7" y1="289.6" x2="873.7" y2="226.6" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<line x1="784.7" y1="310.4" x2="873.7" y2="373.4" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<line x1="908.0" y1="215.0" x2="990.0" y2="215.0" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<line x1="900.4" y1="229.7" x2="998.5" y2="368.7" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<line x1="900.4" y1="370.3" x2="998.5" y2="231.3" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<line x1="908.0" y1="385.0" x2="990.0" y2="385.0" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<line x1="1024.2" y1="226.0" x2="1104.2" y2="287.8" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<line x1="1024.2" y1="374.0" x2="1104.2" y2="312.2" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/>
+<circle cx="650" cy="300" r="15" fill="#F5F3ED" stroke="#777777" stroke-width="2"/>
+<text x="650" y="345" text-anchor="middle" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" font-weight="700" fill="#777777">GW</text>
+<circle cx="770" cy="300" r="19" fill="#B91F2C" stroke="#101010" stroke-width="2"/><circle cx="770" cy="300" r="29" fill="none" stroke="#E1262F" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="770" y="351" text-anchor="middle" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" font-weight="700" fill="#101010">PAY-101</text>
+<circle cx="890" cy="215" r="15" fill="#FAF9F6" stroke="#B91F2C" stroke-width="2.4"/>
+<text x="890" y="186" text-anchor="middle" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" font-weight="700" fill="#101010">A</text>
+<circle cx="890" cy="385" r="15" fill="#FAF9F6" stroke="#B91F2C" stroke-width="2.4"/>
+<text x="890" y="430" text-anchor="middle" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" font-weight="700" fill="#101010">B</text>
+<circle cx="1010" cy="215" r="15" fill="#FAF9F6" stroke="#B91F2C" stroke-width="2.4"/>
+<text x="1010" y="186" text-anchor="middle" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" font-weight="700" fill="#101010">C</text>
+<circle cx="1010" cy="385" r="15" fill="#FAF9F6" stroke="#B91F2C" stroke-width="2.4"/>
+<text x="1010" y="430" text-anchor="middle" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" font-weight="700" fill="#101010">D</text>
+<circle cx="1120" cy="300" r="15" fill="#FAF9F6" stroke="#B91F2C" stroke-width="2.4"/>
+<text x="1120" y="271" text-anchor="middle" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="12" font-weight="700" fill="#101010">E</text>
+<line x1="620" y1="456" x2="1152" y2="456" stroke="#323232" stroke-width="1"/>
+<line x1="620" y1="480" x2="660" y2="480" stroke="#B91F2C" stroke-width="2.4" marker-end="url(#nx-ar-red)"/><text x="672" y="484" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="11" fill="#323232">modeled reachability</text>
+<line x1="860" y1="480" x2="900" y2="480" stroke="#777777" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#nx-ar-gray)"/><text x="912" y="484" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="11" fill="#323232">unaffected upstream</text>
+<text x="620" y="510" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="11" fill="#777777">arrows: prerequisite → dependent · not a failure prediction</text>
+<line x1="48" y1="520" x2="1152" y2="520" stroke="#101010" stroke-width="1.5"/>
+<text x="48" y="544" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="11" letter-spacing="2" fill="#323232">MANU BHARADWAJ</text>
+<text x="1152" y="544" text-anchor="end" font-family="'IBM Plex Mono','JetBrains Mono','Courier New',monospace" font-size="11" letter-spacing="2" fill="#323232">BFS · KAHN · MONTE CARLO · BOUNDED SEARCH</text>
+</svg>
