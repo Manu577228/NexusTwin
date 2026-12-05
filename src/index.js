@@ -1,3 +1,4 @@
+import { registerIntelligenceResolvers } from './resolvers/intelligence.js';
 import { registerJiraResolvers } from './resolvers/jira.js';
 import { registerScenarioResolvers } from './resolvers/scenarios.js';
 
@@ -20,13 +21,13 @@ resolver.define('system:health', () => ({
 
     engines: {
         nexusGraph: 'available',
-        nexusState: 'planned',
+        nexusState: 'available',
         blackSwan: 'available',
         nexusCascade: 'available',
-        nexusSim: 'planned',
-        chronos: 'planned',
-        nexusOptimize: 'planned',
-        axiom: 'planned'
+        nexusSim: 'available',
+        chronos: 'available',
+        nexusOptimize: 'available',
+        axiom: 'available'
     },
 
     timestamp: new Date().toISOString()
@@ -35,5 +36,6 @@ resolver.define('system:health', () => ({
 registerGraphResolvers(resolver);
 registerScenarioResolvers(resolver);
 registerJiraResolvers(resolver);
+registerIntelligenceResolvers(resolver);
 
 export const handler = resolver.getDefinitions();

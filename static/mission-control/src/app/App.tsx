@@ -18,12 +18,22 @@ import BlackSwanLab from
 import JiraIntelligence from
   '../features/integrations/JiraIntelligence';
 
+import IntelligenceStudio from
+  '../features/intelligence/IntelligenceStudio';
+
 export default function App() {
   const [page, setPage] = useState<PageId>('overview');
 
   const current = navigation.find(
     item => item.id === page
   );
+
+  const intelligencePages: PageId[] = [
+    'simulation',
+    'chronos',
+    'optimization',
+    'verification'
+  ];
 
   return (
     <AppShell page={page} onNavigate={setPage}>
@@ -35,6 +45,8 @@ export default function App() {
         <BlackSwanLab />
       ) : page === 'integrations' ? (
         <JiraIntelligence />
+      ) : intelligencePages.includes(page) ? (
+        <IntelligenceStudio />
       ) : (
         <section className="graph-panel">
           <span className="eyebrow">PLANNED MODULE</span>
