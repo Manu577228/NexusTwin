@@ -264,7 +264,7 @@ export default function DependencyGraph({
           edge.target === impact?.source.id
         );
 
-      const color = active ? '#fb7185' : '#64748b';
+      const color = active ? '#a82024' : '#5b5954';
 
       return {
         id: `${index}-${edge.source}-${edge.target}`,
@@ -282,7 +282,7 @@ export default function DependencyGraph({
         },
         style: {
           stroke: color,
-          strokeWidth: active ? 2.8 : 1.8,
+          strokeWidth: active ? 3 : 2.2,
           opacity: impact && !active ? 0.55 : 1
         }
       };
@@ -351,13 +351,13 @@ export default function DependencyGraph({
             nodesConnectable={false}
             nodesDraggable={false}
             elementsSelectable={true}
-            forceColorMode="dark"
+            forceColorMode="light"
           >
             <Background
               variant={BackgroundVariant.Dots}
               gap={24}
               size={1}
-              color="#293247"
+              color="#bcb8ac"
             />
 
             <Controls showInteractive={false}/>
@@ -366,10 +366,10 @@ export default function DependencyGraph({
               pannable
               zoomable
               nodeColor={node =>
-                node.id === impact?.source.id ? '#fb7185' :
-                affected.has(node.id) ? '#f59e0b' : '#818cf8'
+                node.id === impact?.source.id ? '#a82024' :
+                affected.has(node.id) ? '#8d5350' : '#595959'
               }
-              maskColor="#050711aa"
+              maskColor="#e7e4dbaa"
             />
           </ReactFlow>
         )}

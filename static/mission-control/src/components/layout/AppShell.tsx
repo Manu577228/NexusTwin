@@ -6,7 +6,7 @@ import {
   Activity, GitBranch, Workflow, ShieldCheck,
   FileCode2, Sparkles, Zap, History, Plug,
   Settings, PanelLeftClose, PanelLeftOpen,
-  ChevronRight, Command
+  ChevronRight, Command, BookOpen
 } from 'lucide-react';
 
 export type PageId =
@@ -89,7 +89,7 @@ export default function AppShell({
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />
-              <circle cx="30" cy="10" r="3" fill="#22d3ee"/>
+              <circle cx="30" cy="10" r="3" fill="#e85454"/>
             </svg>
           </div>
 
@@ -137,7 +137,7 @@ export default function AppShell({
                     }`}
                     onClick={() => onNavigate(item.id)}
                   >
-                    <Icon size={17} strokeWidth={1.8}/>
+                    <span className="nav-symbol" aria-hidden="true"><Icon size={19} strokeWidth={1.65}/></span>
                     <span className="nav-label">
                       {item.label}
                     </span>
@@ -165,6 +165,7 @@ export default function AppShell({
             <span>NexusTwin</span>
             <ChevronRight size={14}/>
             <strong>{current?.label}</strong>
+            <span className="chapter-index" aria-hidden="true">/ {String(navigation.findIndex(item => item.id === page) + 1).padStart(2, '0')}</span>
           </div>
 
           <div className="topbar-actions">
@@ -178,7 +179,8 @@ export default function AppShell({
           </div>
         </header>
 
-        <main className="page-content">
+        <main className="page-content" data-page={page}>
+          <div className="atlas-kicker" aria-hidden="true"><BookOpen size={14}/> FIELD GUIDE <span>·</span> ORGANIZATIONAL RESILIENCE</div>
           {children}
         </main>
       </div>
