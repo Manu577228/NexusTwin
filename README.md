@@ -35,12 +35,20 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 <p align="center"><img src="docs/assets/dossier/sec-03.svg" width="100%" alt="Chapter 3: Installation"></p>
 ## Installation
 
+**[Install NexusTwin for Jira](https://developer.atlassian.com/console/install/7a001f6e-5911-433e-899d-6a46c3e4293a?signature=AYABeF7vuN5bEKub%2Fo1gAES5Ej4AAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucB5tAoKXR7lS1BaLU7NxWs4gAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDEis4bfirsdO5u07yQIBEIA7FPMUbDA9qXdPtGJAfQjgIJSEHy%2BpYg2s4FWEvpSPpFeLc0K8yojX5zZWp6hatShJMaDgNTEhF08ic1gAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgGe8Mm1vDb%2BI6RqKMF5ZjQnAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM8Z%2BU%2FBemQ6dxSTxLAgEQgDtQ7miCYY%2BB5W6aQfO%2BWhs5FUcL3tNwSPXYoNZCx2IulIZGKlIY78vDhQ3rLmWApMR0Sp6mJ2yhY1BOMwAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEATKslLA5BihAmZeKanS8WcYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAxyg4UEYC3umQfQSmECARCAO1MMBT%2BDjSGv9V%2F2uFom8H%2BXhWmcBimQchiNIwWWqWkDvfIWbvnwYfFfLBqsPdQBZfGh2n46QWc8Bn8pAgAAAAAMAAAQAAAAAAAAAAAAAAAAACLSBnFB7X41OKRUM%2B%2B0z3f%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKfT05S9RQDwJr5VAH2CVao7kTJy5IFF821eYO5dX9xSnY%2BhGYlugm%2FMEmJLRzHNSfK%2B4NLVPyYqzifaCA71HXaTMk%3D&product=jira)** — production distribution link (site administrator authorization required).
+
+[Privacy policy](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/privacy.html) · [Terms of service](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/terms.html)
+
+The owner confirmed production deployment on 5 December 2026 at 18:57 UTC. Independent installation has not yet been verified. Start with DEMO or an authorized Jira project key.
+
+### Developer setup
+
 Use an authorized Atlassian development site and a compatible Forge CLI. See [the complete guide](docs/INSTALLATION.md).
 
 ```sh
 git clone https://github.com/Manu577228/NexusTwin.git
 cd NexusTwin
-git checkout develop
+git checkout main
 npm ci
 cd static/mission-control
 npm ci --include=dev
@@ -117,7 +125,7 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 <p align="center"><img src="docs/assets/dossier/sec-08.svg" width="100%" alt="Chapter 8: Atlassian Rovo"></p>
 ## Atlassian Rovo
 
-NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action reads graph context and returns calculated structural risk and scenario evidence. It must distinguish DEMO from live project data, disclose incomplete coverage and never approve or execute recovery. Live agent acceptance remains a release check.
+NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action reads graph context and returns calculated structural risk and scenario evidence. It must distinguish DEMO from live project data, disclose incomplete coverage and never approve or execute recovery. The owner confirmed native Rovo operation in the development demo site; independent production acceptance remains unverified.
 
 <p align="center"><img src="docs/assets/dossier/sec-09.svg" width="100%" alt="Chapter 9: Security and evidence"></p>
 ## Security and evidence
@@ -129,7 +137,10 @@ NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action
 | Active frontend npm audit | 0 reported at the previous checkpoint |
 | Forge lint | No issues |
 | Development deployment | v4.7.0; eligible for Runs on Atlassian per CLI |
-| Live Jira writes / Rovo / external install | Not independently verified |
+| Live Jira read and simulation | Owner confirmed: FAC (100 loaded items, 5,050 scenarios); NEXUS (4 items, 2 blocking links, 10 scenarios, 100% maximum reach) |
+| Decision persistence | Owner confirmed saved live simulation decision |
+| Production deployment | Owner confirmed 5 December 2026, 18:57 UTC |
+| Live Jira writes / external install | Not independently verified |
 
 [Security model](docs/SECURITY.md) · [Testing and reproduction](docs/TESTING.md)
 
