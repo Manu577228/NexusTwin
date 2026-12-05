@@ -33,6 +33,10 @@ const RiskIntelligence = lazy(() =>
   import('../features/risk/RiskIntelligence')
 );
 
+const DecisionCenter = lazy(() =>
+  import('../features/decisions/DecisionCenter')
+);
+
 export default function App() {
   const [page, setPage] = useState<PageId>('overview');
 
@@ -64,6 +68,8 @@ export default function App() {
           <JiraIntelligence />
         ) : page === 'risk' ? (
           <RiskIntelligence />
+        ) : page === 'execution' || page === 'history' ? (
+          <DecisionCenter />
         ) : intelligencePages.includes(page) ? (
           <IntelligenceStudio />
         ) : (

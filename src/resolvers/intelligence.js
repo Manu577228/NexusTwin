@@ -1,3 +1,6 @@
+import { createDecisionRecord } from '../core/execution/DecisionRecord.js';
+import { saveDecision } from '../storage/DecisionRepository.js';
+
 import {
     createAtlasPayGraph
 } from '../core/scenarios/atlaspay.js';
@@ -23,7 +26,7 @@ import {
 } from '../core/simulation/Chronos.js';
 
 export function registerIntelligenceResolvers(resolver) {
-    resolver.define('intelligence:run', async ({ payload }) => {
+    resolver.define('intelligence:run', async ({ payload, context }) => {
         const {
             nodeIds,
             delay = 8,
@@ -94,7 +97,31 @@ export function registerIntelligenceResolvers(resolver) {
             iterations: 500
         });
 
+        let decisionId = null;
+
+        if (
+            optimization.feasible &&
+            payload?.saveDecision === true
+        ) {
+            const record = createDecisionRecord({
+                owner: context.accountId,
+                projectKey,
+                snapshot,
+                optimization,
+                constraints: {
+                    maxCost,
+                    deadline,
+                    minProbability,
+                    requireWorstCase
+                }
+            });
+
+            await saveDecision(record);
+            decisionId = record.id;
+        }
+
         return {
+            decisionId,
             snapshot,
             optimization,
             timelines,

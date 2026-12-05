@@ -1,3 +1,4 @@
+import { registerDecisionResolvers } from './resolvers/decisions.js';
 import { registerRiskResolvers } from './resolvers/risk.js';
 import { registerIntelligenceResolvers } from './resolvers/intelligence.js';
 import { registerJiraResolvers } from './resolvers/jira.js';
@@ -39,5 +40,6 @@ registerScenarioResolvers(resolver);
 registerJiraResolvers(resolver);
 registerIntelligenceResolvers(resolver);
 registerRiskResolvers(resolver);
+registerDecisionResolvers(resolver);
 
 export const handler = resolver.getDefinitions();

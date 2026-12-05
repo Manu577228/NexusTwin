@@ -677,3 +677,89 @@ button:disabled {
     grid-template-columns: 1fr;
   }
 }
+
+.decision-page {
+  display: grid;
+  gap: 24px;
+}
+
+.decision-workspace {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 2fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.graph-panel .decision-item {
+  display: grid;
+  gap: 8px;
+  text-align: left;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 16px;
+  background: #0a1222;
+  border-color: #26344a;
+}
+
+.graph-panel .decision-item.selected {
+  border-color: #8b5cf6;
+  background: linear-gradient(120deg, #201b3e, #111b2e);
+}
+
+.decision-item small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.decision-status {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #67e8f9;
+}
+
+.decision-empty {
+  display: grid;
+  place-content: center;
+  min-height: 280px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.verification-banner {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid #166534;
+  border-radius: 10px;
+  background: #052e1644;
+  color: #6ee7b7;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.approval-panel {
+  padding: 20px;
+  margin-top: 24px;
+  border: 1px solid #92400e;
+  background: #451a0a22;
+  border-radius: 12px;
+}
+
+.approval-panel label:not(.studio-check) {
+  display: grid;
+  gap: 10px;
+}
+
+.approval-panel input:not([type="checkbox"]) {
+  border: 1px solid #475569;
+  padding: 12px;
+  background: #080d1a;
+  color: #e2e8f0;
+  border-radius: 8px;
+}
+
+@media (max-width: 1000px) {
+  .decision-workspace {
+    grid-template-columns: 1fr;
+  }
+}

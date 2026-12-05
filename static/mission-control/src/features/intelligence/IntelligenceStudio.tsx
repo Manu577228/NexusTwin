@@ -42,6 +42,7 @@ interface Violation {
 }
 
 interface IntelligenceResult {
+  decisionId: string | null;
   snapshot: {
     snapshotId: string;
     source: string;
@@ -86,6 +87,7 @@ export default function IntelligenceStudio() {
   const [budget, setBudget] = useState(10);
   const [probability, setProbability] = useState(90);
   const [strict, setStrict] = useState(false);
+  const [saveExperiment, setSaveExperiment] = useState(false);
 
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -144,6 +146,7 @@ export default function IntelligenceStudio() {
           maxCost: budget,
           minProbability: probability / 100,
           requireWorstCase: strict,
+          saveDecision: saveExperiment,
           projectKey: loadedProject || undefined
         }
       );
@@ -289,6 +292,16 @@ export default function IntelligenceStudio() {
             Require bounded worst-case deadline compliance
           </label>
 
+          <label className="studio-check">
+            <input
+              type="checkbox"
+              checked={saveExperiment}
+              disabled={loading}
+              onChange={e => setSaveExperiment(e.target.checked)}
+            />
+            Save verified strategy to Decision History
+          </label>
+
           <button
             className="primary-button"
             disabled={loading || selected.length === 0}
@@ -308,6 +321,12 @@ export default function IntelligenceStudio() {
           <section className="graph-panel">
             <span className="eyebrow">NEXUSSTATE</span>
             <h3>Experiment provenance</h3>
+
+            {result.decisionId && (
+              <div className="verification-banner">
+                Decision saved: {result.decisionId}
+              </div>
+            )}
 
             <p>Source: {result.snapshot.source}</p>
 
