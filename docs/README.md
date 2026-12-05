@@ -1,5 +1,9 @@
-# NexusTwin / intelligence dossier
+# NexusTwin / documentation index
 
-[Home](../README.md) · [Architecture](ARCHITECTURE.md) · [Algorithms](ALGORITHMS.md) · [Installation](INSTALLATION.md) · [Demo](DEMO.md) · [Security](SECURITY.md) · [Testing](TESTING.md) · [Limitations](LIMITATIONS.md)
+[Architecture atlas](ATLAS.md) · [Architecture](ARCHITECTURE.md) · [Algorithms](ALGORITHMS.md) · [Visual system](VISUAL_SYSTEM.md)
 
-Visual system: graphite and ivory, signal-red directional marks, serif chapter titles, monospace technical labels and italic field notes. SVG plates use system font fallbacks; GIF labels are rasterized. All figures are original schematics, not live UI captures.
+[Installation](INSTALLATION.md) · [Quickstart](QUICKSTART.md) · [Product guide](PRODUCT_GUIDE.md) · [Troubleshooting](TROUBLESHOOTING.md)
+
+[Live Jira](JIRA_INTEGRATION.md) · [Rovo](ROVO.md) · [Security](SECURITY.md) · [Limitations](LIMITATIONS.md)
+
+[Testing](TESTING.md) · [Release evidence](RELEASE.md) · [Demo](DEMO.md) · [Atlas validation](ATLAS_VALIDATION.md)

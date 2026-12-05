@@ -65,6 +65,8 @@ The existing app registration belongs to its owner. Other developers need author
 <p align="center"><img src="docs/assets/dossier/sec-04.svg" width="100%" alt="Chapter 4: Experience in 90 seconds"></p>
 ## Experience in 90 seconds
 
+[Quickstart](docs/QUICKSTART.md) · [Product guide](docs/PRODUCT_GUIDE.md) · [Troubleshooting field manual](docs/TROUBLESHOOTING.md)
+
 Open NexusTwin in Jira. Start with synthetic AtlasPay: seven components, nine dependencies. Select Payment API and inspect five downstream components. Explore BlackSwan, then simulate a delay and evaluate recovery effort against a deadline. Review rejected candidates and save a feasible decision. Use live Jira only with an authorized project; synthetic decisions cannot create live recovery tasks.
 
 [Detailed demo script](docs/DEMO.md)
@@ -116,6 +118,12 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 <p align="center"><img src="docs/assets/dossier/sec-07.svg" width="100%" alt="Chapter 7: System architecture"></p>
 ## System architecture
 
+[**Explore the twelve-plate architectural atlas →**](docs/ATLAS.md)
+
+![System context](docs/assets/atlas/01-context.svg)
+
+[Visual system](docs/VISUAL_SYSTEM.md)
+
 ![Jira ingestion, twin, simulation, verification and human approval](docs/assets/dossier/architecture.gif)
 
 *Illustrated execution trace, not a screen recording.*
@@ -125,10 +133,16 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 <p align="center"><img src="docs/assets/dossier/sec-08.svg" width="100%" alt="Chapter 8: Atlassian Rovo"></p>
 ## Atlassian Rovo
 
+![Native Rovo](docs/assets/atlas/09-rovo.svg)
+
+[Agent guide](docs/ROVO.md) · [Live Jira evidence](docs/JIRA_INTEGRATION.md)
+
 NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action reads graph context and returns calculated structural risk and scenario evidence. It must distinguish DEMO from live project data, disclose incomplete coverage and never approve or execute recovery. The owner confirmed native Rovo operation in the development demo site; independent production acceptance remains unverified.
 
 <p align="center"><img src="docs/assets/dossier/sec-09.svg" width="100%" alt="Chapter 9: Security and evidence"></p>
 ## Security and evidence
+
+[Release evidence register](docs/RELEASE.md) · [Documentation index](docs/README.md)
 
 | Check | Recorded result |
 | --- | --- |
