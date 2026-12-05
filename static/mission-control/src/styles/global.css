@@ -631,3 +631,49 @@ button:disabled {
 .counterexample p {
   color: #fca5a5;
 }
+
+.graph-panel .risk-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 2fr 65px;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  background: #0c1323;
+  border: 1px solid #243149;
+  margin-bottom: 10px;
+  padding: 16px;
+}
+
+.graph-panel .risk-selected {
+  border-color: #8b5cf6;
+}
+
+.risk-row small {
+  display: block;
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+.risk-track {
+  height: 8px;
+  border-radius: 8px;
+  background: #243149;
+  overflow: hidden;
+}
+
+.risk-fill {
+  height: 100%;
+  background: #22c55e;
+  border-radius: 8px;
+}
+
+.risk-fill.critical { background: #ef4444; }
+.risk-fill.high { background: #f97316; }
+.risk-fill.medium { background: #eab308; }
+
+@media (max-width: 600px) {
+  .graph-panel .risk-row {
+    grid-template-columns: 1fr;
+  }
+}

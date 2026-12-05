@@ -1,4 +1,8 @@
-import { useState } from 'react';
+import {
+  lazy,
+  Suspense,
+  useState
+} from 'react';
 
 import AppShell, { navigation } from
   '../components/layout/AppShell';
@@ -9,17 +13,25 @@ import type { PageId } from
 import Overview from
   '../features/dashboard/Overview';
 
-import GraphDashboard from
-  '../features/graph/GraphDashboard';
+const GraphDashboard = lazy(() =>
+  import('../features/graph/GraphDashboard')
+);
 
-import BlackSwanLab from
-  '../features/blackswan/BlackSwanLab';
+const BlackSwanLab = lazy(() =>
+  import('../features/blackswan/BlackSwanLab')
+);
 
-import JiraIntelligence from
-  '../features/integrations/JiraIntelligence';
+const JiraIntelligence = lazy(() =>
+  import('../features/integrations/JiraIntelligence')
+);
 
-import IntelligenceStudio from
-  '../features/intelligence/IntelligenceStudio';
+const IntelligenceStudio = lazy(() =>
+  import('../features/intelligence/IntelligenceStudio')
+);
+
+const RiskIntelligence = lazy(() =>
+  import('../features/risk/RiskIntelligence')
+);
 
 export default function App() {
   const [page, setPage] = useState<PageId>('overview');
@@ -37,26 +49,34 @@ export default function App() {
 
   return (
     <AppShell page={page} onNavigate={setPage}>
-      {page === 'overview' ? (
-        <Overview onNavigate={setPage} />
-      ) : page === 'graph' ? (
-        <GraphDashboard />
-      ) : page === 'blackswan' ? (
-        <BlackSwanLab />
-      ) : page === 'integrations' ? (
-        <JiraIntelligence />
-      ) : intelligencePages.includes(page) ? (
-        <IntelligenceStudio />
-      ) : (
-        <section className="graph-panel">
-          <span className="eyebrow">PLANNED MODULE</span>
-          <h2>{current?.label}</h2>
-          <p>This module is not implemented yet.</p>
-          <button onClick={() => setPage('overview')}>
-            Return to Mission Control
-          </button>
+      <Suspense fallback={
+        <section className="graph-panel" role="status">
+          Initializing intelligence module...
         </section>
-      )}
+      }>
+        {page === 'overview' ? (
+          <Overview onNavigate={setPage} />
+        ) : page === 'graph' ? (
+          <GraphDashboard />
+        ) : page === 'blackswan' ? (
+          <BlackSwanLab />
+        ) : page === 'integrations' ? (
+          <JiraIntelligence />
+        ) : page === 'risk' ? (
+          <RiskIntelligence />
+        ) : intelligencePages.includes(page) ? (
+          <IntelligenceStudio />
+        ) : (
+          <section className="graph-panel">
+            <span className="eyebrow">PLANNED MODULE</span>
+            <h2>{current?.label}</h2>
+            <p>This module is not implemented yet.</p>
+            <button onClick={() => setPage('overview')}>
+              Return to Mission Control
+            </button>
+          </section>
+        )}
+      </Suspense>
     </AppShell>
   );
 }

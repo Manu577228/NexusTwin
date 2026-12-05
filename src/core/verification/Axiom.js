@@ -4,37 +4,68 @@ export function verifyRecovery(candidate, constraints) {
         deadline,
         minProbability = 0.9,
         requireWorstCase = false
-    } = constraints;
+    } = constraints ?? {};
+
+    const simulation = candidate?.simulation;
+
+    const valid =
+        Number.isFinite(maxCost) &&
+        maxCost >= 0 &&
+        Number.isFinite(deadline) &&
+        deadline > 0 &&
+        Number.isFinite(minProbability) &&
+        minProbability >= 0 &&
+        minProbability <= 1 &&
+        typeof requireWorstCase === 'boolean' &&
+        Number.isFinite(candidate?.cost) &&
+        candidate.cost >= 0 &&
+        Number.isFinite(simulation?.onTimeProbability) &&
+        simulation.onTimeProbability >= 0 &&
+        simulation.onTimeProbability <= 1 &&
+        Number.isFinite(simulation?.worstCase) &&
+        simulation.worstCase >= 0;
+
+    if (!valid) {
+        throw new Error('Invalid verification evidence');
+    }
 
     const violations = [];
 
-    if (candidate.cost > maxCost) {
-        violations.push({
-            rule: 'RECOVERY_BUDGET',
-            actual: candidate.cost,
-            limit: maxCost,
-            message: 'Recovery budget exceeded'
-        });
+    function check(rule, actual, limit, passes, message) {
+        if (!passes) {
+            violations.push({
+                rule,
+                actual,
+                limit,
+                message
+            });
+        }
     }
 
-    if (candidate.simulation.onTimeProbability <
-        minProbability) {
-        violations.push({
-            rule: 'MODEL_DEADLINE_PROBABILITY',
-            actual: candidate.simulation.onTimeProbability,
-            limit: minProbability,
-            message: 'Modeled on-time probability is too low'
-        });
-    }
+    check(
+        'RECOVERY_BUDGET',
+        candidate.cost,
+        maxCost,
+        candidate.cost <= maxCost,
+        'Recovery budget exceeded'
+    );
 
-    if (requireWorstCase &&
-        candidate.simulation.worstCase > deadline) {
-        violations.push({
-            rule: 'BOUNDED_WORST_CASE_DEADLINE',
-            actual: candidate.simulation.worstCase,
-            limit: deadline,
-            message: 'Worst-case modeled completion exceeds deadline'
-        });
+    check(
+        'MODEL_DEADLINE_PROBABILITY',
+        simulation.onTimeProbability,
+        minProbability,
+        simulation.onTimeProbability >= minProbability,
+        'Modeled on-time probability is too low'
+    );
+
+    if (requireWorstCase) {
+        check(
+            'BOUNDED_WORST_CASE_DEADLINE',
+            simulation.worstCase,
+            deadline,
+            simulation.worstCase <= deadline,
+            'Worst-case modeled completion exceeds deadline'
+        );
     }
 
     return {
