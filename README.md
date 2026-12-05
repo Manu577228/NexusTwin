@@ -116,6 +116,12 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 <p align="center"><img src="docs/assets/dossier/sec-07.svg" width="100%" alt="Chapter 7: System architecture"></p>
 ## System architecture
 
+[**Explore the twelve-plate architectural atlas →**](docs/ATLAS.md)
+
+![System context](docs/assets/atlas/01-context.svg)
+
+[Visual system](docs/VISUAL_SYSTEM.md)
+
 ![Jira ingestion, twin, simulation, verification and human approval](docs/assets/dossier/architecture.gif)
 
 *Illustrated execution trace, not a screen recording.*
