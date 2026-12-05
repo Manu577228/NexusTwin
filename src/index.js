@@ -5,7 +5,16 @@ import { registerIntelligenceResolvers } from './resolvers/intelligence.js';
 import { registerJiraResolvers } from './resolvers/jira.js';
 import { registerScenarioResolvers } from './resolvers/scenarios.js';
 
-import Resolver from '@forge/resolver';
+import ResolverModule from '@forge/resolver';
+
+const Resolver =
+    typeof ResolverModule === 'function'
+        ? ResolverModule
+        : ResolverModule.default;
+
+if (typeof Resolver !== 'function') {
+    throw new Error('Forge resolver initialization failed');
+}
 
 import {
     registerGraphResolvers
