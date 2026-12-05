@@ -126,7 +126,7 @@ export default function Overview({ onNavigate }: Props) {
             onClick={() => onNavigate(id)}
           >
             <span className="engine-status">
-              {id === 'graph' ? 'IMPLEMENTED' : 'PLANNED'}
+              {(id === 'graph' || id === 'blackswan') ? 'IMPLEMENTED' : 'PLANNED'}
             </span>
             <h3>{name}</h3>
             <p>{description}</p>
