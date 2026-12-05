@@ -1,47 +1,160 @@
-# Forge Hello World
+<p align="center"><img src="docs/assets/dossier/hero.svg" width="100%" alt="NexusTwin — Break the simulation. Not the organization."></p>
 
-This project contains a Forge app written in JavaScript that displays `Hello World!` in a Jira global page.
+<h1 align="center">NexusTwin</h1>
+<h3 align="center">Organizational Resilience Intelligence</h3>
+<p align="center"><i>A digital twin for understanding dependencies, exploring disruptions and evaluating recovery before acting.</i></p>
+<p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
+<p align="center"><a href="docs/DEMO.md">Judge walkthrough</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/ALGORITHMS.md">Algorithms</a> · <a href="docs/INSTALLATION.md">Installation</a> · <a href="docs/TESTING.md">Evidence</a></p>
 
-See [developer.atlassian.com/platform/forge/](https://developer.atlassian.com/platform/forge) for documentation and tutorials explaining Forge.
+<p align="center"><img src="docs/assets/dossier/sec-01.svg" width="100%" alt="Chapter 1: The thesis"></p>
+## The thesis
 
-## Requirements
+A work item rarely fails in isolation. Its dependents may lose time, a release may slip, and an apparently local decision can become an organizational problem. NexusTwin represents Jira blocking relationships as a directed graph, evaluates modeled disruptions, and presents recovery options with explicit constraints and evidence.
 
-See [Set up Forge](https://developer.atlassian.com/platform/forge/set-up-forge/) for instructions to get set up.
+| Observe | Disrupt | Simulate | Verify | Approve |
+| --- | --- | --- | --- | --- |
+| Project graph | Single and paired failures | Seeded alternate timelines | Budget and deadline checks | Explicit human confirmation |
 
-## Quick start
-- Install top-level dependencies:
-```
-npm install
-```
+**Engineering checkpoint, 5 December 2026:** 69 unit tests passed; root and active frontend npm audits reported zero findings after remediation; Forge lint passed. Development v4.7.0 was deployed before the final legacy-tooling removal at [5437f32](https://github.com/Manu577228/NexusTwin/commit/5437f32ff9980173a78b925ebe33029cae6bf740). This is not a production certification.
 
-- Install dependencies (inside of the `static/hello-world` directory):
-```
-npm install
-```
+<p align="center"><img src="docs/assets/dossier/sec-02.svg" width="100%" alt="Chapter 2: Technology stack"></p>
+## Technology stack
 
-- Modify your app by editing the files in `static/hello-world/src/`.
+| Layer | Implementation |
+| --- | --- |
+| Runtime | Atlassian Forge, Node.js 24, ARM64 |
+| UI | React 18.3.1, TypeScript 5.9.3, Vite 8.4.1 |
+| Graph | React Flow 13.0.3, ELK 0.12.x |
+| Visualization | Recharts 3.11.3, Lucide |
+| Integration | Forge API 8.5.1, Bridge 7.4.0, Resolver 2.0.2 |
+| Persistence | Forge KVS 2.1.x |
+| Intelligence | JavaScript graph, simulation, optimization and verification engines |
+| AI | Native Rovo agent and read-only analysis action |
+| Testing | Node test runner; TypeScript build; Forge lint |
 
-- Build your app (inside of the `static/hello-world` directory):
-```
+<p align="center"><img src="docs/assets/dossier/sec-03.svg" width="100%" alt="Chapter 3: Installation"></p>
+## Installation
+
+Use an authorized Atlassian development site and a compatible Forge CLI. See [the complete guide](docs/INSTALLATION.md).
+
+```sh
+git clone https://github.com/Manu577228/NexusTwin.git
+cd NexusTwin
+git checkout develop
+npm ci
+cd static/mission-control
+npm ci --include=dev
 npm run build
-```
-
-- Deploy your app by running:
-```
+cd ../..
+npm test
+forge lint
 forge deploy
-```
-
-- Install your app in an Atlassian site by running:
-```
 forge install
 ```
 
-### Notes
-- Use the `forge deploy` command when you want to persist code changes.
-- Use the `forge install` command when you want to install the app on a new site.
-- Once the app is installed on a site, the site picks up the new app changes you deploy without needing to rerun the install command.
+The existing app registration belongs to its owner. Other developers need authorized access or their own Forge registration. No secrets belong in source control.
 
-## Support
+<p align="center"><img src="docs/assets/dossier/sec-04.svg" width="100%" alt="Chapter 4: Experience in 90 seconds"></p>
+## Experience in 90 seconds
 
-See [Get help](https://developer.atlassian.com/platform/forge/get-help/) for how to get help and provide feedback.
+Open NexusTwin in Jira. Start with synthetic AtlasPay: seven components, nine dependencies. Select Payment API and inspect five downstream components. Explore BlackSwan, then simulate a delay and evaluate recovery effort against a deadline. Review rejected candidates and save a feasible decision. Use live Jira only with an authorized project; synthetic decisions cannot create live recovery tasks.
 
+[Detailed demo script](docs/DEMO.md)
+
+<p align="center"><img src="docs/assets/dossier/sec-05.svg" width="100%" alt="Chapter 5: The intelligence loop"></p>
+## The intelligence loop
+
+![Animated breadth-first propagation from PAY-101 through five downstream components](docs/assets/dossier/cascade.gif)
+
+*Illustrated execution trace, not a screen recording.*
+
+![Static AtlasPay dependency graph, red edges show the affected path and gray edges represent the unaffected gateway](docs/assets/dossier/cascade.svg)
+
+The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
+
+<p align="center"><img src="docs/assets/dossier/sec-06.svg" width="100%" alt="Chapter 6: Algorithmic engineering"></p>
+## Algorithmic engineering
+
+![Kahn topological ordering](docs/assets/dossier/topology.gif)
+
+*Illustrated execution trace, not a screen recording.*
+![Seeded Monte Carlo dependency scheduling](docs/assets/dossier/simulation.gif)
+
+*Illustrated execution trace, not a screen recording.*
+![Bounded recovery enumeration](docs/assets/dossier/optimization.gif)
+
+*Illustrated execution trace, not a screen recording.*
+![OpenAPI contract comparison](docs/assets/dossier/contracts.gif)
+
+*Illustrated execution trace, not a screen recording.*
+
+| Engine | Method | Source |
+| --- | --- | --- |
+| NexusGraph / NexusCascade | BFS, adjacency sets, Kahn ordering | [graph](src/core/graph/NexusGraph.js) · [cascade](src/core/cascade/NexusCascade.js) |
+| BlackSwan | Enumerate singles and pairs | [source](src/core/scenarios/BlackSwan.js) |
+| NexusRisk | Weighted structural reach | [source](src/core/risk/NexusRisk.js) |
+| NexusSim / Chronos | Seeded DAG scheduling, matched timelines | [simulation](src/core/simulation/NexusSim.js) · [comparison](src/core/simulation/Chronos.js) |
+| NexusOptimize | Exhaustive three-level bounded search | [source](src/core/optimization/NexusOptimize.js) |
+| Axiom | Constraint filtering and violation evidence | [source](src/core/verification/Axiom.js) |
+| NexusState | Canonical snapshot fingerprint | [source](src/core/state/NexusState.js) |
+| SpecSync | Selected OpenAPI drift rules | [source](src/core/contracts/SpecSync.js) |
+
+<details><summary><b>Mathematical detail and complexity</b></summary>
+
+Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assumptions and reproduction. Verification refers to encoded model constraints, not formal verification of real-world outcomes.
+
+</details>
+
+<p align="center"><img src="docs/assets/dossier/sec-07.svg" width="100%" alt="Chapter 7: System architecture"></p>
+## System architecture
+
+![Jira ingestion, twin, simulation, verification and human approval](docs/assets/dossier/architecture.gif)
+
+*Illustrated execution trace, not a screen recording.*
+
+[Architecture and trust boundaries](docs/ARCHITECTURE.md)
+
+<p align="center"><img src="docs/assets/dossier/sec-08.svg" width="100%" alt="Chapter 8: Atlassian Rovo"></p>
+## Atlassian Rovo
+
+NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action reads graph context and returns calculated structural risk and scenario evidence. It must distinguish DEMO from live project data, disclose incomplete coverage and never approve or execute recovery. Live agent acceptance remains a release check.
+
+<p align="center"><img src="docs/assets/dossier/sec-09.svg" width="100%" alt="Chapter 9: Security and evidence"></p>
+## Security and evidence
+
+| Check | Recorded result |
+| --- | --- |
+| Unit suite | 69 passed, 0 failed |
+| Root npm audit | 0 reported after removing legacy ESLint |
+| Active frontend npm audit | 0 reported at the previous checkpoint |
+| Forge lint | No issues |
+| Development deployment | v4.7.0; eligible for Runs on Atlassian per CLI |
+| Live Jira writes / Rovo / external install | Not independently verified |
+
+[Security model](docs/SECURITY.md) · [Testing and reproduction](docs/TESTING.md)
+
+<p align="center"><img src="docs/assets/dossier/sec-10.svg" width="100%" alt="Chapter 10: Repository map"></p>
+## Repository map
+
+| Location | Responsibility |
+| --- | --- |
+| [src/core](src/core/) | Pure intelligence engines |
+| [src/integrations](src/integrations/) | Jira and Rovo adapters |
+| [src/resolvers](src/resolvers/) | Forge invocation boundaries |
+| [src/storage](src/storage/) | Decision persistence |
+| [static/mission-control](static/mission-control/) | Active Custom UI |
+| [tests/unit](tests/unit/) | Unit regression evidence |
+| [docs](docs/) | Technical dossier and visual assets |
+
+The legacy `static/hello-world` directory is not the active manifest resource and is excluded from the active frontend audit claim.
+
+<p align="center"><img src="docs/assets/dossier/sec-11.svg" width="100%" alt="Chapter 11: Limitations and credits"></p>
+## Limitations and credits
+
+<img src="docs/assets/dossier/note.svg" width="100%" alt="A verified decision is only as strong as the assumptions it was tested against.">
+
+This prototype uses bounded graph coverage, illustrative costs and uncalibrated duration uncertainty. No real failure probabilities, guaranteed delivery dates or autonomous remediation are claimed. See [limitations](docs/LIMITATIONS.md). All animations are schematic; they are not screenshots of the deployed app.
+
+---
+
+<p align="center"><i>Designed and built by Manu Bharadwaj.</i><br><b>Break the simulation. Not the organization.</b></p>
