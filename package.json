@@ -17,5 +17,13 @@
   "scripts": {
     "test": "node --test tests/unit/*.test.mjs",
     "lint": "forge lint"
+  },
+  "overrides": {
+    "@forge/manifest": {
+      "glob": {
+        ".": "14.0.6",
+        "minimatch": "11.0.8"
+      }
+    }
   }
 }
