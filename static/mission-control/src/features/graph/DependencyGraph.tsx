@@ -3,7 +3,7 @@ import {
 } from 'react';
 
 import {
-  ReactFlow, Background, Controls, MiniMap,
+  ReactFlow, Background, MiniMap, Panel, useReactFlow,
   MarkerType, Handle, Position,
   BackgroundVariant
 } from '@xyflow/react';
@@ -16,7 +16,7 @@ import type {
 
 import {
   Network, ArrowRight, ArrowDown, Box,
-  AlertTriangle, CheckCircle2, Layers
+  AlertTriangle, CheckCircle2, Layers, Plus, Minus, Maximize
 } from 'lucide-react';
 
 import type {
@@ -98,6 +98,16 @@ function TwinNodeView({ data }: NodeProps<TwinNode>) {
 }
 
 const nodeTypes = { twin: TwinNodeView };
+
+function TwinControls({ reducedMotion }: { reducedMotion: boolean }) {
+  const { zoomIn, zoomOut, fitView } = useReactFlow();
+  const duration = reducedMotion ? 0 : 220;
+  return <Panel position="top-left" className="atlas-graph-controls">
+    <button type="button" aria-label="Zoom in" title="Zoom in" onClick={() => void zoomIn({ duration })}><Plus size={19}/></button>
+    <button type="button" aria-label="Zoom out" title="Zoom out" onClick={() => void zoomOut({ duration })}><Minus size={19}/></button>
+    <button type="button" aria-label="Fit graph to view" title="Fit graph to view" onClick={() => void fitView({ padding: .18, duration })}><Maximize size={18}/></button>
+  </Panel>;
+}
 
 export default function DependencyGraph({
   snapshot, impact, selectedId, onSelect
@@ -243,6 +253,8 @@ export default function DependencyGraph({
           direction,
           selected: selectedId === component.id
         },
+        width: WIDTH,
+        height: HEIGHT,
         style: {
           width: WIDTH,
           height: HEIGHT
@@ -360,16 +372,24 @@ export default function DependencyGraph({
               color="#bcb8ac"
             />
 
-            <Controls showInteractive={false}/>
+            <TwinControls reducedMotion={reducedMotion}/>
 
             <MiniMap
+              position="bottom-right"
+              className="atlas-minimap"
+              style={{ width: 160, height: 105, background: "#fffefa" }}
+              bgColor="#fffefa"
+              nodeStrokeColor="#191919"
+              nodeStrokeWidth={2}
               pannable
               zoomable
               nodeColor={node =>
                 node.id === impact?.source.id ? '#a82024' :
                 affected.has(node.id) ? '#8d5350' : '#595959'
               }
-              maskColor="#e7e4dbaa"
+              maskColor="#d3d0c540"
+              maskStrokeColor="#a82024"
+              maskStrokeWidth={2}
             />
           </ReactFlow>
         )}

@@ -104,6 +104,30 @@ export default function IntelligenceStudio({ mode, onNavigate }: { mode: Mode; o
   const [result, setResult] =
     useState<IntelligenceResult | null>(null);
 
+  async function runDemo() {
+    setLoading(true);
+    setError('');
+    setResult(null);
+    try {
+      const snapshot = await getGraphSnapshot();
+      const id = snapshot.nodes.find(node => node.id === 'PAY-101')?.id ?? snapshot.nodes[0]?.id;
+      if (!id) throw new Error('Demo graph contains no components.');
+      setProjectKey('DEMO');
+      setLoadedProject('');
+      setNodes(snapshot.nodes);
+      setSelected([id]);
+      setDelay(8); setDeadline(15); setBudget(10); setProbability(90);
+      setStrict(false); setSaveExperiment(false);
+      const response = await invoke<IntelligenceResult>('intelligence:run', {
+        nodeIds: [id], delay: 8, deadline: 15, maxCost: 10,
+        minProbability: .9, requireWorstCase: false, saveDecision: false
+      });
+      setResult('body' in response ? response.body : response);
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : 'Demo experiment failed');
+    } finally { setLoading(false); }
+  }
+
   async function loadGraph() {
     setLoading(true);
     setError('');
@@ -217,6 +241,7 @@ export default function IntelligenceStudio({ mode, onNavigate }: { mode: Mode; o
           >
             {loading ? "Working…" : "Load organizational graph"}
           </button>
+          <button className="secondary-action" disabled={loading} onClick={runDemo}>Run sample experiment <ArrowRight size={15}/></button>
         </div>
       </section>
 
@@ -226,7 +251,8 @@ export default function IntelligenceStudio({ mode, onNavigate }: { mode: Mode; o
           return <button key={id} className={mode === id ? 'active' : ''} aria-current={mode === id ? 'page' : undefined} onClick={() => onNavigate(id)}><TabIcon size={17}/>{views[id].label.split(' / ')[0]}</button>;
         })}
       </nav>
-      {!nodes.length && !loading && <section className="graph-panel"><Icon size={28}/><h3>Start with an experiment</h3><p>Load DEMO for synthetic AtlasPay data, or enter a live Jira project key. Select disruption components and run an experiment to populate this workspace. Results are shared across all four views.</p><button className="primary-button" onClick={loadGraph}>Load selected graph <ArrowRight size={15}/></button></section>}
+      {!result && !loading && <section className="graph-panel"><Icon size={28}/><h3>{mode === 'chronos' ? 'No timeline calculated yet' : mode === 'optimization' ? 'No recovery search executed yet' : mode === 'verification' ? 'No verification evidence yet' : 'Start with an experiment'}</h3><p>Run the synthetic AtlasPay sample to see actual calculated evidence immediately, or configure a custom experiment below. No decision is saved by the sample.</p><button className="primary-button" onClick={runDemo}>Run sample experiment <ArrowRight size={15}/></button></section>}
+      {loading && <p role="status">Calculating or loading experiment evidence…</p>}
       {nodes.length > 0 && (
         <section className="graph-panel">
           <h3>{mode === 'simulation' ? 'Configure disruption experiment' : 'Shared experiment configuration'}</h3>
