@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">NexusTwin — Watch Product Demo</title><desc id="desc">Organizational resilience intelligence for Atlassian Jira. Product demonstration, 4K UHD.</desc>
+<defs>
+<linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff9ef"/><stop offset="1" stop-color="#e8d6c9"/></linearGradient>
+<linearGradient id="night" x2="1" y2="1"><stop stop-color="#292324"/><stop offset="1" stop-color="#100e10"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#df3048"/><stop offset="1" stop-color="#780c22"/></linearGradient>
+<linearGradient id="glass" x2="0.8" y2="1"><stop stop-color="#514344"/><stop offset="1" stop-color="#20191d"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f52c46" stop-opacity=".38"/><stop offset="1" stop-color="#f52c46" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#f8dbd2" opacity=".13"/></pattern>
+<clipPath id="clip"><rect width="1280" height="720" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1280" height="720" fill="url(#night)"/><rect width="1280" height="720" fill="url(#dots)"/>
+<path d="M0 0H616L895 222 0 645Z" fill="url(#paper)"/>
+<path d="M0 641L895 222" stroke="#d5a999" stroke-width="2"/>
+<g stroke="#6d5350" stroke-width="1.5" fill="none" opacity=".55"><path d="M1030 0L1001 79 1106 54 1210 100 1280 33M1106 54L1155 0M1210 100L1190 179 1280 143M0 438L72 473 35 548 137 532 188 485"/><g fill="#9c7c75"><circle cx="1001" cy="79" r="6"/><circle cx="1106" cy="54" r="8"/><circle cx="1210" cy="100" r="6"/><circle cx="1190" cy="179" r="5"/><circle cx="72" cy="473" r="6"/><circle cx="35" cy="548" r="6"/><circle cx="137" cy="532" r="7"/></g></g>
+<text x="65" y="75" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="5" fill="#8e1e30">ATLASSIAN CODEGEIST / PRODUCT FILM</text>
+<text x="60" y="210" font-family="Georgia,serif" font-weight="700" font-size="108" letter-spacing="-6" fill="#191517">Nexus<tspan fill="#ad102d">Twin</tspan></text>
+<path d="M65 240H308" stroke="#3b3031" stroke-width="1.5"/><path d="M65 240H137" stroke="#b51432" stroke-width="6" stroke-linecap="round"/>
+<text x="65" y="281" font-family="sans-serif" font-size="15" letter-spacing="3.3" font-weight="700" fill="#4f4041">ORGANIZATIONAL RESILIENCE INTELLIGENCE</text>
+<path d="M66 318V402" stroke="#ad102d" stroke-width="4"/>
+<text x="86" y="348" font-family="Georgia,serif" font-style="italic" font-size="32" fill="#292123">Break the simulation.</text><text x="86" y="387" font-family="Georgia,serif" font-style="italic" font-size="32" fill="#292123">Not the organization.</text>
+<ellipse cx="1000" cy="315" rx="280" ry="255" fill="url(#halo)"/>
+<g stroke-linejoin="round"><path d="M802 364L1035 236 1231 348 1000 478Z" fill="#30272a" stroke="#78615c" stroke-width="2"/><path d="M802 310L1035 182 1231 294 1000 424Z" fill="#382b30" stroke="#a13845" stroke-width="2"/><path d="M802 253L1035 125 1231 237 1000 367Z" fill="url(#glass)" stroke="#d94b59" stroke-width="2.5"/>
+<g stroke="#f7e4d9" stroke-width="2" fill="none"><path d="M1017 246L941 210 1034 164 1113 207 1017 246 1145 257 1051 312 1017 246 925 280"/><path d="M1034 164L1017 246M1113 207L1145 257"/></g>
+<g fill="#fff0df" stroke="#aa8e84" stroke-width="1.5"><ellipse cx="941" cy="210" rx="13" ry="8"/><ellipse cx="1034" cy="164" rx="13" ry="8"/><ellipse cx="1113" cy="207" rx="13" ry="8"/><ellipse cx="1145" cy="257" rx="13" ry="8"/><ellipse cx="1051" cy="312" rx="13" ry="8"/><ellipse cx="925" cy="280" rx="13" ry="8"/></g><ellipse cx="1017" cy="246" rx="25" ry="17" fill="url(#red)" stroke="#fff0df" stroke-width="2.5"/></g>
+<circle cx="740" cy="331" r="133" fill="url(#halo)"/><circle cx="740" cy="331" r="83" fill="url(#red)" stroke="#fff3e9" stroke-width="5"/><path d="M719 294Q712 290 712 301V361Q712 372 721 366L770 339Q783 331 770 323Z" fill="#fff8ef"/>
+<rect x="185" y="505" width="910" height="103" rx="51.5" fill="url(#red)" stroke="#fa6371" stroke-width="1.7"/><path d="M258 535L258 578 296 557Z" fill="#fff8f0" stroke="#fff8f0" stroke-width="4" stroke-linejoin="round"/>
+<text x="651" y="572" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="700" fill="#fff9f2">Watch Product Demo</text><path d="M1021 545l15 12-15 12M1036 557h-30" fill="none" stroke="#fff1e5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="651" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="24" fill="#f6e4dc">Click to watch the full demo on Google Drive</text>
+<text x="60" y="689" font-family="sans-serif" font-size="12" letter-spacing="2.5" fill="#b6a3a1">BUILT NATIVELY FOR ATLASSIAN JIRA</text><text x="1220" y="689" text-anchor="end" font-family="sans-serif" font-size="12" letter-spacing="2.5" fill="#b6a3a1">4K UHD / 04:20</text>
+</g><rect x="1" y="1" width="1278" height="718" rx="21" fill="none" stroke="#a78980" stroke-opacity=".5" stroke-width="2"/>
+</svg>
