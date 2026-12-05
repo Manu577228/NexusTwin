@@ -1,3 +1,6 @@
+import GraphDashboard from
+  '../features/graph/GraphDashboard';
+
 export default function App() {
   return (
     <main className="mission-control">
@@ -9,35 +12,16 @@ export default function App() {
         </div>
       </header>
 
-      <section className="hero">
-        <span className="eyebrow">MISSION CONTROL / DEVELOPMENT</span>
-        <h2>Break the simulation.<br />Not the organization.</h2>
-        <p>
-          Discover hidden dependencies, simulate disruptions,
-          optimize recovery, and verify organizational decisions.
-        </p>
-        <span className="status">
-          <span className="status-dot" />
-          Frontend initialized
+      <section className="hero compact-hero">
+        <span className="eyebrow">
+          MISSION CONTROL / DEVELOPMENT
         </span>
+        <h2>Break the simulation.<br />
+          Not the organization.
+        </h2>
       </section>
 
-      <section className="engine-grid">
-        {[
-          ['NexusGraph', 'Organizational digital twin'],
-          ['BlackSwan', 'Adversarial failure discovery'],
-          ['NexusCascade', 'Dependency impact analysis'],
-          ['NexusSim', 'Disruption simulation'],
-          ['NexusOptimize', 'Recovery optimization'],
-          ['Axiom', 'Deterministic verification'],
-        ].map(([name, description]) => (
-          <article className="engine" key={name}>
-            <span className="engine-status">PLANNED</span>
-            <h3>{name}</h3>
-            <p>{description}</p>
-          </article>
-        ))}
-      </section>
+      <GraphDashboard />
     </main>
   );
 }

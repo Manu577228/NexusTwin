@@ -146,3 +146,147 @@ body {
     padding: 36px 0;
   }
 }
+
+.compact-hero {
+  padding: 28px 0;
+}
+
+.compact-hero h2 {
+  font-size: clamp(26px, 4vw, 42px);
+}
+
+.graph-dashboard {
+  display: grid;
+  gap: 20px;
+}
+
+.graph-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.graph-heading h2,
+.graph-heading h3 {
+  margin: 8px 0;
+}
+
+.graph-heading p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid #243149;
+  border-radius: 12px;
+  background: #111b2e;
+}
+
+.metric span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.metric strong {
+  color: #a78bfa;
+  font-size: 28px;
+}
+
+.graph-panel {
+  padding: 20px;
+  border: 1px solid #243149;
+  border-radius: 14px;
+  background: #111b2e;
+}
+
+.dependency-graph {
+  width: 100%;
+  height: 540px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #080d1a;
+  margin-top: 14px;
+}
+
+.react-flow__node small,
+.react-flow__node strong,
+.react-flow__node span {
+  display: block;
+  text-align: center;
+}
+
+.react-flow__node small {
+  color: #a78bfa;
+  font-size: 10px;
+}
+
+.react-flow__node strong {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+.react-flow__node span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.ranking-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #243149;
+  font-size: 13px;
+}
+
+.ranking-row strong {
+  color: #a78bfa;
+}
+
+.impact-panel {
+  border-color: #92400e;
+}
+
+.impact-panel .metric strong {
+  color: #f59e0b;
+}
+
+.graph-panel button {
+  padding: 10px 16px;
+  background: #312e81;
+  border: 1px solid #6366f1;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.graph-panel button:hover {
+  background: #4338ca;
+}
+
+.analysis-error {
+  color: #f87171;
+}
+
+@media (max-width: 600px) {
+  .dependency-graph {
+    height: 420px;
+  }
+
+  .ranking-row {
+    grid-template-columns: 1fr;
+  }
+}
