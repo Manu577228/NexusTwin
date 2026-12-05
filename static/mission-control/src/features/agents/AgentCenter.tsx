@@ -41,7 +41,7 @@ export default function AgentCenter() {
       }
 
       if (!(await rovo.isEnabled())) {
-        throw new Error('Rovo is not enabled for this site.');
+        throw new Error('Atlassian reports that Rovo is not enabled in this site context. Open NexusTwin on your Rovo-enabled demo site (one-atlas-rikn.atlassian.net), or ask your site administrator to check Rovo access.');
       }
 
       await rovo.open({

@@ -3,7 +3,7 @@ import {
 } from 'react';
 
 import {
-  ReactFlow, Background, Controls, MiniMap,
+  ReactFlow, Background, MiniMap, Panel, useReactFlow,
   MarkerType, Handle, Position,
   BackgroundVariant
 } from '@xyflow/react';
@@ -16,7 +16,7 @@ import type {
 
 import {
   Network, ArrowRight, ArrowDown, Box,
-  AlertTriangle, CheckCircle2, Layers
+  AlertTriangle, CheckCircle2, Layers, Plus, Minus, Maximize
 } from 'lucide-react';
 
 import type {
@@ -98,6 +98,16 @@ function TwinNodeView({ data }: NodeProps<TwinNode>) {
 }
 
 const nodeTypes = { twin: TwinNodeView };
+
+function TwinControls({ reducedMotion }: { reducedMotion: boolean }) {
+  const { zoomIn, zoomOut, fitView } = useReactFlow();
+  const duration = reducedMotion ? 0 : 220;
+  return <Panel position="top-left" className="atlas-graph-controls">
+    <button type="button" aria-label="Zoom in" title="Zoom in" onClick={() => void zoomIn({ duration })}><Plus size={19}/></button>
+    <button type="button" aria-label="Zoom out" title="Zoom out" onClick={() => void zoomOut({ duration })}><Minus size={19}/></button>
+    <button type="button" aria-label="Fit graph to view" title="Fit graph to view" onClick={() => void fitView({ padding: .18, duration })}><Maximize size={18}/></button>
+  </Panel>;
+}
 
 export default function DependencyGraph({
   snapshot, impact, selectedId, onSelect
@@ -243,6 +253,8 @@ export default function DependencyGraph({
           direction,
           selected: selectedId === component.id
         },
+        width: WIDTH,
+        height: HEIGHT,
         style: {
           width: WIDTH,
           height: HEIGHT
@@ -264,7 +276,7 @@ export default function DependencyGraph({
           edge.target === impact?.source.id
         );
 
-      const color = active ? '#fb7185' : '#64748b';
+      const color = active ? '#a82024' : '#5b5954';
 
       return {
         id: `${index}-${edge.source}-${edge.target}`,
@@ -282,7 +294,7 @@ export default function DependencyGraph({
         },
         style: {
           stroke: color,
-          strokeWidth: active ? 2.8 : 1.8,
+          strokeWidth: active ? 3 : 2.2,
           opacity: impact && !active ? 0.55 : 1
         }
       };
@@ -351,25 +363,33 @@ export default function DependencyGraph({
             nodesConnectable={false}
             nodesDraggable={false}
             elementsSelectable={true}
-            forceColorMode="dark"
+            forceColorMode="light"
           >
             <Background
               variant={BackgroundVariant.Dots}
               gap={24}
               size={1}
-              color="#293247"
+              color="#bcb8ac"
             />
 
-            <Controls showInteractive={false}/>
+            <TwinControls reducedMotion={reducedMotion}/>
 
             <MiniMap
+              position="bottom-right"
+              className="atlas-minimap"
+              style={{ width: 160, height: 105, background: "#fffefa" }}
+              bgColor="#fffefa"
+              nodeStrokeColor="#191919"
+              nodeStrokeWidth={2}
               pannable
               zoomable
               nodeColor={node =>
-                node.id === impact?.source.id ? '#fb7185' :
-                affected.has(node.id) ? '#f59e0b' : '#818cf8'
+                node.id === impact?.source.id ? '#a82024' :
+                affected.has(node.id) ? '#8d5350' : '#595959'
               }
-              maskColor="#050711aa"
+              maskColor="#d3d0c540"
+              maskStrokeColor="#a82024"
+              maskStrokeWidth={2}
             />
           </ReactFlow>
         )}
