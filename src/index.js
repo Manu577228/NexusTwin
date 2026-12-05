@@ -1,3 +1,4 @@
+import { registerContractResolvers } from './resolvers/contracts.js';
 import { registerDecisionResolvers } from './resolvers/decisions.js';
 import { registerRiskResolvers } from './resolvers/risk.js';
 import { registerIntelligenceResolvers } from './resolvers/intelligence.js';
@@ -41,5 +42,9 @@ registerJiraResolvers(resolver);
 registerIntelligenceResolvers(resolver);
 registerRiskResolvers(resolver);
 registerDecisionResolvers(resolver);
+registerContractResolvers(resolver);
 
 export const handler = resolver.getDefinitions();
+
+export { analyzeOrganization }
+    from './integrations/rovo/NexusAgent.js';

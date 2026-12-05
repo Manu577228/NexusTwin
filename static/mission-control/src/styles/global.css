@@ -763,3 +763,75 @@ button:disabled {
     grid-template-columns: 1fr;
   }
 }
+
+.agent-grid,
+.contract-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.agent-card {
+  padding: 26px;
+  border-radius: 16px;
+  border: 1px solid #334155;
+  background: linear-gradient(135deg, #151d38, #0c1323);
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.agent-card:hover {
+  transform: translateY(-3px);
+  border-color: #8b5cf6;
+}
+
+.agent-card p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.contract-grid textarea {
+  width: 100%;
+  min-height: 400px;
+  resize: vertical;
+  box-sizing: border-box;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #080d1a;
+  color: #c4b5fd;
+  padding: 16px;
+  font: 12px/1.7 monospace;
+  tab-size: 2;
+}
+
+.contract-change {
+  border-left: 3px solid #22c55e;
+  border-radius: 8px;
+  background: #080d1a;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.contract-change.breaking {
+  border-left-color: #ef4444;
+}
+
+.contract-change.potential {
+  border-left-color: #f59e0b;
+}
+
+@media (max-width: 900px) {
+  .agent-grid,
+  .contract-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agent-card {
+    transition: none;
+  }
+
+  .agent-card:hover {
+    transform: none;
+  }
+}

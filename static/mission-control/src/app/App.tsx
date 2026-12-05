@@ -37,6 +37,14 @@ const DecisionCenter = lazy(() =>
   import('../features/decisions/DecisionCenter')
 );
 
+const AgentCenter = lazy(() =>
+  import('../features/agents/AgentCenter')
+);
+
+const ContractStudio = lazy(() =>
+  import('../features/contracts/ContractStudio')
+);
+
 export default function App() {
   const [page, setPage] = useState<PageId>('overview');
 
@@ -70,6 +78,10 @@ export default function App() {
           <RiskIntelligence />
         ) : page === 'execution' || page === 'history' ? (
           <DecisionCenter />
+        ) : page === 'agents' ? (
+          <AgentCenter />
+        ) : page === 'contracts' ? (
+          <ContractStudio />
         ) : intelligencePages.includes(page) ? (
           <IntelligenceStudio />
         ) : (
