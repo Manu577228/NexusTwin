@@ -489,3 +489,62 @@ body {
     padding: 16px;
   }
 }
+
+.blackswan-page {
+  display: grid;
+  gap: 24px;
+}
+
+.scenario-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.scenario-controls select {
+  background: #111b2e;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.scenario-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 80px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 8px;
+  text-align: left;
+  font: inherit;
+  font-size: 13px;
+}
+
+.graph-panel .scenario-row {
+  background: #0c1323;
+  border-color: #243149;
+}
+
+.graph-panel .scenario-row.selected {
+  background: #451a1a;
+  border-color: #ef4444;
+}
+
+.scenario-row strong {
+  color: #f59e0b;
+  text-align: right;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .scenario-row {
+    grid-template-columns: 1fr;
+  }
+}

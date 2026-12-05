@@ -1,3 +1,5 @@
+import { registerScenarioResolvers } from './resolvers/scenarios.js';
+
 import Resolver from '@forge/resolver';
 
 import {
@@ -18,8 +20,8 @@ resolver.define('system:health', () => ({
     engines: {
         nexusGraph: 'available',
         nexusState: 'planned',
-        blackSwan: 'planned',
-        nexusCascade: 'planned',
+        blackSwan: 'available',
+        nexusCascade: 'available',
         nexusSim: 'planned',
         chronos: 'planned',
         nexusOptimize: 'planned',
@@ -30,5 +32,6 @@ resolver.define('system:health', () => ({
 }));
 
 registerGraphResolvers(resolver);
+registerScenarioResolvers(resolver);
 
 export const handler = resolver.getDefinitions();
