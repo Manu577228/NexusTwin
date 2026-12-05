@@ -108,7 +108,7 @@ export default function Overview({ onNavigate }: Props) {
       <section className="overview-hero mission-hero">
         <div className="mission-hero-copy">
           <span className="eyebrow">
-            ORGANIZATIONAL RESILIENCE INTELLIGENCE
+            VOL. 01 / ORGANIZATIONAL RESILIENCE INTELLIGENCE
           </span>
 
           <h1>
@@ -154,8 +154,8 @@ export default function Overview({ onNavigate }: Props) {
         >
           <defs>
             <radialGradient id="orbGlow">
-              <stop offset="0" stopColor="#8b5cf6" stopOpacity=".3"/>
-              <stop offset="1" stopColor="#8b5cf6" stopOpacity="0"/>
+              <stop offset="0" stopColor="#bf3030" stopOpacity=".3"/>
+              <stop offset="1" stopColor="#bf3030" stopOpacity="0"/>
             </radialGradient>
           </defs>
 
@@ -163,10 +163,10 @@ export default function Overview({ onNavigate }: Props) {
 
           {[45, 80, 112, 137].map(r => (
             <circle key={r} cx="140" cy="140" r={r}
-              fill="none" stroke="#8272bd" strokeOpacity=".27"/>
+              fill="none" stroke="#8b8982" strokeOpacity=".27"/>
           ))}
 
-          <g stroke="#a78bfa" strokeOpacity=".65" fill="none">
+          <g className="orb-connections" stroke="#c9c7bf" strokeOpacity=".65" fill="none">
             <path d="M140 28L237 84L237 196L140 252L43 196L43 84Z"/>
             <path d="M140 28L140 140L237 84M140 140L237 196"/>
             <path d="M140 252L140 140L43 196M43 84L140 140"/>
@@ -178,16 +178,16 @@ export default function Overview({ onNavigate }: Props) {
             [140, 252], [43, 196], [43, 84]
           ].map(([x, y], index) => (
             <g key={index}>
-              <circle cx={x} cy={y} r="12" fill="#a78bfa16"
-                stroke="#a78bfa" strokeOpacity=".6"/>
-              <circle cx={x} cy={y} r="5" fill="#67e8f9"/>
+              <circle cx={x} cy={y} r="12" fill="#ffffff12"
+                stroke="#c9c7bf" strokeOpacity=".6"/>
+              <circle className="orb-signal" cx={x} cy={y} r="5" fill="#f3eee3" style={{ animationDelay: `${index * 240}ms` }}/>
             </g>
           ))}
 
-          <circle cx="140" cy="140" r="28"
-            fill="#251d48" stroke="#a78bfa"/>
+          <circle className="orb-core" cx="140" cy="140" r="28"
+            fill="#1b1b1b" stroke="#c9c7bf"/>
           <path d="M128 155V125L152 155V125"
-            stroke="#c4b5fd" strokeWidth="5"
+            stroke="#fffefa" strokeWidth="5"
             fill="none" strokeLinecap="round"/>
         </svg>
       </section>
@@ -281,7 +281,7 @@ export default function Overview({ onNavigate }: Props) {
                     style={{
                       width: `${percentage}%`,
                       background: percentage >= 70
-                        ? '#fb7185' : '#a78bfa'
+                        ? '#a82024' : '#55534f'
                     }}
                   />
                 </div>

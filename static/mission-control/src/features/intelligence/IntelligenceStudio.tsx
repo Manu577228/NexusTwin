@@ -371,14 +371,14 @@ export default function IntelligenceStudio() {
             <ResponsiveContainer width="100%" height={300}>
               <BarChart data={chartData}>
                 <CartesianGrid
-                  stroke="#243149"
+                  stroke="#d3d0c5"
                   strokeDasharray="3 3"
                 />
-                <XAxis dataKey="name" stroke="#94a3b8" />
-                <YAxis stroke="#94a3b8" />
-                <Tooltip />
-                <Bar dataKey="mean" fill="#8b5cf6" />
-                <Bar dataKey="p90" fill="#22d3ee" />
+                <XAxis dataKey="name" stroke="#59564e" />
+                <YAxis stroke="#59564e" />
+                <Tooltip contentStyle={{ background: "#fffefa", border: "1px solid #bcb8ac", color: "#191919" }} labelStyle={{ color: "#191919" }} />
+                <Bar dataKey="mean" fill="#292929" />
+                <Bar dataKey="p90" fill="#a82024" />
               </BarChart>
             </ResponsiveContainer>
 
