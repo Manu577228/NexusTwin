@@ -6,6 +6,9 @@
 
 <p align="center"><a href="https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
 
+<p align="center"><a href="docs/TESTING.md"><img src="docs/assets/dossier/release-v2.1.0.svg" width="100%" alt="Production v2.1.0 — 9 December 2026. 77/77 tests passed, zero reported npm vulnerabilities, zero Forge lint issues, Runs on Atlassian eligible. Demo recording reflects the earlier 69-test checkpoint."></a></p>
+<p align="center"><sub><a href="https://github.com/Manu577228/NexusTwin/actions/runs/48326533201">Passing CI</a> · <a href="https://nexustwin-alpha.vercel.app/#evidence">Live release evidence</a> · <a href="docs/TESTING.md">Verification record</a></sub></p>
+
 <p align="center"><sub><b>CONTENTS</b> &nbsp;01 <a href="#the-thesis">Thesis</a> · 02 <a href="#technology-stack">Stack</a> · 03 <a href="#installation">Install</a> · 04 <a href="#experience-in-90-seconds">90 seconds</a> · <a href="#product-screenshots">Screenshots</a> · 05 <a href="#the-intelligence-loop">Loop</a> · 06 <a href="#algorithmic-engineering">Algorithms</a> · 07 <a href="#system-architecture">Architecture</a> · 08 <a href="#atlassian-rovo">Rovo</a> · 09 <a href="#security-and-evidence">Evidence</a> · 10 <a href="#repository-map">Map</a> · 11 <a href="#limitations-and-credits">Limits</a></sub></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-01.svg" width="100%" alt="Chapter 1: The thesis"></p>
