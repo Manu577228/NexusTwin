@@ -26,7 +26,7 @@ LCG state = (1664525 × state + 1013904223) mod 2³². Default base duration is 
 
 ![Recovery](assets/dossier/optimization.gif)
 
-For k=1..3 disrupted components, enumerate 3^k combinations: no mitigation (0 points), half (2), full (5). Each uses the same seed and iterations. Sort by effort then modeled mean; accept the first candidate passing budget, minimum modeled on-time fraction and optional worst-case deadline. Rejected preceding candidates carry violations. Complexity O(3^k × simulation cost + 3^k log 3^k). Not a general solver or counterexample-guided synthesis. Worst-case duration is rounded to three decimals before checking; very close boundary cases deserve care.
+For k=1..3 disrupted components, enumerate 3^k combinations: no mitigation (0 points), half (2), full (5). Each uses the same seed and iterations. Sort by effort then modeled mean; accept the first candidate passing budget, minimum modeled on-time fraction and optional worst-case deadline. Rejected preceding candidates carry violations. Complexity O(3^k × simulation cost + 3^k log 3^k). Not a general solver or counterexample-guided synthesis. The v2 model retains the unrounded bounded worst-case duration for constraint checking and assigns seeded random draws by sorted component ID so equivalent snapshots reproduce the same results.
 
 ## Fingerprinting and contract comparison
 
@@ -35,3 +35,7 @@ For k=1..3 disrupted components, enumerate 3^k combinations: no mitigation (0 po
 Canonical node/edge ordering and SHA-256 provide a content fingerprint, not authentication. SpecSync compares selected OpenAPI operations, parameter requirements/types, request body requirements/media and documented responses. It does not resolve arbitrary references or prove schema compatibility.
 
 All illustrations are conceptual traces. Source: [core](../src/core/); evidence: [tests](../tests/unit/).
+
+## Live duration evidence (v2)
+
+When Jira returns a valid remaining estimate, convert seconds into modeled workdays using an explicit eight-hour day. Missing, invalid or out-of-range estimates fall back to three illustrative days; valid zero is retained. Optimization and all three Chronos timelines share the same duration map. The result reports estimate coverage, and new decision records persist model version, seed, sample count, deadline, disruption, mitigation and duration inputs. These are planning estimates, not historical calibration or a resource-capacity model. Existing strict decisions without v2 precision evidence require a fresh experiment.

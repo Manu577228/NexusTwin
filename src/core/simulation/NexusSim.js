@@ -90,6 +90,9 @@ export function simulate(graph, options = {}) {
     }
 
     const random = randomGenerator(seed);
+    // Assign random draws by stable ID, not graph insertion order. Equivalent
+    // graph snapshots must produce the same simulated experiment.
+    const sampleOrder = [...order].sort();
 
     const dependencies = new Map(
         order.map(id => [id, graph.getDependencies(id)])
@@ -97,6 +100,9 @@ export function simulate(graph, options = {}) {
 
     function calculate(mode) {
         const finish = new Map();
+        const factors = mode === 'worst' ? null : new Map(
+            sampleOrder.map(id => [id, 0.75 + random() * 0.5])
+        );
         let completion = 0;
 
         for (const id of order) {
@@ -113,7 +119,7 @@ export function simulate(graph, options = {}) {
 
             const factor = mode === 'worst'
                 ? 1.25
-                : 0.75 + random() * 0.5;
+                : factors.get(id);
 
             const disruption = Math.max(
                 0,
@@ -156,9 +162,21 @@ export function simulate(graph, options = {}) {
         p50: round(percentile(samples, 0.50)),
         p90: round(percentile(samples, 0.90)),
         p95: round(percentile(samples, 0.95)),
-        worstCase: round(calculate('worst')),
+        // Keep the actual bound for verification; rounding is presentation only.
+        worstCase: calculate('worst'),
         onTimeProbability: onTime / iterations,
         distribution: samples.map(round),
+        model: {
+            version: '2.0',
+            inputs: {
+                disruptions: Object.fromEntries(Object.entries(disruptions).sort()),
+                reductions: Object.fromEntries(Object.entries(reductions).sort()),
+                durations: Object.fromEntries(Object.entries(durations).sort()),
+                iterations,
+                seed,
+                deadline
+            }
+        },
         assumptions: {
             unit: 'days',
             defaultDuration: 3,

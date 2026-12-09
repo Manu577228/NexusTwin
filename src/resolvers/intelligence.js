@@ -49,6 +49,7 @@ import {
 import {
     compareTimelines
 } from '../core/simulation/Chronos.js';
+import { resolveDurations } from '../core/simulation/DurationModel.js';
 
 export function registerIntelligenceResolvers(resolver) {
     resolver.define('intelligence:run', async ({ payload, context }) => {
@@ -103,9 +104,11 @@ export function registerIntelligenceResolvers(resolver) {
         }
 
         const snapshot = createSnapshot(graph, source);
+        const { durations, basis: durationBasis } = resolveDurations(graph, source);
 
         const optimization = optimizeRecovery(graph, {
             disruptions,
+            durations,
             deadline,
             maxCost,
             seed,
@@ -116,6 +119,7 @@ export function registerIntelligenceResolvers(resolver) {
 
         const timelines = compareTimelines(graph, {
             disruptions,
+            durations,
             reductions: optimization.best?.reductions ?? {},
             deadline,
             seed,
@@ -151,7 +155,8 @@ export function registerIntelligenceResolvers(resolver) {
             optimization,
             timelines,
             truncated,
-            omittedDependencies
+            omittedDependencies,
+            durationBasis
         };
     });
 }

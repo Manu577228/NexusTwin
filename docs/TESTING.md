@@ -23,3 +23,7 @@ npm run build
 | contracts | Selected OpenAPI drift cases |
 
 These are unit tests, not browser or live tenant certification. Recorded UI evidence is available in the [README gallery](../README.md#product-screenshots). Pending independent runtime/connector verification: native Rovo action, Jira issue creation and duplicate protection, persisted history reload, cross-account/tenant access, external installation and exact final production revision.
+
+## v2 regression gate
+
+The regression suite covers equivalent-graph reproducibility, precise deadline boundaries, Jira remaining-estimate handling, consistent optimization/timeline inputs and persisted replay evidence. The verification workflow runs the unit suite and active frontend build for pushes and pull requests. A passing run is required before promoting this revision; no production deployment or tenant acceptance is claimed by this change.
