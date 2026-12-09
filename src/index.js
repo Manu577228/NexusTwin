@@ -85,3 +85,6 @@ export { analyzeOrganization }
 
 export { previewRecovery }
     from './integrations/rovo/RecoveryAgent.js';
+
+export { analyzeGoalImpact }
+    from './integrations/rovo/GoalImpactAgent.js';
