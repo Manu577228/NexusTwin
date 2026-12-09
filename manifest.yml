@@ -28,6 +28,9 @@ modules:
         Obtain the project, affected work items, delay, deadline and effort budget
         from the user before invoking it. Explain modeled probabilities and effort
         points, disclose incomplete coverage and distinguish infeasible recovery.
+        Use analyze-goal-impact when asked which actual organizational goals
+        are linked to a disruption. Disclose query caps, missing scopes and
+        unavailable or empty results; linked goals are not predicted failures.
         Direct users to Execution Center for explicit human approval.
 
         Disclose incomplete graph coverage.
@@ -39,6 +42,7 @@ modules:
       actions:
         - analyze-organization
         - preview-recovery
+        - analyze-goal-impact
 
   rovo:mcp:
     - key: nexustwin-mcp
@@ -46,6 +50,7 @@ modules:
       tools:
         - analyze-organization
         - preview-recovery
+        - analyze-goal-impact
 
   action:
     - key: analyze-organization
@@ -102,6 +107,23 @@ modules:
           required: false
           description: Require the modeled worst-case completion to meet the deadline. Defaults to false.
 
+    - key: analyze-goal-impact
+      name: Analyze linked goal exposure
+      function: nexustwin-goal-impact
+      actionVerb: GET
+      description: Read permission-filtered Atlassian goals linked to disrupted and downstream Jira work items via Teamwork Graph. Does not change goals or Jira.
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          required: true
+          description: An authorized live Jira project key, not DEMO.
+        componentKeys:
+          title: Disrupted work items
+          type: string
+          required: true
+          description: One to three comma-separated work item keys in this project.
+
   jira:globalPage:
     - key: nexustwin-hello-world-page
       resource: main
@@ -109,6 +131,8 @@ modules:
         function: resolver
       title: NexusTwin
   function:
+    - key: nexustwin-goal-impact
+      handler: index.analyzeGoalImpact
     - key: nexustwin-rovo-recovery
       handler: index.previewRecovery
     - key: nexustwin-rovo-analysis
@@ -137,3 +161,5 @@ permissions:
     - read:jira-work
     - write:jira-work
     - storage:app
+    - read:graph:issue:jira
+    - read:graph:goal:atlassian
