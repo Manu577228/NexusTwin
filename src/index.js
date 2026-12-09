@@ -82,3 +82,6 @@ export const handler = resolver.getDefinitions();
 
 export { analyzeOrganization }
     from './integrations/rovo/NexusAgent.js';
+
+export { previewRecovery }
+    from './integrations/rovo/RecoveryAgent.js';
