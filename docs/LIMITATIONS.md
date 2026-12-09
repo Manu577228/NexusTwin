@@ -6,4 +6,4 @@
 - Snapshot fingerprint is not an immutable version history; decision digest is not a signature. Rounded worst-case evidence can affect close comparisons.
 - Rovo and live execution need tenant acceptance. Human approval is mandatory; no autonomous changes to production systems.
 - OpenAPI comparison covers selected rules, not arbitrary reference resolution or full compatibility.
-- Documentation GIFs are illustrations. Product screenshots and independently verified external installation are not yet available here.
+- Documentation GIFs are illustrations. Recorded product screenshots are available in the [README gallery](../README.md#product-screenshots); independent external installation remains unverified.

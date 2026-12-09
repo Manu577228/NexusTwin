@@ -22,4 +22,4 @@ npm run build
 | decisions | Ownership, evidence and task construction |
 | contracts | Selected OpenAPI drift cases |
 
-These are unit tests, not browser or live tenant certification. Pending: screenshot/connector inspection, native Rovo action, Jira issue creation and duplicate protection, persisted history reload, cross-account/tenant access, external installation and exact final production revision.
+These are unit tests, not browser or live tenant certification. Recorded UI evidence is available in the [README gallery](../README.md#product-screenshots). Pending independent runtime/connector verification: native Rovo action, Jira issue creation and duplicate protection, persisted history reload, cross-account/tenant access, external installation and exact final production revision.

@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
 
-<p align="center"><sub><b>CONTENTS</b> &nbsp;01 <a href="#the-thesis">Thesis</a> · 02 <a href="#technology-stack">Stack</a> · 03 <a href="#installation">Install</a> · 04 <a href="#experience-in-90-seconds">90 seconds</a> · 05 <a href="#the-intelligence-loop">Loop</a> · 06 <a href="#algorithmic-engineering">Algorithms</a> · 07 <a href="#system-architecture">Architecture</a> · 08 <a href="#atlassian-rovo">Rovo</a> · 09 <a href="#security-and-evidence">Evidence</a> · 10 <a href="#repository-map">Map</a> · 11 <a href="#limitations-and-credits">Limits</a></sub></p>
+<p align="center"><sub><b>CONTENTS</b> &nbsp;01 <a href="#the-thesis">Thesis</a> · 02 <a href="#technology-stack">Stack</a> · 03 <a href="#installation">Install</a> · 04 <a href="#experience-in-90-seconds">90 seconds</a> · <a href="#product-screenshots">Screenshots</a> · 05 <a href="#the-intelligence-loop">Loop</a> · 06 <a href="#algorithmic-engineering">Algorithms</a> · 07 <a href="#system-architecture">Architecture</a> · 08 <a href="#atlassian-rovo">Rovo</a> · 09 <a href="#security-and-evidence">Evidence</a> · 10 <a href="#repository-map">Map</a> · 11 <a href="#limitations-and-credits">Limits</a></sub></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-01.svg" width="100%" alt="Chapter 1: The thesis"></p>
 
@@ -80,6 +80,41 @@ The existing app registration belongs to its owner. Other developers need author
 4. Review rejected candidates and save a feasible decision.
 
 Use live Jira only with an authorized project; synthetic decisions cannot create live recovery tasks. → [Detailed demo script](docs/DEMO.md)
+
+## Product screenshots
+
+The following frames are extracted from the recorded NexusTwin product demonstration inside Jira. They show the actual interface, not conceptual mockups. Captions and chapter labels are retained from the recording. Select any image to open the full-size screenshot.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/01-mission-control.jpg"><img src="docs/assets/screenshots/01-mission-control.jpg" alt="Mission Control: Editorial dashboard and resilience workflow" width="100%"></a><br><b>Mission Control</b> · 22s<br><sub>Editorial dashboard and resilience workflow</sub></td>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/02-digital-twin.jpg"><img src="docs/assets/screenshots/02-digital-twin.jpg" alt="Digital Twin: Directed dependencies and organizational topology" width="100%"></a><br><b>Digital Twin</b> · 44s<br><sub>Directed dependencies and organizational topology</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/03-risk-intelligence.jpg"><img src="docs/assets/screenshots/03-risk-intelligence.jpg" alt="Risk Intelligence: Structural risk and downstream exposure" width="100%"></a><br><b>Risk Intelligence</b> · 1:04<br><sub>Structural risk and downstream exposure</sub></td>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/04-blackswan.jpg"><img src="docs/assets/screenshots/04-blackswan.jpg" alt="BlackSwan Lab: Ranked single and paired disruption scenarios" width="100%"></a><br><b>BlackSwan Lab</b> · 1:13<br><sub>Ranked single and paired disruption scenarios</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/05-simulation-studio.jpg"><img src="docs/assets/screenshots/05-simulation-studio.jpg" alt="Simulation Studio: Seeded simulation and experiment constraints" width="100%"></a><br><b>Simulation Studio</b> · 1:26<br><sub>Seeded simulation and experiment constraints</sub></td>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/06-chronos.jpg"><img src="docs/assets/screenshots/06-chronos.jpg" alt="Chronos: Baseline, disrupted and recovered timelines" width="100%"></a><br><b>Chronos</b> · 1:37<br><sub>Baseline, disrupted and recovered timelines</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/07-recovery-optimizer.jpg"><img src="docs/assets/screenshots/07-recovery-optimizer.jpg" alt="Recovery Optimizer: Bounded search and infeasible strategy evidence" width="100%"></a><br><b>Recovery Optimizer</b> · 1:53<br><sub>Bounded search and infeasible strategy evidence</sub></td>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/08-axiom-verification.jpg"><img src="docs/assets/screenshots/08-axiom-verification.jpg" alt="Axiom Verification: Candidate constraint violations" width="100%"></a><br><b>Axiom Verification</b> · 2:04<br><sub>Candidate constraint violations</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/09-contract-intelligence.jpg"><img src="docs/assets/screenshots/09-contract-intelligence.jpg" alt="Contract Intelligence: OpenAPI comparison and compatibility assessment" width="100%"></a><br><b>Contract Intelligence</b> · 2:22<br><sub>OpenAPI comparison and compatibility assessment</sub></td>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/10-rovo-agent.jpg"><img src="docs/assets/screenshots/10-rovo-agent.jpg" alt="Native Rovo: NexusTwin Intelligence inside Jira" width="100%"></a><br><b>Native Rovo</b> · 2:38<br><sub>NexusTwin Intelligence inside Jira</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/11-execution-center.jpg"><img src="docs/assets/screenshots/11-execution-center.jpg" alt="Execution Center: Saved proposals and explicit approval boundary" width="100%"></a><br><b>Execution Center</b> · 2:57<br><sub>Saved proposals and explicit approval boundary</sub></td>
+    <td width="50%" align="center"><a href="docs/assets/screenshots/12-live-jira.jpg"><img src="docs/assets/screenshots/12-live-jira.jpg" alt="Live Jira integration: FAC example: 100 loaded items, 5,050 modeled scenarios" width="100%"></a><br><b>Live Jira integration</b> · 3:24<br><sub>FAC example: 100 loaded items, 5,050 modeled scenarios</sub></td>
+  </tr>
+</table>
+
+[Watch the full recorded walkthrough on Google Drive](https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link) · [Short YouTube demo](https://youtu.be/1ieIA7Sh2_E)
+
+The recording includes synthetic experiments and a live Jira read. Screenshots do not certify independent installation, real-world forecast accuracy or successful live recovery-task execution.
 
 <p align="center"><img src="docs/assets/dossier/sec-05.svg" width="100%" alt="Chapter 5: The intelligence loop"></p>
 
