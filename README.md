@@ -4,7 +4,7 @@
 <p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
 <p align="center"><a href="docs/DEMO.md">Judge walkthrough</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/ALGORITHMS.md">Algorithms</a> · <a href="docs/INSTALLATION.md">Installation</a> · <a href="docs/TESTING.md">Evidence</a></p>
 
-<p align="center"><a href="https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
 
 <p align="center"><a href="docs/TESTING.md"><img src="docs/assets/dossier/release-v2.1.0.svg" width="100%" alt="Production v2.1.0 — 9 December 2026. 77/77 tests passed, zero reported npm vulnerabilities, zero Forge lint issues, Runs on Atlassian eligible. Demo recording reflects the earlier 69-test checkpoint."></a></p>
 <p align="center"><sub><a href="https://github.com/Manu577228/NexusTwin/actions/runs/48326533201">Passing CI</a> · <a href="https://nexustwin-alpha.vercel.app/#evidence">Live release evidence</a> · <a href="docs/TESTING.md">Verification record</a></sub></p>
@@ -117,7 +117,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
   </tr>
 </table>
 
-[Watch the full recorded walkthrough on Google Drive](https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link) · [Short YouTube demo](https://youtu.be/1ieIA7Sh2_E)
+[Watch the full recorded walkthrough on Google Drive](https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link) · [Short YouTube demo](https://youtu.be/1ieIA7Sh2_E)
 
 The recording includes synthetic experiments and a live Jira read from before the v2.1.0 model upgrade. The screenshot gallery documents that earlier interface; it does not show the newly added duration-coverage line or certify independent installation, forecast accuracy or successful live recovery-task execution.
 
