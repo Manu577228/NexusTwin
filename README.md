@@ -18,7 +18,9 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 | --- | --- | --- | --- | --- |
 | Project graph | Single and paired failures | Seeded alternate timelines | Budget and deadline checks | Explicit human confirmation |
 
-> **Engineering checkpoint, 5 December 2026.** 69 unit tests passed; root and active frontend npm audits reported zero findings after remediation; Forge lint passed. Development v4.7.0 was deployed before the final legacy-tooling removal at [5437f32](https://github.com/Manu577228/NexusTwin/commit/5437f32ff9980173a78b925ebe33029cae6bf740). This is not a production certification.
+> **Production release v2.1.0 — 9 December 2026.** 77/77 unit tests passed, zero vulnerabilities reported by npm in the root and active frontend, TypeScript/Vite build passed, and Forge lint reported no issues. The owner's Forge CLI confirmed successful production deployment and eligibility for Runs on Atlassian. [Source checkpoint](https://github.com/Manu577228/NexusTwin/commit/5b8697d854a5108d5b6b326cac44ae346c396feb) · [Passing CI](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) · [Verification record](docs/TESTING.md). Independent tenant acceptance remains pending.
+
+**New in v2.1.0:** Live Jira remaining estimates now inform simulation when available, with explicit fallback coverage; seeded experiments are stable across equivalent graph insertion orders; Axiom uses unrounded worst-case bounds; saved decisions retain model version and replay inputs.
 
 <p align="center"><img src="docs/assets/dossier/sec-02.svg" width="100%" alt="Chapter 2: Technology stack"></p>
 
@@ -34,7 +36,7 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 | Persistence | Forge KVS 2.1.x |
 | Intelligence | JavaScript graph, simulation, optimization and verification engines |
 | AI | Native Rovo agent and read-only analysis action |
-| Testing | Node test runner; TypeScript build; Forge lint |
+| Testing | Node test runner; GitHub Actions; TypeScript/Vite build; Forge lint |
 
 <p align="center"><img src="docs/assets/dossier/sec-03.svg" width="100%" alt="Chapter 3: Installation"></p>
 
@@ -44,7 +46,7 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 
 [Privacy policy](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/privacy.html) · [Terms of service](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/terms.html)
 
-The owner confirmed production deployment on 5 December 2026 at 18:57 UTC. Independent installation has not yet been verified. Start with `DEMO` or an authorized Jira project key.
+Production v2.1.0 was deployed on 9 December 2026, as confirmed by the owner's Forge CLI. The release adds no new scopes or dependencies. Independent installation has not yet been verified. Start with `DEMO` or an authorized Jira project key.
 
 <details>
 <summary><b>Developer setup</b></summary>
@@ -114,7 +116,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 [Watch the full recorded walkthrough on Google Drive](https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link) · [Short YouTube demo](https://youtu.be/1ieIA7Sh2_E)
 
-The recording includes synthetic experiments and a live Jira read. Screenshots do not certify independent installation, real-world forecast accuracy or successful live recovery-task execution.
+The recording includes synthetic experiments and a live Jira read from before the v2.1.0 model upgrade. The screenshot gallery documents that earlier interface; it does not show the newly added duration-coverage line or certify independent installation, forecast accuracy or successful live recovery-task execution.
 
 <p align="center"><img src="docs/assets/dossier/sec-05.svg" width="100%" alt="Chapter 5: The intelligence loop"></p>
 
@@ -146,9 +148,10 @@ The arrows point from prerequisite to dependent. Red means modeled reachability,
 | `NexusGraph` / `NexusCascade` | BFS, adjacency sets, Kahn ordering | [graph](src/core/graph/NexusGraph.js) · [cascade](src/core/cascade/NexusCascade.js) |
 | `BlackSwan` | Enumerate singles and pairs | [source](src/core/scenarios/BlackSwan.js) |
 | `NexusRisk` | Weighted structural reach | [source](src/core/risk/NexusRisk.js) |
-| `NexusSim` / `Chronos` | Seeded DAG scheduling, matched timelines | [simulation](src/core/simulation/NexusSim.js) · [comparison](src/core/simulation/Chronos.js) |
+| `NexusSim` / `Chronos` | Seeded DAG scheduling, stable per-component draws, shared Jira duration inputs | [simulation](src/core/simulation/NexusSim.js) · [comparison](src/core/simulation/Chronos.js) |
 | `NexusOptimize` | Exhaustive three-level bounded search | [source](src/core/optimization/NexusOptimize.js) |
-| `Axiom` | Constraint filtering and violation evidence | [source](src/core/verification/Axiom.js) |
+| `Axiom` | Constraint filtering, full-precision worst-case bounds and violation evidence | [source](src/core/verification/Axiom.js) |
+| `DurationModel` | Jira remaining estimates converted at 8 work hours/day; 3-day fallback with coverage reporting | [source](src/core/simulation/DurationModel.js) |
 | `NexusState` | Canonical snapshot fingerprint | [source](src/core/state/NexusState.js) |
 | `SpecSync` | Selected OpenAPI drift rules | [source](src/core/contracts/SpecSync.js) |
 
@@ -179,14 +182,16 @@ NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action
 
 | Check | Recorded result | Basis |
 | --- | --- | --- |
-| Unit suite | 69 passed, 0 failed | Automated |
-| Root npm audit | 0 reported after removing legacy ESLint | Automated |
-| Active frontend npm audit | 0 reported at the previous checkpoint | Automated |
-| Forge lint | No issues | Automated |
-| Development deployment | v4.7.0; eligible for Runs on Atlassian per CLI | Forge CLI |
+| Unit suite | 77 passed, 0 failed (9 December 2026) | Owner's local test output |
+| GitHub Actions | Unit suite and frontend build passed | [CI run](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) |
+| Root npm audit | 0 vulnerabilities reported during npm ci | Owner's local output |
+| Active frontend npm audit | 0 vulnerabilities reported during npm ci | Owner's local output |
+| TypeScript / Vite | Production build passed | CI and local output |
+| Forge lint | No issues | Owner's Forge CLI |
 | Live Jira read and simulation | FAC (100 loaded items, 5,050 scenarios); NEXUS (4 items, 2 blocking links, 10 scenarios, 100% maximum reach) | Owner confirmed |
 | Decision persistence | Saved live simulation decision | Owner confirmed |
-| Production deployment | 5 December 2026, 18:57 UTC | Owner confirmed |
+| Production deployment | v2.1.0 · 9 December 2026 | Owner's Forge CLI |
+| Runs on Atlassian | Production v2.1.0 eligible | Owner's Forge CLI |
 | Live Jira writes / external install | Not independently verified | Unverified |
 
 [Security model](docs/SECURITY.md) · [Testing and reproduction](docs/TESTING.md)
@@ -213,7 +218,7 @@ The legacy `static/hello-world` directory is not the active manifest resource an
 
 <img src="docs/assets/dossier/note.svg" width="100%" alt="A verified decision is only as strong as the assumptions it was tested against.">
 
-This prototype uses bounded graph coverage, illustrative costs and uncalibrated duration uncertainty. No real failure probabilities, guaranteed delivery dates or autonomous remediation are claimed. See [limitations](docs/LIMITATIONS.md). All animations are schematic; they are not screenshots of the deployed app. The cover figure is an illustrative topology, not AtlasPay data.
+This production-deployed hackathon application uses bounded graph coverage, available Jira remaining estimates with an illustrative fallback, illustrative costs and uncalibrated duration uncertainty. No real failure probabilities, guaranteed delivery dates or autonomous remediation are claimed. See [limitations](docs/LIMITATIONS.md). All animations are schematic; they are not screenshots of the deployed app. The cover figure is an illustrative topology, not AtlasPay data.
 
 ---
 

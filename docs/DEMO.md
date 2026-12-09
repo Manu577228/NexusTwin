@@ -14,3 +14,7 @@
 Suggested rehearsal: PAY-101, eight-day disruption, 15-day deadline, ten effort points, 90% modeled on-time threshold. Confirm results in the actual UI before recording; this is an illustrative configuration, not a verified screen capture. A synthetic decision cannot execute a Jira write. For a separate live demonstration, use an authorized test project with known blocking links and a valid issue type ID. Verify Rovo and the full write path before presenting them as working demonstrations.
 
 The documentation GIFs illustrate algorithms, not actual UI recordings. See the [actual product screenshot gallery](../README.md#product-screenshots) and the [full recorded walkthrough](https://drive.google.com/file/d/1mL1eUff9de_jWWzEYQC9QoWLlkk0isbQ/view?usp=drive_link).
+
+## Production v2.1.0 follow-up
+
+For a live smoke test, load an authorized Jira project with blocking links and populated remaining-time estimates. Run Simulation Studio, check the reported estimate/fallback coverage, compare Chronos timelines, and verify a recovery proposal in Axiom. Save a new decision if needed: legacy strict decisions require recomputation under the v2 precision model. The existing recording predates these improvements; live verification of the upgraded behavior remains pending.

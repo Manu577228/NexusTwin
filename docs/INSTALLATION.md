@@ -8,7 +8,7 @@
 
 [Privacy policy](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/privacy.html) · [Terms of service](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/terms.html)
 
-Independent installation has not been verified. Production deployment was confirmed by the owner on 5 December 2026.
+Independent installation has not been verified. The owner's Forge CLI confirmed production v2.1.0 on 9 December 2026 and Runs on Atlassian eligibility. No scope changes were introduced in this release. See [verification record](TESTING.md).
 
 ## B / Authorized developer
 
