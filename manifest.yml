@@ -24,14 +24,8 @@ modules:
 
         Never approve or execute recovery actions.
 
-        Use preview-recovery for read-only scenario and recovery analysis.
-        Obtain the project, affected work items, delay, deadline and effort budget
-        from the user before invoking it. Explain modeled probabilities and effort
-        points, disclose incomplete coverage and distinguish infeasible recovery.
-        Use analyze-goal-impact when asked which actual organizational goals
-        are linked to a disruption. Disclose query caps, missing scopes and
-        unavailable or empty results; linked goals are not predicted failures.
-        Direct users to Execution Center for explicit human approval.
+        Direct users to Simulation Studio for recovery planning
+        and Execution Center for explicit human approval.
 
         Disclose incomplete graph coverage.
 
@@ -41,16 +35,6 @@ modules:
         - Identify the worst disruption scenario
       actions:
         - analyze-organization
-        - preview-recovery
-        - analyze-goal-impact
-
-  rovo:mcp:
-    - key: nexustwin-mcp
-      name: NexusTwin Intelligence MCP
-      tools:
-        - analyze-organization
-        - preview-recovery
-        - analyze-goal-impact
 
   action:
     - key: analyze-organization
@@ -65,65 +49,6 @@ modules:
           required: true
           description: Jira project key or DEMO for synthetic data.
 
-    - key: preview-recovery
-      name: Preview disruption recovery
-      function: nexustwin-rovo-recovery
-      actionVerb: GET
-      description: Calculate a read-only disruption simulation and constraint-checked recovery recommendation. Never creates or approves Jira tasks.
-      inputs:
-        projectKey:
-          title: Jira project key
-          type: string
-          required: true
-          description: Jira project key or DEMO for explicitly requested synthetic data.
-        componentKeys:
-          title: Affected work items
-          type: string
-          required: true
-          description: One to three comma-separated work item keys in the selected project.
-        delayDays:
-          title: Delay in workdays per affected item
-          type: number
-          required: true
-          description: Modeled disruption delay between 0 and 30 workdays.
-        deadlineDays:
-          title: Deadline in workdays
-          type: number
-          required: true
-          description: Modeled project completion deadline between 1 and 365 workdays.
-        maxEffort:
-          title: Recovery effort budget
-          type: number
-          required: true
-          description: Illustrative effort points between 0 and 100, not money or person-hours.
-        minProbability:
-          title: Minimum modeled on-time probability
-          type: number
-          required: false
-          description: Fraction between 0 and 1; defaults to 0.9.
-        requireWorstCase:
-          title: Require modeled worst-case deadline
-          type: boolean
-          required: false
-          description: Require the modeled worst-case completion to meet the deadline. Defaults to false.
-
-    - key: analyze-goal-impact
-      name: Analyze linked goal exposure
-      function: nexustwin-goal-impact
-      actionVerb: GET
-      description: Read permission-filtered Atlassian goals linked to disrupted and downstream Jira work items via Teamwork Graph. Does not change goals or Jira.
-      inputs:
-        projectKey:
-          title: Jira project key
-          type: string
-          required: true
-          description: An authorized live Jira project key, not DEMO.
-        componentKeys:
-          title: Disrupted work items
-          type: string
-          required: true
-          description: One to three comma-separated work item keys in this project.
-
   jira:globalPage:
     - key: nexustwin-hello-world-page
       resource: main
@@ -131,10 +56,6 @@ modules:
         function: resolver
       title: NexusTwin
   function:
-    - key: nexustwin-goal-impact
-      handler: index.analyzeGoalImpact
-    - key: nexustwin-rovo-recovery
-      handler: index.previewRecovery
     - key: nexustwin-rovo-analysis
       handler: index.analyzeOrganization
     - key: resolver
@@ -143,13 +64,6 @@ resources:
   - key: main
     path: static/mission-control/build
 app:
-  rovo:
-    tag: nexus
-    description: Analyze Jira dependencies, simulate disruptions and preview recovery strategies
-    keywords:
-      - resilience
-      - simulation
-      - recovery
   runtime:
     name: nodejs24.x
     memoryMB: 256
@@ -161,5 +75,3 @@ permissions:
     - read:jira-work
     - write:jira-work
     - storage:app
-    - read:graph:issue:jira
-    - read:graph:goal:atlassian
