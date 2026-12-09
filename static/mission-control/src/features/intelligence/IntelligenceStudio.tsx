@@ -75,6 +75,7 @@ interface IntelligenceResult {
   };
   truncated: boolean;
   omittedDependencies: number;
+  durationBasis?: { estimatedNodes: number; fallbackNodes: number; hoursPerDay: number; fallbackDays: number };
   timelines: {
     baseline: Simulation;
     disrupted: Simulation;
@@ -395,6 +396,7 @@ export default function IntelligenceStudio({ mode, onNavigate }: { mode: Mode; o
             )}
 
             <p>Source: {result.snapshot.source}</p>
+            {result.durationBasis && <p>Duration basis: {result.durationBasis.estimatedNodes} components with Jira remaining estimates · {result.durationBasis.fallbackNodes} using the {result.durationBasis.fallbackDays}-day illustrative default. Estimates use {result.durationBasis.hoursPerDay} work hours per modeled day; not historical forecasts.</p>}
 
             <code className="snapshot-hash">
               {result.snapshot.snapshotId}
@@ -529,9 +531,7 @@ export default function IntelligenceStudio({ mode, onNavigate }: { mode: Mode; o
 
             <small>
               Verification applies only to the encoded
-              model constraints. Results use illustrative
-              task durations, uncertainty and mitigation costs,
-              not calibrated historical forecasts.
+              model constraints. Results use available Jira remaining estimates or illustrative defaults, with illustrative uncertainty and mitigation costs. They are not calibrated historical forecasts.
             </small>
           </section>}
         </>

@@ -60,7 +60,8 @@ export function createDecisionRecord({
             p90: candidate.simulation.p90,
             worstCase: candidate.simulation.worstCase,
             onTimeProbability:
-                candidate.simulation.onTimeProbability
+                candidate.simulation.onTimeProbability,
+            ...(candidate.simulation.model ? { model: candidate.simulation.model } : {})
         },
         verification
     };
@@ -91,6 +92,13 @@ export function validateDecision(record, owner) {
 
     if (digest !== record.digest) {
         throw new Error('Decision evidence integrity failure');
+    }
+
+    // Pre-v2 strict decisions stored a rounded worst-case value. They must
+    // be recomputed before approval rather than trusted at a close boundary.
+    if (record.evidence.constraints.requireWorstCase &&
+        record.evidence.simulation.model?.version !== '2.0') {
+        throw new Error('Legacy strict decision requires a new experiment');
     }
 
     const verification = verifyRecovery({

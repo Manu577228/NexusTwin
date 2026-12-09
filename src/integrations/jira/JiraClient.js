@@ -50,7 +50,8 @@ export async function fetchJiraIssues(projectKey) {
                 'issuetype',
                 'status',
                 'priority',
-                'issuelinks'
+                'issuelinks',
+                'timetracking'
             ]
         };
 

@@ -26,6 +26,7 @@
 import {
     NexusGraph
 } from '../../core/graph/NexusGraph.js';
+import { remainingEstimateDays } from '../../core/simulation/DurationModel.js';
 
 export function buildJiraGraph(issues) {
     const graph = new NexusGraph();
@@ -36,6 +37,7 @@ export function buildJiraGraph(issues) {
         if (!issue.key || known.has(issue.key)) continue;
 
         const fields = issue.fields ?? {};
+        const remainingDays = remainingEstimateDays(fields.timetracking?.remainingEstimateSeconds);
 
         graph.addNode({
             id: issue.key,
@@ -44,7 +46,8 @@ export function buildJiraGraph(issues) {
             type: fields.issuetype?.name ?? 'Unknown',
             status: fields.status?.name ?? 'Unknown',
             priority: fields.priority?.name ?? 'Unknown',
-            source: 'jira'
+            source: 'jira',
+            ...(remainingDays === null ? {} : { remainingEstimateDays: remainingDays })
         });
 
         known.add(issue.key);

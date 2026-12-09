@@ -34,7 +34,8 @@ export function optimizeRecovery(graph, options) {
         minProbability = 0.9,
         requireWorstCase = false,
         seed = 42,
-        iterations = 500
+        iterations = 500,
+        durations = {}
     } = options;
 
     const ids = Object.keys(disruptions).sort();
@@ -62,6 +63,7 @@ export function optimizeRecovery(graph, options) {
             const simulation = simulate(graph, {
                 disruptions,
                 reductions,
+                durations,
                 deadline,
                 seed,
                 iterations
