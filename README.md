@@ -117,7 +117,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
   </tr>
 </table>
 
-[Watch the full recorded walkthrough on Google Drive](https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link) · [Short YouTube demo](https://youtu.be/1ieIA7Sh2_E)
+[Watch the full recorded walkthrough on Google Drive](https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link) · [Short YouTube demo](https://youtu.be/9xYdDPa3ROs?si=dSLe-BuClKYFp0L0)
 
 The recording includes synthetic experiments and a live Jira read from before the v2.1.0 model upgrade. The screenshot gallery documents that earlier interface; it does not show the newly added duration-coverage line or certify independent installation, forecast accuracy or successful live recovery-task execution.
 
