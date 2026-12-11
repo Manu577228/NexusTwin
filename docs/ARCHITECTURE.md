@@ -19,9 +19,19 @@ flowchart TD
  H --> V[Refetch and compare snapshot]
  V --> J
  RO[Rovo agent] --> B
- classDef mono fill:#f5f5f5,stroke:#111,color:#111
- class UI,R,J,G,T,B,S,O,A,K,H,V,RO mono
- linkStyle default stroke:#bc2626,stroke-width:2px
+ classDef blue fill:#EAF2FF,stroke:#0052CC,color:#172B4D
+ classDef purple fill:#F1EEFF,stroke:#6554C0,color:#172B4D
+ classDef cyan fill:#E5F7FA,stroke:#007C91,color:#172B4D
+ classDef amber fill:#FFF4D8,stroke:#946200,color:#172B4D
+ classDef green fill:#E7F7EF,stroke:#16784A,color:#172B4D
+ classDef red fill:#FDECEF,stroke:#B42335,color:#172B4D
+ class UI,R,J,V blue
+ class G,T,RO purple
+ class S cyan
+ class O amber
+ class A,K,H green
+ class B red
+ linkStyle default stroke:#64748B,stroke-width:2px
 ```
 
 ## Boundary details
