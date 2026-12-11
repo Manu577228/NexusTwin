@@ -1,3 +1,28 @@
+# Nexa — live voice setup
+
+Nexa is a separate documentation ambassador, not the Jira-native Rovo agent.
+
+## Live public guide
+
+Open https://nexustwin-voice-guide.vercel.app. Select Enable neural voice, allow the first model download, then ask by microphone or type a question. The page selects answers from curated NexusTwin facts and synthesizes new audio with Kokoro-82M (female voice af_heart) using kokoro-js 1.2.1, quantized q8, WASM. No paid speech credits or visitor API keys are needed. The model and runtime are downloaded from public hosting services; synthesis is local. Speech recognition depends on browser support and may use an online speech service. Text remains available if audio fails. The original recorded tour is retained.
+
+To run locally, serve the repo root with `python3 -m http.server 8000` and open `http://localhost:8000/ambassador/`.
+
+## Boundaries
+
+This is a turn-based, retrieval-based question-and-answer interface, not a general-purpose LLM or full-duplex agent. Questions are matched against curated project facts. Unknown questions should be declined. No access to live Jira data, no approval or task execution. End-to-end microphone and audio playback remain unverified. Never enter credentials or private Jira data.
+
+## Dependencies and references
+
+- [Kokoro JavaScript](https://www.npmjs.com/package/kokoro-js)
+- [Kokoro ONNX model](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX)
+- [Browser speech recognition](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition)
+- [Knowledge base](KNOWLEDGE_BASE.md)
+
+## Earlier optional ElevenLabs setup
+
+The following historical instructions are retained for reference only; the current page uses Kokoro, not the ElevenLabs widget. Enabling ElevenLabs would require implementing a separate integration and configuring an account.
+
 # Nexa: setup guide
 
 Nexa is a documentation ambassador for NexusTwin, not the native Rovo agent. GitHub cannot execute a live voice conversation in README Markdown.
