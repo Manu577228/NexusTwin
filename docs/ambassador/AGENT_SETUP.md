@@ -1,4 +1,14 @@
-# Nexa — live voice setup
+# Nexa — current voice guide and setup
+
+[Open Nexa](https://nexustwin-voice-guide.vercel.app/) · [Source](../../ambassador/index.html) · [Knowledge base](KNOWLEDGE_BASE.md)
+
+**Current deployed edition (December 11, 2026):** black / ivory / silver interface, animated vector runner and orb, instant browser speech as default. Google Indian English Female is preferred, followed by Google US English and available system voices. Chrome may not expose either voice. Select the available voice and preview it; default pace is 0.92×. No model download or paid speech API in default mode. Optional Kokoro Heart is explicitly selectable and can take time to initialize. The earlier Fish Audio route and full static-audio build are historical experiments, not part of the current standalone deployment.
+
+Click Enter & hear Nexa to unlock browser audio. Ask by text or opt-in microphone. Continuous conversation resumes listening after the spoken answer; Stop or hiding the tab ends the session. Local run: `python3 -m http.server 8000` from repository root, then open `http://localhost:8000/ambassador/`. 50 curated topics and 208 selected public documentation passages; seven chapter transcripts and original archived Priti tour. No live Jira access or writes. Deterministic retrieval is not an unrestricted LLM. Do not enter private information. Actual browser audio and rendering vary.
+
+<details>
+<summary>Historical setup notes (superseded voice/deployment instructions retained for provenance)</summary>
+
 
 ## Current voice deployment — December 11, 2026
 
@@ -84,3 +94,6 @@ Hi, I'm Nexa, NexusTwin's guide. I can walk you through the demo in about a minu
 7. **The evidence.** Seventy seven of seventy seven unit tests pass, continuous integration is green, npm reports zero vulnerabilities, and Forge lint is clean. Not yet independently verified: installation by someone else, and live recovery task creation.
 
 Update the knowledge base, narration and evidence statements when project verification changes.
+
+
+</details>
