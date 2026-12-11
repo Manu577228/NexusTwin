@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DIR = ROOT / "docs/assets/dossier"
 NAMES = ["architecture"]
 WIDTH, HEIGHT = 3840, 2160
-RED = (215, 25, 32)
+SIGNAL = (101, 84, 192)
 FRAMES = 12
 NS = "{http://www.w3.org/2000/svg}"
 
@@ -41,8 +41,8 @@ def render(name):
             t = .13 + .74 * (((i + j*2) % FRAMES) / (FRAMES-1))
             p = path.point(t)
             x, y = round(ox + (p.real-x0)*scale), round(oy + (p.imag-y0)*scale)
-            draw.ellipse((x-15,y-15,x+15,y+15),fill="white",outline=RED,width=4)
-            draw.ellipse((x-7,y-7,x+7,y+7),fill=RED)
+            draw.ellipse((x-15,y-15,x+15,y+15),fill="white",outline=SIGNAL,width=4)
+            draw.ellipse((x-7,y-7,x+7,y+7),fill=SIGNAL)
         frames.append(frame.quantize(palette=palette,dither=Image.Dither.NONE))
     output = DIR / (name + ".gif")
     frames[0].save(output,save_all=True,append_images=frames[1:],duration=180,loop=0,optimize=True,disposal=1)
