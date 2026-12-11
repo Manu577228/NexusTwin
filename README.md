@@ -26,7 +26,7 @@
 <p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
 
 <p align="center">
-  <a href="#meet-nexa-the-ai-ambassador">Meet Nexa</a> ·
+  <a href="https://nexustwin-voice-guide.vercel.app">Listen to Nexa</a> ·
   <a href="docs/DEMO.md">Judge walkthrough</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
   <a href="docs/ALGORITHMS.md">Algorithms</a> ·
@@ -85,20 +85,20 @@
 
 ## Meet Nexa, the AI ambassador
 
-<p align="center"><a href="docs/ambassador/AGENT_SETUP.md"><img src="docs/assets/figures/fig-10-ambassador.svg" width="100%" alt="Meet Nexa, NexusTwin's voice ambassador. Explore the seven-chapter guided demo and setup."></a></p>
+<p align="center"><a href="https://nexustwin-voice-guide.vercel.app"><img src="docs/assets/figures/fig-10-ambassador.svg" width="100%" alt="Meet Nexa, NexusTwin's voice ambassador. Explore the seven-chapter guided demo and setup."></a></p>
 
 **A voice-guided introduction to NexusTwin, built for judges and technical reviewers.** GitHub cannot run JavaScript or host a live voice conversation inside a README. Nexa therefore ships as a separate static page with a readable, seven-chapter narrated tour.
 
 | Experience | Availability |
 | --- | --- |
-| Guided tour with browser speech synthesis | Included in the source; no account or API key required on supported browsers |
-| Individual chapter narration and transcripts | Included in the source |
+| Guided tour with browser speech synthesis | Hosted voice guide; no account or API key required on supported browsers |
+| Individual chapter narration and transcripts | Available on the hosted voice guide |
 | Ask Nexa about algorithms, architecture or evidence | Optional ElevenLabs agent integration; not connected yet |
 | Native Jira intelligence | Existing read-only Rovo agent, separate from Nexa |
 
-**[Explore the ambassador source](ambassador/index.html)** · **[Setup and system prompt](docs/ambassador/AGENT_SETUP.md)** · **[Project knowledge base](docs/ambassador/KNOWLEDGE_BASE.md)**
+**[▶ Listen to Nexa — open the voice guide](https://nexustwin-voice-guide.vercel.app)** · [Ambassador source](ambassador/index.html) · **[Setup and system prompt](docs/ambassador/AGENT_SETUP.md)** · **[Project knowledge base](docs/ambassador/KNOWLEDGE_BASE.md)**
 
-To run the guided tour locally, clone the repository and run `python3 -m http.server 8000` from its root, then open `http://localhost:8000/ambassador/`. The public hosted page and conversational agent are not yet verified or configured. The optional integration is documentation-only and does not access live Jira data or approve recovery.
+To run the guided tour locally, clone the repository and run `python3 -m http.server 8000` from its root, then open `http://localhost:8000/ambassador/`. The standalone narration page is deployed on Vercel; browser audio playback has not been independently tested. The optional live conversational agent is not yet configured. The optional integration is documentation-only and does not access live Jira data or approve recovery.
 
 <details>
 <summary><b>Read the seven-chapter narration map</b></summary>
