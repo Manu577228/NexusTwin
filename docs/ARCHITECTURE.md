@@ -1,6 +1,8 @@
 # Architecture / 07
 
-![Control plane](assets/dossier/architecture.gif)
+![Control plane](assets/dossier/architecture.svg)
+
+[Animated 4K version](assets/dossier/architecture.gif) · [Twelve vector plates](ATLAS.md)
 
 NexusTwin runs as Jira Custom UI and Forge functions. The manifest maps the Jira global page to static/mission-control/build. React invokes named resolvers through Forge Bridge; Jira reads and writes use the requesting user's authorization. Forge KVS holds owner-scoped decision records.
 
