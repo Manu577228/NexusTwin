@@ -1,29 +1,133 @@
+<a id="top"></a>
+
 <p align="center"><img src="docs/assets/dossier/hero.svg" width="100%" alt="NexusTwin — Organizational Resilience Intelligence. Break the simulation. Not the organization."></p>
 
-<p align="center"><b>A digital twin for understanding dependencies, exploring disruptions and evaluating recovery before acting.</b></p>
+<h1 align="center">NexusTwin</h1>
+
+<p align="center"><b>A digital twin for your Jira dependencies.<br>Understand the blast radius. Rehearse the disruption. Verify the recovery. Then decide.</b></p>
+
+<p align="center">
+  <img alt="Release" src="https://img.shields.io/badge/Production-v2.1.0-0052CC?style=for-the-badge">
+  <img alt="Tests" src="https://img.shields.io/badge/Tests-77%2F77_passing-2EA44F?style=for-the-badge">
+  <img alt="Forge lint" src="https://img.shields.io/badge/Forge_lint-0_issues-2EA44F?style=for-the-badge">
+  <img alt="npm audit" src="https://img.shields.io/badge/npm_audit-0_vulnerabilities-2EA44F?style=for-the-badge">
+</p>
+<p align="center">
+  <img alt="Atlassian Forge" src="https://img.shields.io/badge/Atlassian-Forge-0052CC?style=flat-square&logo=atlassian&logoColor=white">
+  <img alt="Runs on Atlassian" src="https://img.shields.io/badge/Runs_on_Atlassian-eligible-0052CC?style=flat-square">
+  <img alt="Rovo" src="https://img.shields.io/badge/Native-Rovo_agent-6554C0?style=flat-square">
+  <img alt="Node" src="https://img.shields.io/badge/Node.js-24-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-18.3.1-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9.3-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-8.4.1-646CFF?style=flat-square&logo=vite&logoColor=white">
+  <img alt="Codegeist" src="https://img.shields.io/badge/Codegeist-2026-172B4D?style=flat-square">
+</p>
+
 <p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
-<p align="center"><a href="docs/DEMO.md">Judge walkthrough</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/ALGORITHMS.md">Algorithms</a> · <a href="docs/INSTALLATION.md">Installation</a> · <a href="docs/TESTING.md">Evidence</a></p>
+
+<p align="center">
+  <a href="docs/DEMO.md">Judge walkthrough</a> ·
+  <a href="docs/ARCHITECTURE.md">Architecture</a> ·
+  <a href="docs/ALGORITHMS.md">Algorithms</a> ·
+  <a href="docs/INSTALLATION.md">Installation</a> ·
+  <a href="docs/TESTING.md">Evidence</a> ·
+  <a href="docs/SECURITY.md">Security</a> ·
+  <a href="docs/LIMITATIONS.md">Limitations</a>
+</p>
 
 <p align="center"><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
 
 <p align="center"><a href="docs/TESTING.md"><img src="docs/assets/dossier/release-v2.1.0.svg" width="100%" alt="Production v2.1.0 — 9 December 2026. 77/77 tests passed, zero reported npm vulnerabilities, zero Forge lint issues, Runs on Atlassian eligible. Demo recording reflects the earlier 69-test checkpoint."></a></p>
 <p align="center"><sub><a href="https://github.com/Manu577228/NexusTwin/actions/runs/48326533201">Passing CI</a> · <a href="https://nexustwin-alpha.vercel.app/#evidence">Live release evidence</a> · <a href="docs/TESTING.md">Verification record</a></sub></p>
 
-<p align="center"><sub><b>CONTENTS</b> &nbsp;01 <a href="#the-thesis">Thesis</a> · 02 <a href="#technology-stack">Stack</a> · 03 <a href="#installation">Install</a> · 04 <a href="#experience-in-90-seconds">90 seconds</a> · <a href="#product-screenshots">Screenshots</a> · 05 <a href="#the-intelligence-loop">Loop</a> · 06 <a href="#algorithmic-engineering">Algorithms</a> · 07 <a href="#system-architecture">Architecture</a> · 08 <a href="#atlassian-rovo">Rovo</a> · 09 <a href="#security-and-evidence">Evidence</a> · 10 <a href="#repository-map">Map</a> · 11 <a href="#limitations-and-credits">Limits</a></sub></p>
+---
+
+## Table of contents
+
+| # | Chapter | What you will find |
+| :-: | --- | --- |
+| 00 | [Judge fast lane](#judge-fast-lane) | The 3-minute path through everything that matters |
+| 01 | [The thesis](#the-thesis) | The problem, the idea, the five-step loop |
+| 02 | [Why it is different](#why-nexustwin-is-different) | What it does that a dashboard or a chatbot does not |
+| 03 | [Technology stack](#technology-stack) | Every layer and version |
+| 04 | [Installation](#installation) | One-click install and full developer setup |
+| 05 | [Experience in 90 seconds](#experience-in-90-seconds) | The shortest demo |
+| 06 | [Step-by-step guide](#step-by-step-guide) | A complete 12-stage tour with expected results |
+| 07 | [Product screenshots](#product-screenshots) | Real frames from the recorded demo |
+| 08 | [The intelligence loop](#the-intelligence-loop) | How a failure propagates |
+| 09 | [Algorithmic engineering](#algorithmic-engineering) | All nine engines, with the math of scenario counts |
+| 10 | [System architecture](#system-architecture) | Diagrams, data flow, trust boundaries |
+| 11 | [Atlassian Rovo](#atlassian-rovo) | The native agent and what it may and may not do |
+| 12 | [Security and evidence](#security-and-evidence) | Every claim next to its proof |
+| 13 | [Honesty ledger](#honesty-ledger) | Exactly what is and is not claimed |
+| 14 | [Repository map](#repository-map) | Where everything lives |
+| 15 | [Troubleshooting and FAQ](#troubleshooting-and-faq) | Fixes and answers |
+| 16 | [Glossary](#glossary) | Plain-language definitions |
+| 17 | [Limitations and credits](#limitations-and-credits) | The boundaries of the model |
+
+---
+
+## Judge fast lane
+
+> [!TIP]
+> Short on time? This is the path that shows the whole product in about three minutes.
+
+| Minutes | Do this | You will see |
+| :-: | --- | --- |
+| 0:00 | Watch the [recorded walkthrough](https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link) or the [short YouTube demo](https://youtu.be/9xYdDPa3ROs?si=dSLe-BuClKYFp0L0) | The product running inside Jira |
+| 1:00 | Open [Experience in 90 seconds](#experience-in-90-seconds) | A synthetic company, AtlasPay, ready to explore |
+| 2:00 | Read the [Honesty ledger](#honesty-ledger) | Every claim, scoped to what was actually verified |
+| 3:00 | Open the [CI run](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) | Unit suite and frontend build passing |
+
+<p align="right"><a href="#top">↑ back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-01.svg" width="100%" alt="Chapter 1: The thesis"></p>
 
 ## The thesis
 
-A work item rarely fails in isolation. Its dependents may lose time, a release may slip, and an apparently local decision can become an organizational problem. NexusTwin represents Jira blocking relationships as a directed graph, evaluates modeled disruptions, and presents recovery options with explicit constraints and evidence.
+A work item rarely fails in isolation. Its dependents may lose time, a release may slip, and an apparently local decision can become an organizational problem. Jira already records *what blocks what*. Nobody can see what that adds up to.
+
+**NexusTwin turns Jira blocking relationships into a living directed graph**, evaluates modeled disruptions on it, and presents recovery options with explicit constraints and evidence, so that people decide with the consequences already in front of them.
+
+### The five-step loop
 
 | 01 Observe | 02 Disrupt | 03 Simulate | 04 Verify | 05 Approve |
 | --- | --- | --- | --- | --- |
 | Project graph | Single and paired failures | Seeded alternate timelines | Budget and deadline checks | Explicit human confirmation |
+| *What depends on what?* | *What if this breaks, or these two?* | *How could the schedule play out?* | *Does a recovery actually fit the limits?* | *A person decides. Always.* |
 
+> [!IMPORTANT]
 > **Production release v2.1.0 — 9 December 2026.** 77/77 unit tests passed, zero vulnerabilities reported by npm in the root and active frontend, TypeScript/Vite build passed, and Forge lint reported no issues. The owner's Forge CLI confirmed successful production deployment and eligibility for Runs on Atlassian. [Source checkpoint](https://github.com/Manu577228/NexusTwin/commit/5b8697d854a5108d5b6b326cac44ae346c396feb) · [Passing CI](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) · [Verification record](docs/TESTING.md). Independent tenant acceptance remains pending.
 
-**New in v2.1.0:** Live Jira remaining estimates now inform simulation when available, with explicit fallback coverage; seeded experiments are stable across equivalent graph insertion orders; Axiom uses unrounded worst-case bounds; saved decisions retain model version and replay inputs.
+### New in v2.1.0
+
+| Upgrade | What it means for you |
+| --- | --- |
+| **Live Jira remaining estimates** | Simulation uses real remaining estimates when available, with explicit fallback coverage reporting |
+| **Order-stable seeds** | Seeded experiments are stable across equivalent graph insertion orders, so the same question gives the same answer |
+| **Unrounded Axiom bounds** | Verification uses full-precision worst-case bounds, so nothing passes on a rounding error |
+| **Replayable decisions** | Saved decisions retain the model version and replay inputs |
+
+<p align="right"><a href="#top">↑ back to top</a></p>
+
+## Why NexusTwin is different
+
+| A typical dashboard | A generic AI chatbot | **NexusTwin** |
+| --- | --- | --- |
+| Shows counts and status | Writes confident prose | **Computes** reach, scenarios and timelines on a real graph |
+| Reports what happened | May invent causes | Evaluates **what could happen**, with seeds you can replay |
+| No notion of limits | No notion of limits | **Budget and deadline constraints** filter every recovery candidate |
+| Hides rejected options | Rarely shows alternatives | **Shows rejected candidates** and the evidence for rejecting them |
+| Acts or does not | May act without asking | **Never executes without explicit human confirmation** |
+| Claims accuracy | Claims fluency | **Scopes every claim** to what was verified, and says what was not |
+
+### Design principles
+
+1. **Compute, don't guess.** Every number on screen comes from a deterministic engine, not from a language model.
+2. **Show the rejected.** A recovery plan is only trustworthy if you can see what was ruled out and why.
+3. **Reproducible by default.** Seeded simulation means a colleague can replay your experiment exactly.
+4. **Humans hold the pen.** The system proposes. A person approves.
+5. **Say what you did not verify.** The honesty ledger is part of the product.
 
 <p align="center"><img src="docs/assets/dossier/sec-02.svg" width="100%" alt="Chapter 2: Technology stack"></p>
 
@@ -41,20 +145,51 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 | AI | Native Rovo agent and read-only analysis action |
 | Testing | Node test runner; GitHub Actions; TypeScript/Vite build; Forge lint |
 
+<p align="right"><a href="#top">↑ back to top</a></p>
+
 <p align="center"><img src="docs/assets/dossier/sec-03.svg" width="100%" alt="Chapter 3: Installation"></p>
 
 ## Installation
+
+### Option A — One-click install (recommended)
 
 **[Install NexusTwin for Jira](https://developer.atlassian.com/console/install/872c63f2-0458-4b6b-b7af-aa816625ca56?signature=AYABeHHx4Ax5Yd3B6imx6qQsVrUAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUifv8zIur2Y%2Fmjvu5v1XigAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPcM3tA%2FJTOQrckbWgIBEIA7ld1GpZ3cFkn8hRHlRUKvmtU3q8j2MDq7V4eXToewdH16jHvtNupXiOnJMDgqdrWh8QBo51v8HospHoQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgFPK2tNg3Lb0WUXqPnLnCGsAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMmAVIHR76OSUNalmgAgEQgDveigmyT2RlS4Uu4W2S9IQg03nCWVNrARPaeXDFlpcrXi1DRYCZY4JjNaHiP2rMqslV2Fa09ABlS%2FIKlQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEASHcjNsXoIEfexC9aHqlpIMAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAyCdNmvFPwWShbpPPACARCAO3C5cbwDwD8NSc32wSYvk%2FH130Y3%2FDvnUgMWsczqXa%2BQavgQi0lKvwx4Q0pui3GQpVV%2BGoboKw%2FNEeCeAgAAAAAMAAAQAAAAAAAAAAAAAAAAADInrjWfTmLp4OqfYXH1z2%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADK5JZSccSqlopoLOTEtiU6Do3ovo%2B8eD7Wqka%2BiSZ64HjlbvNTWrhuFl9mrYf98XLtbzqifIkh3VKfEuNbb1YI7sY0%3D&product=jira)** — production distribution link (site administrator authorization required).
 
 [Privacy policy](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/privacy.html) · [Terms of service](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/terms.html)
 
-Production v2.1.0 was deployed on 9 December 2026, as confirmed by the owner's Forge CLI. The release adds no new scopes or dependencies. Independent installation has not yet been verified. Start with `DEMO` or an authorized Jira project key.
+Production v2.1.0 was deployed on 9 December 2026, as confirmed by the owner's Forge CLI. The release adds no new scopes or dependencies. Independent installation has not yet been verified.
+
+**Step by step:**
+
+| Step | Action | Result |
+| :-: | --- | --- |
+| 1 | Open the install link above while signed in as a **Jira site administrator** | The Atlassian consent screen appears |
+| 2 | Choose your Jira site and review the permissions | You see exactly what the app requests |
+| 3 | Select **Install** | NexusTwin is added to your site |
+| 4 | Open NexusTwin from Jira's apps menu | Mission Control loads |
+| 5 | Start with the project key `DEMO` | The synthetic AtlasPay twin appears, no real data touched |
+| 6 | Later, enter an authorized Jira project key | Live Jira data is read into the twin |
+
+> [!NOTE]
+> Synthetic `DEMO` decisions can never create live recovery tasks. Use live Jira only with a project you are authorized to read.
+
+### Option B — Developer setup
 
 <details>
-<summary><b>Developer setup</b></summary>
+<summary><b>Expand the full developer guide</b></summary>
 
-Use an authorized Atlassian development site and a compatible Forge CLI. See [the complete guide](docs/INSTALLATION.md).
+<br>
+
+**Prerequisites**
+
+| Requirement | Notes |
+| --- | --- |
+| An Atlassian development site | Free to create; needed for `forge install` |
+| Forge CLI | Compatible version, signed in with `forge login` |
+| Node.js | The runtime targets Node.js 24 |
+| Git and npm | For cloning and installing |
+
+**Commands**
 
 ```sh
 git clone https://github.com/Manu577228/NexusTwin.git
@@ -71,9 +206,26 @@ forge deploy
 forge install
 ```
 
-The existing app registration belongs to its owner. Other developers need authorized access or their own Forge registration. No secrets belong in source control.
+**What each command does**
+
+| Command | Purpose |
+| --- | --- |
+| `npm ci` | Clean, lockfile-exact install of the backend dependencies |
+| `npm ci --include=dev` (in `static/mission-control`) | Installs the frontend including build tooling |
+| `npm run build` | Produces the production Custom UI bundle with TypeScript and Vite |
+| `npm test` | Runs the full unit suite with the Node test runner |
+| `forge lint` | Validates the manifest and app against Forge rules |
+| `forge deploy` | Uploads the build to Atlassian |
+| `forge install` | Installs the deployed app onto your site |
+
+> [!WARNING]
+> The existing app registration belongs to its owner. Other developers need authorized access or their own Forge registration. No secrets belong in source control.
+
+See [the complete guide](docs/INSTALLATION.md).
 
 </details>
+
+<p align="right"><a href="#top">↑ back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-04.svg" width="100%" alt="Chapter 4: Experience in 90 seconds"></p>
 
@@ -85,6 +237,125 @@ The existing app registration belongs to its owner. Other developers need author
 4. Review rejected candidates and save a feasible decision.
 
 Use live Jira only with an authorized project; synthetic decisions cannot create live recovery tasks. → [Detailed demo script](docs/DEMO.md)
+
+---
+
+## Step-by-step guide
+
+A complete tour of all twelve modules, in the order a real team would use them. Each stage lists what to do, what you should see, and why it matters.
+
+> [!TIP]
+> Use the synthetic **AtlasPay** project (`DEMO`) for the tour. It is safe, repeatable and needs no Jira data.
+
+### Stage 1 · Mission Control — see the whole picture
+
+| | |
+| --- | --- |
+| **Do** | Open NexusTwin and land on Mission Control |
+| **See** | An editorial dashboard that frames the resilience workflow |
+| **Why** | One screen to orient: where is the project, and where does the workflow go next |
+
+### Stage 2 · Digital Twin — read the dependency graph
+
+| | |
+| --- | --- |
+| **Do** | Open the Digital Twin and select **Payment API** |
+| **See** | A directed graph with arrows from prerequisite to dependent; five downstream components are highlighted |
+| **Why** | The twin is the foundation. Every later result is computed on this graph |
+
+> The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
+
+### Stage 3 · Risk Intelligence — find the load-bearing pieces
+
+| | |
+| --- | --- |
+| **Do** | Open Risk Intelligence |
+| **See** | Structural risk and downstream exposure per component, from weighted reach |
+| **Why** | Highlights which items would hurt the most if they stalled, before anything goes wrong |
+
+### Stage 4 · BlackSwan Lab — rehearse worst cases
+
+| | |
+| --- | --- |
+| **Do** | Open BlackSwan Lab and review the ranked list |
+| **See** | Every single failure and every paired failure, ranked by impact |
+| **Why** | Pairs reveal dangers that single-failure thinking misses |
+
+### Stage 5 · Simulation Studio — replay the future
+
+| | |
+| --- | --- |
+| **Do** | Choose a seed, set a delay on a component, and run the experiment |
+| **See** | Seeded alternate timelines with experiment constraints |
+| **Why** | The same seed reproduces the same result, so experiments can be shared and checked |
+
+### Stage 6 · Chronos — compare three timelines
+
+| | |
+| --- | --- |
+| **Do** | Open Chronos after a simulation |
+| **See** | Baseline, disrupted and recovered timelines side by side |
+| **Why** | Shows the cost of disruption and how much a recovery actually wins back |
+
+### Stage 7 · Recovery Optimizer — search for fixes
+
+| | |
+| --- | --- |
+| **Do** | Set a deadline and a recovery budget, then run the optimizer |
+| **See** | A bounded search over recovery strategies, including **infeasible** ones with their evidence |
+| **Why** | You see not just the winner but everything that was ruled out |
+
+### Stage 8 · Axiom Verification — check the constraints
+
+| | |
+| --- | --- |
+| **Do** | Open Axiom for a candidate strategy |
+| **See** | Pass or fail against encoded constraints, with the exact violations listed |
+| **Why** | A recovery that busts the budget or misses the deadline is caught, with proof |
+
+> Verification here means checking against the **encoded model constraints**. It is not formal verification of real-world outcomes.
+
+### Stage 9 · Contract Intelligence — catch API drift
+
+| | |
+| --- | --- |
+| **Do** | Load two OpenAPI specifications to compare |
+| **See** | A compatibility assessment from selected drift rules |
+| **Why** | Dependencies are not only tickets; contract changes break teams too |
+
+### Stage 10 · Native Rovo — ask in plain language
+
+| | |
+| --- | --- |
+| **Do** | Open the **NexusTwin Intelligence** agent inside Jira |
+| **See** | Answers built from calculated structural risk and scenario evidence |
+| **Why** | Natural language on top of computed facts, never instead of them |
+
+Example prompts to try:
+
+```text
+Which component has the largest downstream exposure in DEMO?
+What happens if Payment API is delayed?
+Is this analysis based on demo data or a live project?
+```
+
+### Stage 11 · Execution Center — approve, never auto-run
+
+| | |
+| --- | --- |
+| **Do** | Save a feasible decision and open the Execution Center |
+| **See** | Saved proposals and an explicit approval boundary |
+| **Why** | Nothing is executed without a person confirming it |
+
+### Stage 12 · Live Jira — try it on real data
+
+| | |
+| --- | --- |
+| **Do** | Enter an authorized live project key |
+| **See** | Loaded items, blocking links and modeled scenarios. The recorded example shows 100 items and 5,050 scenarios |
+| **Why** | Same engines, real graph, with Jira remaining estimates feeding the simulation when available |
+
+<p align="right"><a href="#top">↑ back to top</a></p>
 
 ## Product screenshots
 
@@ -119,7 +390,10 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 [Watch the full recorded walkthrough on Google Drive](https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link) · [Short YouTube demo](https://youtu.be/9xYdDPa3ROs?si=dSLe-BuClKYFp0L0)
 
-The recording includes synthetic experiments and a live Jira read from before the v2.1.0 model upgrade. The screenshot gallery documents that earlier interface; it does not show the newly added duration-coverage line or certify independent installation, forecast accuracy or successful live recovery-task execution.
+> [!NOTE]
+> The recording includes synthetic experiments and a live Jira read from before the v2.1.0 model upgrade. The screenshot gallery documents that earlier interface; it does not show the newly added duration-coverage line or certify independent installation, forecast accuracy or successful live recovery-task execution.
+
+<p align="right"><a href="#top">↑ back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-05.svg" width="100%" alt="Chapter 5: The intelligence loop"></p>
 
@@ -132,6 +406,13 @@ The recording includes synthetic experiments and a live Jira read from before th
 ![Static AtlasPay dependency graph, red edges show the affected path and gray edges represent the unaffected gateway](docs/assets/dossier/cascade.svg)
 
 The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
+
+### Reading a cascade in four sentences
+
+1. A component is marked as disrupted.
+2. A breadth-first walk follows the arrows to every dependent, then their dependents, and so on.
+3. Everything reached is the **blast radius** of that disruption.
+4. Components not reachable from the disruption are unaffected by it in the model.
 
 <p align="center"><img src="docs/assets/dossier/sec-06.svg" width="100%" alt="Chapter 6: Algorithmic engineering"></p>
 
@@ -146,6 +427,8 @@ The arrows point from prerequisite to dependent. Red means modeled reachability,
 
 *All animations are illustrated execution traces, not screen recordings.*
 
+### The nine engines
+
 | Engine | Method | Source |
 | --- | --- | --- |
 | `NexusGraph` / `NexusCascade` | BFS, adjacency sets, Kahn ordering | [graph](src/core/graph/NexusGraph.js) · [cascade](src/core/cascade/NexusCascade.js) |
@@ -158,12 +441,48 @@ The arrows point from prerequisite to dependent. Red means modeled reachability,
 | `NexusState` | Canonical snapshot fingerprint | [source](src/core/state/NexusState.js) |
 | `SpecSync` | Selected OpenAPI drift rules | [source](src/core/contracts/SpecSync.js) |
 
+### Where the scenario counts come from
+
+`BlackSwan` enumerates every single component and every unordered pair. For *n* components that is *n + n(n−1)/2* scenarios.
+
+| Project | Components (n) | Singles | Pairs | Total scenarios |
+| --- | :-: | :-: | :-: | :-: |
+| NEXUS (live, recorded) | 4 | 4 | 6 | **10** |
+| AtlasPay (synthetic) | 7 | 7 | 21 | 28 *(arithmetic from the formula)* |
+| FAC (live, recorded) | 100 | 100 | 4,950 | **5,050** |
+
+The recorded live figures (10 and 5,050) match the formula exactly.
+
+### Why seeded simulation matters
+
+| Property | Benefit |
+| --- | --- |
+| Same seed, same graph, same inputs | Identical result every time |
+| Stable per-component draws | Changing one component does not reshuffle the randomness of the others |
+| Insertion-order independence (v2.1.0) | Equivalent graphs built in a different order still produce the same experiment |
+| Model version stored with each decision | A saved decision can be replayed and audited later |
+
+### How durations are chosen
+
+```text
+If Jira has a remaining estimate for an item
+    → convert at 8 work hours per day
+Else
+    → use the 3-day illustrative fallback
+Always
+    → report how much of the graph was covered by real estimates
+```
+
 <details>
 <summary><b>Mathematical detail and complexity</b></summary>
+
+<br>
 
 Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assumptions and reproduction. Verification refers to encoded model constraints, not formal verification of real-world outcomes.
 
 </details>
+
+<p align="right"><a href="#top">↑ back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-07.svg" width="100%" alt="Chapter 7: System architecture"></p>
 
@@ -173,11 +492,84 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 *Illustrated execution trace, not a screen recording.* → [Architecture and trust boundaries](docs/ARCHITECTURE.md)
 
+### Layered view
+
+```mermaid
+flowchart LR
+    J[("Jira Cloud<br/>issues + blocking links")] -->|read| I["src/integrations<br/>Jira and Rovo adapters"]
+    I --> R["src/resolvers<br/>Forge invocation boundary"]
+    R --> C
+
+    subgraph C["src/core · pure intelligence engines"]
+        direction TB
+        G["NexusGraph + NexusCascade"] --> B["BlackSwan"]
+        G --> K["NexusRisk"]
+        G --> S["NexusSim + Chronos"]
+        D["DurationModel"] --> S
+        S --> O["NexusOptimize"]
+        O --> A["Axiom"]
+        ST["NexusState"] -.fingerprint.-> S
+    end
+
+    C --> UI["static/mission-control<br/>React + Vite Custom UI"]
+    C --> V[("Forge KVS<br/>saved decisions")]
+    UI -->|explicit approval| H(["Human"])
+    RV["Rovo agent<br/>read-only analysis action"] --> I
+```
+
+### One request, end to end
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor U as User
+    participant UI as Mission Control (React)
+    participant R as Forge Resolver
+    participant J as Jira
+    participant E as Core Engines
+    participant K as Forge KVS
+
+    U->>UI: Choose project and open the twin
+    UI->>R: Request project analysis
+    R->>J: Read issues and blocking links
+    J-->>R: Items, links, remaining estimates
+    R->>E: Build graph, run cascade, risk, scenarios
+    E-->>R: Results with coverage notes
+    R-->>UI: Render twin and evidence
+    U->>UI: Simulate, optimize, verify
+    UI->>R: Run seeded experiment
+    R->>E: NexusSim, NexusOptimize, Axiom
+    E-->>UI: Feasible and rejected candidates
+    U->>UI: Save a feasible decision
+    UI->>R: Persist decision
+    R->>K: Store with model version and replay inputs
+    Note over U,K: Nothing executes without explicit human confirmation
+```
+
+### Trust boundaries
+
+| Boundary | Rule |
+| --- | --- |
+| Engines are pure | `src/core` holds computation only; no network, no storage side effects |
+| Rovo is read-only | The agent's analysis action reads and calculates; it cannot approve or execute |
+| Approval is human | Recovery is never started automatically |
+| Synthetic is sealed | `DEMO` decisions cannot create live recovery tasks |
+| No new scopes in v2.1.0 | The release adds no new permissions or dependencies |
+
 <p align="center"><img src="docs/assets/dossier/sec-08.svg" width="100%" alt="Chapter 8: Atlassian Rovo"></p>
 
 ## Atlassian Rovo
 
 NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action reads graph context and returns calculated structural risk and scenario evidence. It must distinguish `DEMO` from live project data, disclose incomplete coverage and never approve or execute recovery. The owner confirmed native Rovo operation in the development demo site; independent production acceptance remains unverified.
+
+| The agent does | The agent never does |
+| --- | --- |
+| Read graph context | Approve a recovery |
+| Return calculated structural risk | Execute a recovery |
+| Return scenario evidence | Present demo data as live data |
+| Disclose incomplete coverage | Hide gaps in what it knows |
+
+<p align="right"><a href="#top">↑ back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-09.svg" width="100%" alt="Chapter 9: Security and evidence"></p>
 
@@ -199,6 +591,36 @@ NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action
 
 [Security model](docs/SECURITY.md) · [Testing and reproduction](docs/TESTING.md)
 
+### Reproduce the evidence yourself
+
+```sh
+npm ci
+npm test
+cd static/mission-control && npm ci --include=dev && npm run build
+cd ../.. && forge lint
+```
+
+---
+
+## Honesty ledger
+
+Trust is the product. This table keeps every claim tied to what was actually shown.
+
+| Statement | Status |
+| --- | :-: |
+| The unit suite passes (77/77) and CI is green | Verified |
+| Production v2.1.0 is deployed and eligible for Runs on Atlassian | Verified by owner's Forge CLI |
+| Live Jira reads and simulations work on the owner's sites | Confirmed by owner |
+| A live simulation decision can be saved | Confirmed by owner |
+| Native Rovo works on the development demo site | Confirmed by owner |
+| Anyone else can install it from the link | **Not yet independently verified** |
+| Live recovery tasks can be created in Jira | **Not independently verified** |
+| Forecasts match real-world delivery dates | **Not claimed** |
+| Failure probabilities are calibrated | **Not claimed** |
+| Recovery runs autonomously | **Never claimed, and by design impossible** |
+
+<p align="right"><a href="#top">↑ back to top</a></p>
+
 <p align="center"><img src="docs/assets/dossier/sec-10.svg" width="100%" alt="Chapter 10: Repository map"></p>
 
 ## Repository map
@@ -215,6 +637,116 @@ NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action
 
 The legacy `static/hello-world` directory is not the active manifest resource and is excluded from the active frontend audit claim.
 
+### Documentation index
+
+| Document | Read it for |
+| --- | --- |
+| [DEMO](docs/DEMO.md) | The detailed judge walkthrough script |
+| [ARCHITECTURE](docs/ARCHITECTURE.md) | Components and trust boundaries |
+| [ALGORITHMS](docs/ALGORITHMS.md) | Equations, complexity and assumptions |
+| [INSTALLATION](docs/INSTALLATION.md) | Full installation guide |
+| [TESTING](docs/TESTING.md) | Verification record and reproduction |
+| [SECURITY](docs/SECURITY.md) | Security model |
+| [LIMITATIONS](docs/LIMITATIONS.md) | Boundaries of the model |
+
+---
+
+## Troubleshooting and FAQ
+
+<details>
+<summary><b>I cannot install the app</b></summary>
+
+<br>
+
+The install link requires **site administrator** authorization on the target Jira site. Sign in as an administrator, or ask one to install. Independent installation has not yet been verified, so please report any problem you hit.
+
+</details>
+
+<details>
+<summary><b>The app opens but shows no data</b></summary>
+
+<br>
+
+Start with the project key `DEMO` to confirm the app works. For a live project, check that you are authorized to read it and that it has issues with blocking links. A project with no blocking links produces a graph with no edges.
+
+</details>
+
+<details>
+<summary><b>The numbers look different from the screenshots</b></summary>
+
+<br>
+
+The screenshots come from the recording made before the v2.1.0 upgrade. v2.1.0 uses live remaining estimates when available and reports duration coverage, so simulation outputs can legitimately differ.
+
+</details>
+
+<details>
+<summary><b><code>forge deploy</code> fails in developer setup</b></summary>
+
+<br>
+
+Build the frontend first (`npm run build` inside `static/mission-control`), run `forge lint`, and make sure you are logged in with `forge login`. Remember the existing app registration belongs to its owner; use your own Forge registration.
+
+</details>
+
+<details>
+<summary><b>Is this predicting when my project will slip?</b></summary>
+
+<br>
+
+No. It models **what could happen** under stated assumptions. Costs are illustrative and duration uncertainty is uncalibrated. No guaranteed delivery dates are claimed.
+
+</details>
+
+<details>
+<summary><b>Can the AI agent change my Jira data?</b></summary>
+
+<br>
+
+No. The Rovo action is read-only and the agent must never approve or execute recovery. Recovery needs explicit human confirmation.
+
+</details>
+
+<details>
+<summary><b>Why a graph and not just a report?</b></summary>
+
+<br>
+
+Impact travels along dependencies. A graph makes second- and third-order effects computable instead of guessable.
+
+</details>
+
+<details>
+<summary><b>Why are rejected options shown?</b></summary>
+
+<br>
+
+A recommendation is only as credible as the alternatives it beat. Showing infeasible candidates and their violations lets you audit the reasoning.
+
+</details>
+
+---
+
+## Glossary
+
+| Term | Plain meaning |
+| --- | --- |
+| **Digital twin** | A computable model of your project's dependencies that you can experiment on safely |
+| **Blocking link** | A Jira relationship where one item must finish before another can proceed |
+| **Blast radius** | Everything reachable downstream from a disrupted component |
+| **BFS** | Breadth-first search; walks the graph level by level |
+| **Kahn ordering** | A method that orders items so every prerequisite comes before its dependents |
+| **DAG** | Directed acyclic graph; arrows with no loops |
+| **Seed** | A starting number that makes random simulation repeatable |
+| **Monte Carlo** | Running many random trials to see the range of outcomes |
+| **BlackSwan** | Here, the enumeration of single and paired failures |
+| **Axiom** | The constraint checker for budget and deadline |
+| **Fingerprint** | A canonical signature of a project snapshot, used to tell whether inputs changed |
+| **KVS** | Forge key-value storage, where decisions are saved |
+| **Rovo** | Atlassian's AI platform; NexusTwin ships a native agent for it |
+
+<p align="right"><a href="#top">↑ back to top</a></p>
+
 <p align="center"><img src="docs/assets/dossier/sec-11.svg" width="100%" alt="Chapter 11: Limitations and credits"></p>
 
 ## Limitations and credits
@@ -225,4 +757,6 @@ This production-deployed hackathon application uses bounded graph coverage, avai
 
 ---
 
-<p align="center"><i>Designed and built by Manu Bharadwaj.</i><br><b>Break the simulation. Not the organization.</b></p>
+<p align="center"><i>Designed and built by <a href="https://github.com/Manu577228">Manu Bharadwaj</a>.</i><br><b>Break the simulation. Not the organization.</b></p>
+
+<p align="center"><a href="#top">↑ Back to top</a></p>
