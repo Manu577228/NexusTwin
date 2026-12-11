@@ -442,7 +442,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 *Illustrated execution trace, not a screen recording.*
 
-![Static AtlasPay dependency graph, red edges show the affected path and gray edges represent the unaffected gateway](docs/assets/dossier/cascade.svg)
+![Static AtlasPay dependency graph, red edges show the affected path and blue edges represent the unaffected gateway](docs/assets/dossier/cascade.svg)
 
 The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
 
@@ -531,6 +531,8 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 *Illustrated execution trace, not a screen recording.* → [Architecture and trust boundaries](docs/ARCHITECTURE.md)
 
+[Explore all twelve color-coded vector architecture plates](docs/ATLAS.md) · [Scalable system architecture source](docs/assets/dossier/architecture.svg)
+
 ### Layered view
 
 ```mermaid
@@ -554,11 +556,25 @@ flowchart LR
     C --> V[("Forge KVS<br/>saved decisions")]
     UI -->|explicit approval| H(["Human"])
     RV["Rovo agent<br/>read-only analysis action"] --> I
+    classDef blue fill:#EAF2FF,stroke:#0052CC,color:#172B4D
+    classDef purple fill:#F1EEFF,stroke:#6554C0,color:#172B4D
+    classDef cyan fill:#E5F7FA,stroke:#007C91,color:#172B4D
+    classDef amber fill:#FFF4D8,stroke:#946200,color:#172B4D
+    classDef green fill:#E7F7EF,stroke:#16784A,color:#172B4D
+    classDef red fill:#FDECEF,stroke:#B42335,color:#172B4D
+    class J,I,R,UI blue
+    class G,ST,RV purple
+    class D,S cyan
+    class O amber
+    class A,H,V green
+    class B,K red
+    style C fill:#F8FAFC,stroke:#6554C0,color:#172B4D
 ```
 
 ### One request, end to end
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"actorBkg":"#EAF2FF","actorBorder":"#0052CC","actorTextColor":"#172B4D","signalColor":"#6554C0","signalTextColor":"#172B4D","noteBkgColor":"#E7F7EF","noteBorderColor":"#16784A","noteTextColor":"#172B4D","sequenceNumberColor":"#ffffff","labelBoxBkgColor":"#F1EEFF","labelTextColor":"#172B4D"}}}%%
 sequenceDiagram
     autonumber
     actor U as User
