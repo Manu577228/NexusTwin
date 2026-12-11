@@ -438,7 +438,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 ## The intelligence loop
 
-![Animated breadth-first propagation from PAY-101 through five downstream components](docs/assets/dossier/cascade.gif)
+[Animated breadth-first propagation from PAY-101 through five downstream components](docs/assets/dossier/cascade.gif) (original execution trace)
 
 *Illustrated execution trace, not a screen recording.*
 
@@ -459,10 +459,10 @@ The arrows point from prerequisite to dependent. Red means modeled reachability,
 
 | Fig. | Animation | Illustrates |
 | --- | --- | --- |
-| 6.1 | ![Kahn topological ordering](docs/assets/dossier/topology.gif) | Kahn topological ordering |
-| 6.2 | ![Seeded Monte Carlo dependency scheduling](docs/assets/dossier/simulation.gif) | Seeded Monte Carlo dependency scheduling |
-| 6.3 | ![Bounded recovery enumeration](docs/assets/dossier/optimization.gif) | Bounded recovery enumeration |
-| 6.4 | ![OpenAPI contract comparison](docs/assets/dossier/contracts.gif) | OpenAPI contract comparison |
+| 6.1 | [Animated trace](docs/assets/dossier/topology.gif) · [Vector scheduling plate](docs/assets/atlas/06-simulation.svg) | Kahn topological ordering |
+| 6.2 | [Animated trace](docs/assets/dossier/simulation.gif) · [Vector simulation plate](docs/assets/atlas/06-simulation.svg) | Seeded Monte Carlo dependency scheduling |
+| 6.3 | [Animated trace](docs/assets/dossier/optimization.gif) · [Vector recovery plate](docs/assets/atlas/07-optimization.svg) | Bounded recovery enumeration |
+| 6.4 | [Animated trace](docs/assets/dossier/contracts.gif) | OpenAPI contract comparison |
 
 *All animations are illustrated execution traces, not screen recordings.*
 
@@ -527,7 +527,9 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 ## System architecture
 
-![Jira ingestion, twin, simulation, verification and human approval](docs/assets/dossier/architecture.gif)
+![Jira ingestion, twin, simulation, verification and human approval](docs/assets/dossier/architecture.svg)
+
+[Animated 4K version](docs/assets/dossier/architecture.gif)
 
 *Illustrated execution trace, not a screen recording.* → [Architecture and trust boundaries](docs/ARCHITECTURE.md)
 
