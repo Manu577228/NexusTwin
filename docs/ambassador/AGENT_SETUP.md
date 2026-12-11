@@ -4,13 +4,13 @@ Nexa is a separate documentation ambassador, not the Jira-native Rovo agent.
 
 ## Live public guide
 
-Open https://nexustwin-voice-guide.vercel.app. Select Enable neural voice, allow the first model download, then ask by microphone or type a question. The page selects answers from curated NexusTwin facts and synthesizes new audio with Kokoro-82M (female voice af_heart) using kokoro-js 1.2.1, quantized q8, WASM. No paid speech credits or visitor API keys are needed. The model and runtime are downloaded from public hosting services; synthesis is local. Speech recognition depends on browser support and may use an online speech service. Text remains available if audio fails. The original recorded tour is retained.
+Open https://nexustwin-voice-guide.vercel.app. Select Enable neural voice, allow the first model download, then ask by microphone or type a question. The page retrieves 50 curated answers and 208 indexed passages from the public NexusTwin documentation, with source links. It synthesizes new audio with Kokoro-82M (female voice af_heart) using kokoro-js 1.2.1, quantized q8, WASM, using a dedicated Web Worker. Audio is split into short segments, queued for playback as each becomes available, and cached during the session. Original documentation GIFs are loaded on demand. No paid speech credits or visitor API keys are needed. The model and runtime are downloaded from public hosting services; synthesis is local. Speech recognition depends on browser support and may use an online speech service. Text remains available if audio fails. The original recorded tour is retained.
 
 To run locally, serve the repo root with `python3 -m http.server 8000` and open `http://localhost:8000/ambassador/`.
 
 ## Boundaries
 
-This is a turn-based, retrieval-based question-and-answer interface, not a general-purpose LLM or full-duplex agent. Questions are matched against curated project facts. Unknown questions should be declined. No access to live Jira data, no approval or task execution. End-to-end microphone and audio playback remain unverified. Never enter credentials or private Jira data.
+This is a turn-based, retrieval-based question-and-answer interface, not a general-purpose LLM or full-duplex agent. Questions are matched against curated project facts and documentation passages. Follow-up requests can retrieve additional passages; supported scenario-count questions are computed arithmetically. No general-purpose LLM is connected. Unknown questions should be declined. No access to live Jira data, no approval or task execution. End-to-end microphone and audio playback of this redesigned deployment remain unverified; no audio-latency benchmark is claimed. Never enter credentials or private Jira data.
 
 ## Dependencies and references
 
