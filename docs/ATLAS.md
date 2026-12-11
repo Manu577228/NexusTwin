@@ -1,6 +1,6 @@
 # Architecture atlas / 12 plates
 
-> Logical engineering drawings. Red connectors indicate selected data or control relationships, not network latency. These figures are schematic, not screenshots.
+> Logical engineering drawings. Slate connectors indicate selected data or control relationships, not network latency. Colors identify responsibilities: blue for Jira/Forge, purple for intelligence, cyan for simulation, amber for recovery search, green for verification and authorization, red for modeled risk or failure, slate for supporting records. These figures are schematic, not screenshots.
 
 ## 01 / System context
 
