@@ -26,6 +26,7 @@
 <p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
 
 <p align="center">
+  <a href="#meet-nexa-the-ai-ambassador">Meet Nexa</a> ·
   <a href="docs/DEMO.md">Judge walkthrough</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
   <a href="docs/ALGORITHMS.md">Algorithms</a> ·
@@ -47,6 +48,7 @@
 | # | Chapter | What you will find |
 | :-: | --- | --- |
 | 00 | [Judge fast lane](#judge-fast-lane) | The 3-minute path through everything that matters |
+| 00+ | [Meet Nexa](#meet-nexa-the-ai-ambassador) | Seven-chapter voice guide and optional conversational agent |
 | 01 | [The thesis](#the-thesis) | The problem, the idea, the five-step loop |
 | 02 | [Why it is different](#why-nexustwin-is-different) | What it does that a dashboard or a chatbot does not |
 | 03 | [Technology stack](#technology-stack) | Every layer and version |
@@ -78,6 +80,40 @@
 | 1:00 | Open [Experience in 90 seconds](#experience-in-90-seconds) | A synthetic company, AtlasPay, ready to explore |
 | 2:00 | Read the [Honesty ledger](#honesty-ledger) | Every claim, scoped to what was actually verified |
 | 3:00 | Open the [CI run](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) | Unit suite and frontend build passing |
+
+<p align="right"><a href="#top">↑ back to top</a></p>
+
+## Meet Nexa, the AI ambassador
+
+<p align="center"><a href="docs/ambassador/AGENT_SETUP.md"><img src="docs/assets/figures/fig-10-ambassador.svg" width="100%" alt="Meet Nexa, NexusTwin's voice ambassador. Explore the seven-chapter guided demo and setup."></a></p>
+
+**A voice-guided introduction to NexusTwin, built for judges and technical reviewers.** GitHub cannot run JavaScript or host a live voice conversation inside a README. Nexa therefore ships as a separate static page with a readable, seven-chapter narrated tour.
+
+| Experience | Availability |
+| --- | --- |
+| Guided tour with browser speech synthesis | Included in the source; no account or API key required on supported browsers |
+| Individual chapter narration and transcripts | Included in the source |
+| Ask Nexa about algorithms, architecture or evidence | Optional ElevenLabs agent integration; not connected yet |
+| Native Jira intelligence | Existing read-only Rovo agent, separate from Nexa |
+
+**[Explore the ambassador source](ambassador/index.html)** · **[Setup and system prompt](docs/ambassador/AGENT_SETUP.md)** · **[Project knowledge base](docs/ambassador/KNOWLEDGE_BASE.md)**
+
+To run the guided tour locally, clone the repository and run `python3 -m http.server 8000` from its root, then open `http://localhost:8000/ambassador/`. The public hosted page and conversational agent are not yet verified or configured. The optional integration is documentation-only and does not access live Jira data or approve recovery.
+
+<details>
+<summary><b>Read the seven-chapter narration map</b></summary>
+
+| Chapter | What Nexa explains |
+| --- | --- |
+| 1 · Welcome | The project thesis and the observe-to-approve loop |
+| 2 · Digital twin | AtlasPay, directed edges and Payment API's downstream reach |
+| 3 · BlackSwan and risk | Single and paired disruptions, structural exposure and scenario counts |
+| 4 · Seeded simulation | Reproducible timelines, real estimate coverage and fallback durations |
+| 5 · Optimize and verify | Depth-three recovery search, Axiom constraints and rejected candidates |
+| 6 · Rovo and approval | Read-only analysis and explicit human confirmation |
+| 7 · Evidence | The v2.1.0 checkpoint, verified checks and unresolved limitations |
+
+</details>
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
@@ -634,6 +670,9 @@ Trust is the product. This table keeps every claim tied to what was actually sho
 | [`static/mission-control`](static/mission-control/) | Active Custom UI |
 | [`tests/unit`](tests/unit/) | Unit regression evidence |
 | [`docs`](docs/) | Technical dossier and visual assets |
+| [`ambassador`](ambassador/) | Standalone Nexa narrated tour and optional voice widget |
+| [`docs/ambassador`](docs/ambassador/) | Setup, system prompt and knowledge base |
+| [`docs/assets/figures`](docs/assets/figures/) | Nexa ambassador banner |
 
 The legacy `static/hello-world` directory is not the active manifest resource and is excluded from the active frontend audit claim.
 
@@ -648,6 +687,8 @@ The legacy `static/hello-world` directory is not the active manifest resource an
 | [TESTING](docs/TESTING.md) | Verification record and reproduction |
 | [SECURITY](docs/SECURITY.md) | Security model |
 | [LIMITATIONS](docs/LIMITATIONS.md) | Boundaries of the model |
+| [Nexa setup](docs/ambassador/AGENT_SETUP.md) | Guided-tour hosting and optional conversational agent configuration |
+| [Nexa knowledge base](docs/ambassador/KNOWLEDGE_BASE.md) | Grounded project facts and evidence boundaries |
 
 ---
 
