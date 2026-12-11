@@ -103,6 +103,9 @@ To run the guided tour locally, clone the repository and run `python3 -m http.se
 
 
 **Voice cost guard:** The hosted route uses only `fish-audio/s3-pro-free` with the official Sarah voice, via server-side Vercel authentication. It accepts documented project answers only, checks catalog pricing, and disables hosted generation on January 1, 2027 unless the free period is reverified. No paid model or device TTS fallback is configured. Local Kokoro Heart remains available independently; the two female voices have different timbres. Cloud latency and real audio playback have not been independently verified. The archived Priti tour remains available separately.
+
+**Startup and live conversation:** The branded startup screen checks the bundled knowledge index, renders the HUD and downloads an actual Sarah greeting from the free speech route. Enter & hear Nexa uses a user click for audio playback. If the voice request fails or exceeds 33 seconds, visitors can enter in text mode and retry or select local Heart. Live conversation is opt-in: the microphone opens for one question, closes during the spoken response, and reopens after audio ends; Stop, microphone errors or hiding the tab end the session. Browser permission and recognition support are required. No always-listening microphone or robotic speech is used. Follow-up queries use the previous topic when appropriate. This is documented-project retrieval, not an unrestricted LLM; cloud answer synthesis latency still varies. Startup, microphone events and playback transitions passed simulated tests, but actual audio and browser performance remain unverified.
+
 <details>
 <summary><b>Read the seven-chapter narration map</b></summary>
 
