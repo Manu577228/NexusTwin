@@ -1,5 +1,10 @@
 # Nexa — live voice setup
 
+## Current voice deployment — December 11, 2026
+
+The current production recovery uses Kokoro Heart in a persistent browser worker. It does not call Fish Audio, HeyGen or a paid speech API for live answers. Startup first checks for a published prepared-audio catalog; if absent, it loads Heart once and synthesizes a greeting and the project introduction. Normal question changes cancel stale jobs but retain the initialized model. Completed answer audio is cached during the session. The original Priti recorded tour is a separate playback option. The 371-clip pre-render experiment was canceled after 10 clips because the build was too slow; the prepared audio catalog is not published. Code-level simulations validate startup, caching and worker reuse, not actual browser audio. Fresh uncached answers can still take time to synthesize. No zero-latency guarantee is made.
+
+
 Nexa is a separate documentation ambassador, not the Jira-native Rovo agent.
 
 ## Live public guide
