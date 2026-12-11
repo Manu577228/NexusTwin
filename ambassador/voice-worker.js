@@ -1,6 +1,17 @@
 
-let model=null,pending=null,job=Promise.resolve(),cache=new Map();
-const post=(type,props={})=>self.postMessage({type,...props});
-async function load(id){if(model)return model;if(pending)return pending;pending=(async()=>{const {KokoroTTS}=await import("https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/+esm");model=await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX",{dtype:"q8",device:"wasm",progress_callback:p=>{if(p.status==="progress"&&Number.isFinite(p.progress))post("progress",{id,percent:Math.max(0,Math.min(100,Math.round(p.progress))),file:p.file||"model"})}});post("ready",{id});return model})().catch(e=>{pending=null;throw e});return pending}
-function split(s){const parts=s.match(/[^.!?\n]+[.!?]*|\n+/g)||[s];const out=[];let buf="";for(let p of parts){p=p.trim();if(!p)continue;for(const word of p.split(/\s+/)){if(buf&&buf.length+word.length>140){out.push(buf);buf=""}buf+=(buf?" ":"")+word}if(buf&&/[.!?]$/.test(buf)){out.push(buf);buf=""}}if(buf)out.push(buf);return out}
-self.onmessage=e=>{const m=e.data;job=job.catch(()=>{}).then(async()=>{if(m.type==="init"){await load(m.id);post("ready",{id:m.id});return}if(m.type!=="speak")return;const t=await load(m.id);const segments=split(m.text);for(let i=0;i<segments.length;i++){let blob=cache.get(segments[i]);if(!blob){const audio=await t.generate(segments[i],{voice:"af_heart",speed:1.04});blob=await audio.toBlob();cache.set(segments[i],blob);if(cache.size>24)cache.delete(cache.keys().next().value)}post("audio",{id:m.id,index:i,total:segments.length,blob})}post("complete",{id:m.id})}).catch(err=>post("error",{id:m.id,message:String(err?.message||err)}))};
+let model=null,loading=null,latest=0,queue=Promise.resolve();
+const memo=new Map(),post=(type,fields={})=>self.postMessage({type,...fields});
+async function load(){
+ if(model)return model;if(loading)return loading;
+ loading=(async()=>{
+ const {KokoroTTS}=await import("https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/+esm");
+ model=await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX",{dtype:"q8",device:"wasm",progress_callback:p=>{if(p.status==="progress"&&Number.isFinite(p.progress))post("progress",{id:latest,percent:Math.round(p.progress),file:p.file||"model"})}});
+ return model;
+ })().catch(e=>{loading=null;throw e});return loading;
+}
+function split(text){
+ const s=text.replace(/\|/g,", ").replace(/https?:\/\/\S+/g,"link in the documentation").replace(/[×]/g," times ").replace(/[−]/g," minus ").replace(/²/g," squared ").replace(/→/g,", then ").replace(/\s+/g," ").trim();
+ const out=[];let buf="";for(const word of s.split(" ")){if(buf&&buf.length+word.length>170){out.push(buf);buf=""}buf+=(buf?" ":"")+word;if(buf.length>80&&/[.!?]$/.test(word)){out.push(buf);buf=""}}if(buf)out.push(buf);return out;
+}
+async function generate(id,text){const tts=await load();post("model-ready",{id});if(id!==latest)return;for(const [i,part] of split(text).entries()){if(id!==latest)return;let blob=memo.get(part);if(!blob){const audio=await tts.generate(part,{voice:"af_heart",speed:1.04});blob=await audio.toBlob();if(!(blob instanceof Blob)||blob.size<1000)throw Error("No audio samples generated");memo.set(part,blob);if(memo.size>64)memo.delete(memo.keys().next().value)}if(id!==latest)return;post("audio",{id,index:i,blob})}if(id===latest)post("complete",{id})}
+self.onmessage=e=>{const m=e.data;if(m.type==="cancel"){latest=m.id;return}if(m.type==="speak"){latest=m.id;queue=queue.catch(()=>{}).then(()=>{if(m.id===latest)return generate(m.id,m.text)}).catch(err=>post("error",{id:m.id,message:String(err?.message||err)}));}};
