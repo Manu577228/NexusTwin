@@ -1,0 +1,16 @@
+{
+  "name": "nexa-static-voice",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "node build-audio.mjs"
+  },
+  "dependencies": {
+    "kokoro-js": "1.2.1",
+    "@breezystack/lamejs": "1.2.7"
+  }
+}
