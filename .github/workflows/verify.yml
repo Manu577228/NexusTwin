@@ -21,6 +21,8 @@ jobs:
             static/mission-control/package-lock.json
       - run: npm ci
       - run: npm test
+      - name: Reproduce AI-assisted source checks
+        run: node --test tests/independent/source-verification.test.mjs
       - run: npm ci --include=dev
         working-directory: static/mission-control
       - run: npm run build
