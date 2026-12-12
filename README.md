@@ -648,6 +648,15 @@ NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action
 
 [Security model](docs/SECURITY.md) · [Testing and reproduction](docs/TESTING.md)
 
+### External AI-assisted source verification — 13 December 2026
+
+<p align="center"><a href="docs/INDEPENDENT_VERIFICATION.md"><img src="docs/assets/dossier/independent-verification.svg" width="100%" alt="28 of 28 additional source checks passed: 8 graph, 9 simulation, 11 mocked execution; live tenant acceptance pending."></a></p>
+
+A separate AI-assisted review executed the JavaScript source at [9455cb3](https://github.com/Manu577228/NexusTwin/commit/9455cb3b0e41a571ca0eda54de4e41b6fbdb4c03): **17 standalone computational checks and 11 mocked resolver control-flow checks passed**. This evidence overlaps with the 77-test release checkpoint and is not an independent professional audit or live Jira acceptance. No real Jira writes were performed.
+
+[Full verification record](docs/INDEPENDENT_VERIFICATION.md) · [Reproduction harness](tests/independent/source-verification.test.mjs)
+
+
 ### Reproduce the evidence yourself
 
 ```sh

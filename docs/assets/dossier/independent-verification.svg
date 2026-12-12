@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 445" width="1200" height="445" role="img" aria-labelledby="title desc">
+<title id="title">NexusTwin — external AI-assisted source verification</title>
+<desc id="desc">13 December 2026. 28 of 28 additional checks passed: 8 graph checks, 9 simulation checks and 11 mocked execution checks. The existing 77-test checkpoint is separate and overlaps in coverage. Live tenant acceptance remains pending.</desc>
+<rect width="1200" height="445" fill="#F5F3ED"/>
+<rect x="1" y="1" width="1198" height="443" fill="none" stroke="#101010" stroke-width="2"/>
+<rect width="1200" height="7" fill="#101010"/><rect width="130" height="7" fill="#B91F2C"/>
+<g font-family="'Courier New',monospace" font-size="17" fill="#65625D"><text x="36" y="39" letter-spacing="2">NEXUS / VERIFICATION DOSSIER</text><text x="1164" y="39" text-anchor="end">13 DEC 2026 / IST</text></g>
+<text x="36" y="105" font-family="Georgia,serif" font-size="57" font-style="italic" fill="#101010">Beyond the build.</text>
+<text x="1164" y="99" text-anchor="end" font-family="'Courier New',monospace" font-size="17" font-weight="bold" fill="#B91F2C">SOURCE-LEVEL / AI-ASSISTED</text>
+<line x1="36" x2="1164" y1="125" y2="125" stroke="#101010"/>
+<g font-family="Georgia,serif" font-size="53" font-weight="bold" fill="#B91F2C"><text x="36" y="190">28/28</text><text x="442" y="190">17 + 11</text><text x="818" y="190">77/77</text></g>
+<g font-family="'Courier New',monospace" font-size="16" fill="#101010"><text x="36" y="217">ADDITIONAL CHECKS PASSED</text><text x="442" y="217">CORE + MOCKED CHECKS</text><text x="818" y="217">PRIOR UNIT TEST CHECKPOINT</text></g>
+<path d="M412 143V228 M788 143V228" stroke="#B6B2AA"/>
+<g font-family="'Courier New',monospace" font-size="17" fill="#101010">
+<text x="36" y="261">01 / GRAPH AND SCENARIOS</text><text x="1164" y="261" text-anchor="end" font-weight="bold">08 / 08</text>
+<text x="36" y="300">02 / SIMULATION AND OPTIMIZATION</text><text x="1164" y="300" text-anchor="end" font-weight="bold">09 / 09</text>
+<text x="36" y="339">03 / EXECUTION CONTROL FLOW (MOCKED)</text><text x="1164" y="339" text-anchor="end" font-weight="bold">11 / 11</text></g>
+<path d="M36 272H1164 M36 311H1164 M36 350H1164" stroke="#B91F2C" stroke-width="4"/>
+<rect y="369" width="1200" height="76" fill="#101010"/>
+<g font-family="'Courier New',monospace" font-size="16" fill="#F5F3ED"><text x="36" y="397">CHECKPOINT 9455CB3 / ISOLATED JAVASCRIPT / NO LIVE JIRA WRITES</text><text x="36" y="423" fill="#C9C5BD">Overlapping coverage; not 105 unique tests. External Forge installation remains unverified.</text></g>
+</svg>
