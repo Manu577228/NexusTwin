@@ -36,3 +36,7 @@ These are unit tests, not browser or live tenant certification. Recorded UI evid
 ## v2 regression gate
 
 The regression suite covers equivalent-graph reproducibility, precise deadline boundaries, Jira remaining-estimate handling, consistent optimization/timeline inputs and persisted replay evidence. The verification workflow runs the unit suite and active frontend build for pushes and pull requests. The verification gate passed before the owner deployed v2.1.0 to production. Tenant acceptance remains separate from build and deployment success.
+
+## External AI-assisted source checks — 13 December 2026
+
+See the [separate verification record](INDEPENDENT_VERIFICATION.md) and [reproduction harness](../tests/independent/source-verification.test.mjs) for 17 computational and 11 mocked control-flow checks. These overlap with the release suite and do not certify a live tenant.
