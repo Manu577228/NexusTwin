@@ -12,7 +12,7 @@ Independent installation has not been verified. The owner's Forge CLI confirmed 
 
 ## B / Authorized developer
 
-Node.js 24, Git, npm, and compatible Forge CLI are required. Recorded versions: Node 24.13 and Forge CLI 14.2. See [official setup](https://developer.atlassian.com/platform/forge/set-up-forge/). Authenticate locally; never share your API token. An authorized checkout is required because the repository is private. Other developers need their own registration or access to the existing app.
+Node.js 24, Git, npm, and compatible Forge CLI are required. Recorded versions: Node 24.13 and Forge CLI 14.2. See [official setup](https://developer.atlassian.com/platform/forge/set-up-forge/). Authenticate locally; never share your API token. The source repository is public and can be cloned without repository-specific authorization. Developers still need their own Forge app registration or authorized access to the existing Forge app to deploy it.
 
 ```sh
 git clone https://github.com/Manu577228/NexusTwin.git
