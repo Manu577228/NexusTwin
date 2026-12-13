@@ -136,7 +136,7 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 | *What depends on what?* | *What if this breaks, or these two?* | *How could the schedule play out?* | *Does a recovery actually fit the limits?* | *A person decides. Always.* |
 
 > [!IMPORTANT]
-> **Production release v2.1.0 — 9 December 2026.** 77/77 unit tests passed, zero vulnerabilities reported by npm in the root and active frontend, TypeScript/Vite build passed, and Forge lint reported no issues. The owner's Forge CLI confirmed successful production deployment and eligibility for Runs on Atlassian. [Source checkpoint](https://github.com/Manu577228/NexusTwin/commit/5b8697d854a5108d5b6b326cac44ae346c396feb) · [Passing CI](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) · [Verification record](docs/TESTING.md). Independent tenant acceptance remains pending.
+> **Production release v2.1.0 — 9 December 2026.** 77/77 unit tests passed, zero vulnerabilities reported by npm in the root and active frontend, TypeScript/Vite build passed, and Forge lint reported no issues. The owner's Forge CLI confirmed successful production deployment and eligibility for Runs on Atlassian. [Source checkpoint](https://github.com/Manu577228/NexusTwin/commit/5b8697d854a5108d5b6b326cac44ae346c396feb) · [Passing CI](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) · [Verification record](docs/TESTING.md). On 13 December 2026 (IST), the developer verified the production distribution-link installation and mobile Jira app access; independent third-party tenant acceptance remains pending.
 
 ### New in v2.1.0
 
@@ -196,7 +196,7 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 
 [Privacy policy](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/privacy.html) · [Terms of service](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/terms.html)
 
-Production v2.1.0 was deployed on 9 December 2026, as confirmed by the owner's Forge CLI. The release adds no new scopes or dependencies. Independent installation has not yet been verified.
+Production v2.1.0 was deployed on 9 December 2026, as confirmed by the owner's Forge CLI. The release adds no new scopes or dependencies. **Installation verified — 13 December 2026 (IST):** the developer successfully installed NexusTwin through its production distribution link in iPhone Safari. Atlassian confirmed installation, NexusTwin appeared under Jira Apps, and Mission Control, Chronos, Axiom and the live Jira integration interface opened. The developer retained a screen recording. This is a developer-performed installation and mobile smoke check, not third-party acceptance, proof of a separate tenant or full end-to-end functional certification.
 
 **Step by step:**
 
@@ -644,13 +644,14 @@ NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action
 | Decision persistence | Saved live simulation decision | Owner confirmed |
 | Production deployment | v2.1.0 · 9 December 2026 | Owner's Forge CLI |
 | Runs on Atlassian | Production v2.1.0 eligible | Owner's Forge CLI |
-| Live Jira writes / external install | Not independently verified | Unverified |
+| Production distribution-link installation and mobile app access | Passed, 13 December 2026 (IST) | Developer screen recording |
+| Live Jira writes / third-party tenant acceptance | Not independently verified | Unverified |
 
 [Security model](docs/SECURITY.md) · [Testing and reproduction](docs/TESTING.md)
 
 ### External AI-assisted source verification — 13 December 2026
 
-<p align="center"><a href="docs/INDEPENDENT_VERIFICATION.md"><img src="docs/assets/dossier/independent-verification.svg" width="100%" alt="28 of 28 additional source checks passed: 8 graph, 9 simulation, 11 mocked execution; live tenant acceptance pending."></a></p>
+<p align="center"><a href="docs/INDEPENDENT_VERIFICATION.md"><img src="docs/assets/dossier/independent-verification.svg" width="100%" alt="28 of 28 additional source checks passed: 8 graph, 9 simulation, 11 mocked execution; developer installation verified separately; independent live tenant acceptance pending."></a></p>
 
 A separate AI-assisted review executed the JavaScript source at [9455cb3](https://github.com/Manu577228/NexusTwin/commit/9455cb3b0e41a571ca0eda54de4e41b6fbdb4c03): **17 standalone computational checks and 11 mocked resolver control-flow checks passed**. This evidence overlaps with the 77-test release checkpoint and is not an independent professional audit or live Jira acceptance. No real Jira writes were performed.
 
@@ -679,7 +680,7 @@ Trust is the product. This table keeps every claim tied to what was actually sho
 | Live Jira reads and simulations work on the owner's sites | Confirmed by owner |
 | A live simulation decision can be saved | Confirmed by owner |
 | Native Rovo works on the development demo site | Confirmed by owner |
-| Anyone else can install it from the link | **Not yet independently verified** |
+| Production distribution link installs NexusTwin and opens the app | **Verified by developer on iPhone Safari, 13 December 2026 (IST)**; third-party tenant acceptance pending |
 | Live recovery tasks can be created in Jira | **Not independently verified** |
 | Forecasts match real-world delivery dates | **Not claimed** |
 | Failure probabilities are calibrated | **Not claimed** |
@@ -729,7 +730,7 @@ The legacy `static/hello-world` directory is not the active manifest resource an
 
 <br>
 
-The install link requires **site administrator** authorization on the target Jira site. Sign in as an administrator, or ask one to install. Independent installation has not yet been verified, so please report any problem you hit.
+The install link requires **site administrator** authorization on the target Jira site. Sign in as an administrator, or ask one to install. The developer successfully verified the distribution-link installation and mobile app access on 13 December 2026 (IST). Independent third-party tenant acceptance remains pending; please report any problem you hit.
 
 </details>
 
