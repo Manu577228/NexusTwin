@@ -26,14 +26,14 @@
 <p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
 
 <p align="center">
-  <a href="https://nexustwin-voice-guide.vercel.app">Talk to Nexa live</a> ·
   <a href="docs/DEMO.md">Judge walkthrough</a> ·
+  <a href="docs/INSTALLATION.md">Installation</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
   <a href="docs/ALGORITHMS.md">Algorithms</a> ·
-  <a href="docs/INSTALLATION.md">Installation</a> ·
   <a href="docs/TESTING.md">Evidence</a> ·
   <a href="docs/SECURITY.md">Security</a> ·
-  <a href="docs/LIMITATIONS.md">Limitations</a>
+  <a href="docs/LIMITATIONS.md">Limitations</a> ·
+  <a href="https://nexustwin-voice-guide.vercel.app">Talk to Nexa live</a>
 </p>
 
 <p align="center"><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
