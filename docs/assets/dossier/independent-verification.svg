@@ -17,5 +17,5 @@
 <text x="36" y="339">03 / EXECUTION CONTROL FLOW (MOCKED)</text><text x="1164" y="339" text-anchor="end" font-weight="bold">11 / 11</text></g>
 <path d="M36 272H1164 M36 311H1164 M36 350H1164" stroke="#B91F2C" stroke-width="4"/>
 <rect y="369" width="1200" height="76" fill="#101010"/>
-<g font-family="'Courier New',monospace" font-size="16" fill="#F5F3ED"><text x="36" y="397">CHECKPOINT 9455CB3 / ISOLATED JAVASCRIPT / NO LIVE JIRA WRITES</text><text x="36" y="423" fill="#C9C5BD">Overlapping coverage; not 105 unique tests. External Forge installation remains unverified.</text></g>
+<g font-family="'Courier New',monospace" font-size="16" fill="#F5F3ED"><text x="36" y="397">CHECKPOINT 9455CB3 / ISOLATED JAVASCRIPT / NO LIVE JIRA WRITES</text><text x="36" y="423" fill="#C9C5BD">Overlapping coverage; not 105 unique tests. Developer mobile install verified separately; third-party acceptance pending.</text></g>
 </svg>
