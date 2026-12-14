@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 168" width="1200" height="168" role="img" aria-labelledby="title desc">
+<title id="title">Part 05 — Build, install, explore</title><desc id="desc">A production distribution link and reproducible setup.</desc>
+
+<defs><linearGradient id="bg" x2="1" y2="0"><stop stop-color="#0D192B"/><stop offset="1" stop-color="#3C2C15"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FDE68A" stroke-opacity=".09"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="166" rx="17" fill="url(#bg)" stroke="#35465E" stroke-width="2"/>
+<rect x="2" y="2" width="9" height="164" rx="4" fill="#FBBF24"/>
+<rect x="925" y="12" width="260" height="144" rx="10" fill="url(#grid)"/>
+<text x="35" y="44" fill="#FBBF24" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="700" letter-spacing="2">05 / INSTALLATION / DEVELOPER REFERENCE</text>
+<text x="34" y="99" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="44" fill="#F8FAFC">Build, install, explore</text>
+<text x="36" y="132" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" fill="#CFD8E7">A production distribution link and reproducible setup.</text>
+<g transform="translate(946 25)"><rect x="12" y="17" width="202" height="84" rx="10" fill="none" stroke="#FBBF24" stroke-width="2"/><path d="M12 36H214" stroke="#FBBF24"/><g fill="#FDE68A"><circle cx="25" cy="27" r="3"/><circle cx="36" cy="27" r="3"/><circle cx="47" cy="27" r="3"/></g><path d="M32 54L46 66 32 78M58 78H83" fill="none" stroke="#FDE68A" stroke-width="3" stroke-linecap="round"/><path d="M104 57H195M104 69H177M104 81H188" stroke="#FBBF24" stroke-width="2"/></g>
+
+</svg>

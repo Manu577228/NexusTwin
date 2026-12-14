@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+<title id="title">NexusTwin — Codegeist 2026</title><desc id="desc">Organizational resilience intelligence for Jira. Break the simulation. Not the organization. Illustrative dependency topology.</desc>
+
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1325"/><stop offset="1" stop-color="#132B46"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2563EB" stop-opacity=".24"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A5C7FF" stroke-opacity=".08"/></pattern>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#75B5FF"/></marker>
+  <marker id="warn" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#FB7185"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="418" rx="24" fill="url(#bg)" stroke="#344B66" stroke-width="2"/>
+<rect x="660" y="20" width="520" height="380" rx="18" fill="url(#grid)"/>
+<ellipse cx="937" cy="211" rx="260" ry="186" fill="url(#halo)"/>
+<path d="M48 32H1148" stroke="#36516E"/>
+<text x="50" y="65" fill="#93C5FD" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="2">ATLASSIAN CODEGEIST 2026</text>
+<text x="50" y="110" fill="#A6B9D0" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="16" letter-spacing="2.6">ORGANIZATIONAL RESILIENCE INTELLIGENCE</text>
+<text x="46" y="195" fill="#F8FAFC" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="85" font-weight="750" letter-spacing="-4">Nexus<tspan fill="#60A5FA">Twin</tspan></text>
+<text x="50" y="242" fill="#F1F5F9" font-family="Georgia,'Times New Roman',serif" font-size="30">Break the simulation.</text>
+<text x="50" y="278" fill="#A5C7FF" font-family="Georgia,'Times New Roman',serif" font-size="30" font-style="italic">Not the organization.</text>
+<text x="50" y="315" fill="#C6D3E3" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17">A digital twin for your Jira dependencies.</text>
+<g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="700" font-size="13">
+  <rect x="50" y="344" width="116" height="30" rx="7" fill="#173B67" stroke="#60A5FA"/><text x="108" y="364" text-anchor="middle" fill="#C3DCFF">FORGE</text>
+  <rect x="177" y="344" width="116" height="30" rx="7" fill="#322752" stroke="#A78BFA"/><text x="235" y="364" text-anchor="middle" fill="#E0D4FF">ROVO</text>
+  <rect x="304" y="344" width="192" height="30" rx="7" fill="#143C39" stroke="#2DD4BF"/><text x="400" y="364" text-anchor="middle" fill="#A7F3E9">HUMAN APPROVAL</text>
+</g>
+<g stroke="#325477" fill="none" stroke-dasharray="4 6"><circle cx="951" cy="206" r="145"/><circle cx="951" cy="206" r="100"/></g>
+<g fill="none" stroke-width="2.4" marker-end="url(#arrow)">
+  <path d="M825 148L909 187" stroke="#75B5FF"/><path d="M825 270L909 225" stroke="#75B5FF"/><path d="M990 186L1055 116" stroke="#75B5FF"/><path d="M989 228L1054 291" stroke="#75B5FF"/>
+</g>
+<path d="M992 207H1091" stroke="#FB7185" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#warn)"/>
+<g stroke-width="2">
+  <rect x="759" y="119" width="66" height="58" rx="12" fill="#193859" stroke="#75B5FF"/><rect x="759" y="241" width="66" height="58" rx="12" fill="#193859" stroke="#75B5FF"/>
+  <rect x="908" y="164" width="85" height="85" rx="18" fill="#183F64" stroke="#93C5FD" stroke-width="3"/>
+  <rect x="1055" y="83" width="66" height="66" rx="13" fill="#193859" stroke="#75B5FF"/>
+  <rect x="1092" y="177" width="66" height="60" rx="13" fill="#4A2638" stroke="#FB7185"/>
+  <rect x="1055" y="263" width="66" height="66" rx="13" fill="#123D39" stroke="#2DD4BF"/>
+</g>
+<g stroke-linecap="round" stroke-width="3" fill="none">
+  <path d="M776 139H808M776 149H802M776 159H791M776 261H808M776 271H802M776 281H791" stroke="#93C5FD"/>
+  <path d="M934 208L951 190 970 208 951 226Z M951 190V226" stroke="#BFDBFE"/>
+  <path d="M1072 104H1104M1072 115H1096M1072 126H1088" stroke="#93C5FD"/>
+  <path d="M1115 194L1135 220M1135 194L1115 220" stroke="#FDA4AF"/>
+  <path d="M1072 296L1084 308 1105 282" stroke="#5EEAD4"/>
+</g>
+<text x="950" y="366" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#A6B9D0" letter-spacing="1.5">ILLUSTRATIVE DEPENDENCY TOPOLOGY</text>
+<path d="M48 392H1152" stroke="#36516E"/>
+
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 168" width="1200" height="168" role="img" aria-labelledby="title desc">
+<title id="title">Part 04 — Evidence before claims</title><desc id="desc">Dated checks, explicit scope and what remains unverified.</desc>
+
+<defs><linearGradient id="bg" x2="1" y2="0"><stop stop-color="#0D192B"/><stop offset="1" stop-color="#10382C"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#A7F3D0" stroke-opacity=".09"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="166" rx="17" fill="url(#bg)" stroke="#35465E" stroke-width="2"/>
+<rect x="2" y="2" width="9" height="164" rx="4" fill="#34D399"/>
+<rect x="925" y="12" width="260" height="144" rx="10" fill="url(#grid)"/>
+<text x="35" y="44" fill="#34D399" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="700" letter-spacing="2">04 / VERIFICATION / TRUST</text>
+<text x="34" y="99" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="44" fill="#F8FAFC">Evidence before claims</text>
+<text x="36" y="132" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" fill="#CFD8E7">Dated checks, explicit scope and what remains unverified.</text>
+<g transform="translate(946 25)"><rect x="56" y="9" width="120" height="100" rx="10" fill="none" stroke="#34D399" stroke-width="2"/><g fill="none" stroke="#A7F3D0" stroke-width="3" stroke-linecap="round"><path d="M72 35L80 43 94 27M72 61L80 69 94 53M72 87L80 95 94 79"/><path d="M107 36H158M107 62H148M107 88H158" stroke-width="2"/></g></g>
+
+</svg>

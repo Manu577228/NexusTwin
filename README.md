@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<p align="center"><img src="docs/assets/dossier/hero.svg" width="100%" alt="NexusTwin — Organizational Resilience Intelligence. Break the simulation. Not the organization."></p>
+<p align="center"><img src="docs/assets/codegeist-2026/hero.svg" width="100%" alt="NexusTwin — Codegeist 2026. Break the simulation. Not the organization."></p>
 
 <h1 align="center">NexusTwin</h1>
 
@@ -12,16 +12,7 @@
   <img alt="Forge lint" src="https://img.shields.io/badge/Forge_lint-0_issues-2EA44F?style=for-the-badge">
   <img alt="npm audit" src="https://img.shields.io/badge/npm_audit-0_vulnerabilities-2EA44F?style=for-the-badge">
 </p>
-<p align="center">
-  <img alt="Atlassian Forge" src="https://img.shields.io/badge/Atlassian-Forge-0052CC?style=flat-square&logo=atlassian&logoColor=white">
-  <img alt="Runs on Atlassian" src="https://img.shields.io/badge/Runs_on_Atlassian-eligible-0052CC?style=flat-square">
-  <img alt="Rovo" src="https://img.shields.io/badge/Native-Rovo_agent-6554C0?style=flat-square">
-  <img alt="Node" src="https://img.shields.io/badge/Node.js-24-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-18.3.1-61DAFB?style=flat-square&logo=react&logoColor=black">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9.3-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-8.4.1-646CFF?style=flat-square&logo=vite&logoColor=white">
-  <img alt="Codegeist" src="https://img.shields.io/badge/Codegeist-2026-172B4D?style=flat-square">
-</p>
+<p align="center"><img alt="Codegeist" src="https://img.shields.io/badge/Codegeist-2026-172B4D?style=flat-square"></p>
 
 <p align="center">Created by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Forge · Codegeist 2026</p>
 
@@ -36,38 +27,30 @@
   <a href="https://nexustwin-voice-guide.vercel.app">Talk to Nexa live</a>
 </p>
 
-<p align="center"><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
+<p align="center"><b><a href="https://developer.atlassian.com/console/install/872c63f2-0458-4b6b-b7af-aa816625ca56?signature=AYABeHHx4Ax5Yd3B6imx6qQsVrUAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUifv8zIur2Y%2Fmjvu5v1XigAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPcM3tA%2FJTOQrckbWgIBEIA7ld1GpZ3cFkn8hRHlRUKvmtU3q8j2MDq7V4eXToewdH16jHvtNupXiOnJMDgqdrWh8QBo51v8HospHoQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgFPK2tNg3Lb0WUXqPnLnCGsAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMmAVIHR76OSUNalmgAgEQgDveigmyT2RlS4Uu4W2S9IQg03nCWVNrARPaeXDFlpcrXi1DRYCZY4JjNaHiP2rMqslV2Fa09ABlS%2FIKlQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEASHcjNsXoIEfexC9aHqlpIMAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAyCdNmvFPwWShbpPPACARCAO3C5cbwDwD8NSc32wSYvk%2FH130Y3%2FDvnUgMWsczqXa%2BQavgQi0lKvwx4Q0pui3GQpVV%2BGoboKw%2FNEeCeAgAAAAAMAAAQAAAAAAAAAAAAAAAAADInrjWfTmLp4OqfYXH1z2%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADK5JZSccSqlopoLOTEtiU6Do3ovo%2B8eD7Wqka%2BiSZ64HjlbvNTWrhuFl9mrYf98XLtbzqifIkh3VKfEuNbb1YI7sY0%3D&product=jira">Install for Jira</a></b> · <b><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link">Watch full demo</a></b> · <b><a href="https://youtu.be/9xYdDPa3ROs?si=dSLe-BuClKYFp0L0">Short video</a></b> · <b><a href="https://nexustwin-voice-guide.vercel.app/">Talk to Nexa</a></b></p>
+<p align="center"><sub>Jira site administrator authorization is required for installation. Start with the synthetic DEMO project.</sub></p>
 
-<p align="center"><a href="docs/TESTING.md"><img src="docs/assets/dossier/release-v2.1.0.svg" width="100%" alt="Production v2.1.0 — 9 December 2026. 77/77 tests passed, zero reported npm vulnerabilities, zero Forge lint issues, Runs on Atlassian eligible. Demo recording reflects the earlier 69-test checkpoint."></a></p>
-<p align="center"><sub><a href="https://github.com/Manu577228/NexusTwin/actions/runs/48326533201">Passing CI</a> · <a href="https://nexustwin-alpha.vercel.app/#evidence">Live release evidence</a> · <a href="docs/TESTING.md">Verification record</a></sub></p>
+> [!NOTE]
+> **Evidence checkpoint:** production v2.1.0 (9 December 2026), with developer-verified installation and mobile app access on 13 December 2026 (IST). The earlier demo recording is not an independent production acceptance test. [See the verification record](docs/TESTING.md).
 
 ---
 
 ## Table of contents
 
-| # | Chapter | What you will find |
-| :-: | --- | --- |
-| 00 | [Judge fast lane](#judge-fast-lane) | The 3-minute path through everything that matters |
-| 00+ | [Meet Nexa](#meet-nexa-the-ai-ambassador) | Seven-chapter voice guide and optional conversational agent |
-| 01 | [The thesis](#the-thesis) | The problem, the idea, the five-step loop |
-| 02 | [Why it is different](#why-nexustwin-is-different) | What it does that a dashboard or a chatbot does not |
-| 03 | [Technology stack](#technology-stack) | Every layer and version |
-| 04 | [Installation](#installation) | One-click install and full developer setup |
-| 05 | [Experience in 90 seconds](#experience-in-90-seconds) | The shortest demo |
-| 06 | [Step-by-step guide](#step-by-step-guide) | A complete 12-stage tour with expected results |
-| 07 | [Product screenshots](#product-screenshots) | Real frames from the recorded demo |
-| 08 | [The intelligence loop](#the-intelligence-loop) | How a failure propagates |
-| 09 | [Algorithmic engineering](#algorithmic-engineering) | All nine engines, with the math of scenario counts |
-| 10 | [System architecture](#system-architecture) | Diagrams, data flow, trust boundaries |
-| 11 | [Atlassian Rovo](#atlassian-rovo) | The native agent and what it may and may not do |
-| 12 | [Security and evidence](#security-and-evidence) | Every claim next to its proof |
-| 13 | [Honesty ledger](#honesty-ledger) | Exactly what is and is not claimed |
-| 14 | [Repository map](#repository-map) | Where everything lives |
-| 15 | [Troubleshooting and FAQ](#troubleshooting-and-faq) | Fixes and answers |
-| 16 | [Glossary](#glossary) | Plain-language definitions |
-| 17 | [Limitations and credits](#limitations-and-credits) | The boundaries of the model |
+| Part | Chapters |
+| :--- | :--- |
+| **01 · The case for resilience** | [Judge fast lane](#judge-fast-lane) · [The thesis](#the-thesis) · [Why it is different](#why-nexustwin-is-different) |
+| **02 · Inside the product** | [Experience in 90 seconds](#experience-in-90-seconds) · [Product screenshots](#product-screenshots) · [Step-by-step guide](#step-by-step-guide) · [Meet Nexa](#meet-nexa-the-ai-ambassador) |
+| **03 · Intelligence, engineered** | [The intelligence loop](#the-intelligence-loop) · [Algorithmic engineering](#algorithmic-engineering) · [System architecture](#system-architecture) · [Atlassian Rovo](#atlassian-rovo) · [Technology stack](#technology-stack) |
+| **04 · Evidence before claims** | [Security and evidence](#security-and-evidence) · [Honesty ledger](#honesty-ledger) |
+| **05 · Build, install, explore** | [Installation](#installation) · [Repository map](#repository-map) · [Troubleshooting and FAQ](#troubleshooting-and-faq) · [Glossary](#glossary) |
+| **06 · Know the boundaries** | [Limitations and credits](#limitations-and-credits) |
+
+<p align="center"><sub>Six parts · 19 content chapters · Original demo, technical evidence and source links retained.</sub></p>
 
 ---
+
+<p align="center"><img src="docs/assets/codegeist-2026/part-01.svg" width="100%" alt="Part 01 — The case for resilience"></p>
 
 ## Judge fast lane
 
@@ -81,46 +64,9 @@
 | 2:00 | Read the [Honesty ledger](#honesty-ledger) | Every claim, scoped to what was actually verified |
 | 3:00 | Open the [CI run](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) | Unit suite and frontend build passing |
 
-<p align="right"><a href="#top">↑ back to top</a></p>
+<p align="center"><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link"><img src="./product-demo.svg" width="100%" alt="Watch NexusTwin Product Demo — 4K video on Google Drive"></a></p>
 
-## Meet Nexa, the AI ambassador
-
-<p align="center"><a href="https://nexustwin-voice-guide.vercel.app/"><img src="docs/assets/figures/fig-10-ambassador.svg" width="100%" alt="Nexa — monochrome NexusTwin live voice guide"></a></p>
-
-[**Talk to Nexa — fast Google-preferred voice**](https://nexustwin-voice-guide.vercel.app/) · [Ambassador source](ambassador/index.html) · [Voice setup and boundaries](docs/ambassador/AGENT_SETUP.md) · [Project knowledge base](docs/ambassador/KNOWLEDGE_BASE.md)
-
-Nexa is an independent, read-only technical documentation companion. Its black, ivory and silver interface includes an illustrated wireframe runner, state-reactive vector orb, conversation console and a five-stage decision workflow. GitHub README links open the standalone guide; GitHub itself does not execute the voice interface.
-
-| Experience | Availability |
-| --- | --- |
-| Live voice Q&A | 50 curated answers and 208 indexed public documentation passages; Google Indian English Female preferred, then Google US English and other available system voices |
-| Voice controls | Browser speech by default, adjustable 0.92× pace, voice selector, preview and replay |
-| Startup | Capability checks without a speech-model download in default mode |
-| Continuous conversation | Opt-in microphone; reopens after each spoken reply; Stop ends the session |
-| Guided tour | Seven spoken chapters and original archived 99-second Priti recording |
-| Optional neural speech | Kokoro Heart via a separate worker; first use downloads model files and can be slower |
-| Boundaries | Deterministic source-linked retrieval, not an unrestricted LLM; no live Jira access or recovery execution |
-
-No visitor API key or paid speech API integration is needed. Browser voice and recognition availability vary and online voices may use network services. For local use, clone the repository and run `python3 -m http.server 8000` at its root, then open `http://localhost:8000/ambassador/`. The separate voice companion does not alter the native Forge or Rovo product. Code-level greeting, routing and speech-dispatch simulations passed; audible playback and rendering on individual devices remain unverified.
-
-<details>
-<summary><b>Read the seven-chapter narration map</b></summary>
-
-| Chapter | What Nexa explains |
-| --- | --- |
-| 1 · Welcome | The project thesis and the observe-to-approve loop |
-| 2 · Digital twin | AtlasPay, directed edges and Payment API's downstream reach |
-| 3 · BlackSwan and risk | Single and paired disruptions, structural exposure and scenario counts |
-| 4 · Seeded simulation | Reproducible timelines, real estimate coverage and fallback durations |
-| 5 · Optimize and verify | Depth-three recovery search, Axiom constraints and rejected candidates |
-| 6 · Rovo and approval | Read-only analysis and explicit human confirmation |
-| 7 · Evidence | The v2.1.0 checkpoint, verified checks and unresolved limitations |
-
-</details>
-
-<p align="right"><a href="#top">↑ back to top</a></p>
-
-<p align="center"><img src="docs/assets/dossier/sec-01.svg" width="100%" alt="Chapter 1: The thesis"></p>
+<p align="center"><sub>Recorded product demonstration inside Jira · select the cover to watch the full video.</sub></p>
 
 ## The thesis
 
@@ -147,8 +93,6 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 | **Unrounded Axiom bounds** | Verification uses full-precision worst-case bounds, so nothing passes on a rounding error |
 | **Replayable decisions** | Saved decisions retain the model version and replay inputs |
 
-<p align="right"><a href="#top">↑ back to top</a></p>
-
 ## Why NexusTwin is different
 
 | A typical dashboard | A generic AI chatbot | **NexusTwin** |
@@ -168,105 +112,11 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 4. **Humans hold the pen.** The system proposes. A person approves.
 5. **Say what you did not verify.** The honesty ledger is part of the product.
 
-<p align="center"><img src="docs/assets/dossier/sec-02.svg" width="100%" alt="Chapter 2: Technology stack"></p>
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
-## Technology stack
+---
 
-| Layer | Implementation |
-| --- | --- |
-| Runtime | Atlassian Forge, Node.js 24, ARM64 |
-| UI | React 18.3.1, TypeScript 5.9.3, Vite 8.4.1 |
-| Graph | React Flow 13.0.3, ELK 0.12.x |
-| Visualization | Recharts 3.11.3, Lucide |
-| Integration | Forge API 8.5.1, Bridge 7.4.0, Resolver 2.0.2 |
-| Persistence | Forge KVS 2.1.x |
-| Intelligence | JavaScript graph, simulation, optimization and verification engines |
-| AI | Native Rovo agent and read-only analysis action |
-| Testing | Node test runner; GitHub Actions; TypeScript/Vite build; Forge lint |
-
-<p align="right"><a href="#top">↑ back to top</a></p>
-
-<p align="center"><img src="docs/assets/dossier/sec-03.svg" width="100%" alt="Chapter 3: Installation"></p>
-
-## Installation
-
-### Option A — One-click install (recommended)
-
-**[Install NexusTwin for Jira](https://developer.atlassian.com/console/install/872c63f2-0458-4b6b-b7af-aa816625ca56?signature=AYABeHHx4Ax5Yd3B6imx6qQsVrUAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUifv8zIur2Y%2Fmjvu5v1XigAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPcM3tA%2FJTOQrckbWgIBEIA7ld1GpZ3cFkn8hRHlRUKvmtU3q8j2MDq7V4eXToewdH16jHvtNupXiOnJMDgqdrWh8QBo51v8HospHoQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgFPK2tNg3Lb0WUXqPnLnCGsAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMmAVIHR76OSUNalmgAgEQgDveigmyT2RlS4Uu4W2S9IQg03nCWVNrARPaeXDFlpcrXi1DRYCZY4JjNaHiP2rMqslV2Fa09ABlS%2FIKlQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEASHcjNsXoIEfexC9aHqlpIMAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAyCdNmvFPwWShbpPPACARCAO3C5cbwDwD8NSc32wSYvk%2FH130Y3%2FDvnUgMWsczqXa%2BQavgQi0lKvwx4Q0pui3GQpVV%2BGoboKw%2FNEeCeAgAAAAAMAAAQAAAAAAAAAAAAAAAAADInrjWfTmLp4OqfYXH1z2%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADK5JZSccSqlopoLOTEtiU6Do3ovo%2B8eD7Wqka%2BiSZ64HjlbvNTWrhuFl9mrYf98XLtbzqifIkh3VKfEuNbb1YI7sY0%3D&product=jira)** — production distribution link (site administrator authorization required).
-
-[Privacy policy](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/privacy.html) · [Terms of service](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/terms.html)
-
-Production v2.1.0 was deployed on 9 December 2026, as confirmed by the owner's Forge CLI. The release adds no new scopes or dependencies. **Installation verified — 13 December 2026 (IST):** the developer successfully installed NexusTwin through its production distribution link in iPhone Safari. Atlassian confirmed installation, NexusTwin appeared under Jira Apps, and Mission Control, Chronos, Axiom and the live Jira integration interface opened. The developer retained a screen recording. The recorded check verifies installation and mobile app access; it does not establish separate-tenant acceptance or full end-to-end functional certification.
-
-**Step by step:**
-
-| Step | Action | Result |
-| :-: | --- | --- |
-| 1 | Open the install link above while signed in as a **Jira site administrator** | The Atlassian consent screen appears |
-| 2 | Choose your Jira site and review the permissions | You see exactly what the app requests |
-| 3 | Select **Install** | NexusTwin is added to your site |
-| 4 | Open NexusTwin from Jira's apps menu | Mission Control loads |
-| 5 | Start with the project key `DEMO` | The synthetic AtlasPay twin appears, no real data touched |
-| 6 | Later, enter an authorized Jira project key | Live Jira data is read into the twin |
-
-> [!NOTE]
-> Synthetic `DEMO` decisions can never create live recovery tasks. Use live Jira only with a project you are authorized to read.
-
-### Option B — Developer setup
-
-<details>
-<summary><b>Expand the full developer guide</b></summary>
-
-<br>
-
-**Prerequisites**
-
-| Requirement | Notes |
-| --- | --- |
-| An Atlassian development site | Free to create; needed for `forge install` |
-| Forge CLI | Compatible version, signed in with `forge login` |
-| Node.js | The runtime targets Node.js 24 |
-| Git and npm | For cloning and installing |
-
-**Commands**
-
-```sh
-git clone https://github.com/Manu577228/NexusTwin.git
-cd NexusTwin
-git checkout main
-npm ci
-cd static/mission-control
-npm ci --include=dev
-npm run build
-cd ../..
-npm test
-forge lint
-forge deploy
-forge install
-```
-
-**What each command does**
-
-| Command | Purpose |
-| --- | --- |
-| `npm ci` | Clean, lockfile-exact install of the backend dependencies |
-| `npm ci --include=dev` (in `static/mission-control`) | Installs the frontend including build tooling |
-| `npm run build` | Produces the production Custom UI bundle with TypeScript and Vite |
-| `npm test` | Runs the full unit suite with the Node test runner |
-| `forge lint` | Validates the manifest and app against Forge rules |
-| `forge deploy` | Uploads the build to Atlassian |
-| `forge install` | Installs the deployed app onto your site |
-
-> [!WARNING]
-> The existing app registration belongs to its owner. Other developers need authorized access or their own Forge registration. No secrets belong in source control.
-
-See [the complete guide](docs/INSTALLATION.md).
-
-</details>
-
-<p align="right"><a href="#top">↑ back to top</a></p>
-
-<p align="center"><img src="docs/assets/dossier/sec-04.svg" width="100%" alt="Chapter 4: Experience in 90 seconds"></p>
+<p align="center"><img src="docs/assets/codegeist-2026/part-02.svg" width="100%" alt="Part 02 — Inside the product"></p>
 
 ## Experience in 90 seconds
 
@@ -276,125 +126,6 @@ See [the complete guide](docs/INSTALLATION.md).
 4. Review rejected candidates and save a feasible decision.
 
 Use live Jira only with an authorized project; synthetic decisions cannot create live recovery tasks. → [Detailed demo script](docs/DEMO.md)
-
----
-
-## Step-by-step guide
-
-A complete tour of all twelve modules, in the order a real team would use them. Each stage lists what to do, what you should see, and why it matters.
-
-> [!TIP]
-> Use the synthetic **AtlasPay** project (`DEMO`) for the tour. It is safe, repeatable and needs no Jira data.
-
-### Stage 1 · Mission Control — see the whole picture
-
-| | |
-| --- | --- |
-| **Do** | Open NexusTwin and land on Mission Control |
-| **See** | An editorial dashboard that frames the resilience workflow |
-| **Why** | One screen to orient: where is the project, and where does the workflow go next |
-
-### Stage 2 · Digital Twin — read the dependency graph
-
-| | |
-| --- | --- |
-| **Do** | Open the Digital Twin and select **Payment API** |
-| **See** | A directed graph with arrows from prerequisite to dependent; five downstream components are highlighted |
-| **Why** | The twin is the foundation. Every later result is computed on this graph |
-
-> The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
-
-### Stage 3 · Risk Intelligence — find the load-bearing pieces
-
-| | |
-| --- | --- |
-| **Do** | Open Risk Intelligence |
-| **See** | Structural risk and downstream exposure per component, from weighted reach |
-| **Why** | Highlights which items would hurt the most if they stalled, before anything goes wrong |
-
-### Stage 4 · BlackSwan Lab — rehearse worst cases
-
-| | |
-| --- | --- |
-| **Do** | Open BlackSwan Lab and review the ranked list |
-| **See** | Every single failure and every paired failure, ranked by impact |
-| **Why** | Pairs reveal dangers that single-failure thinking misses |
-
-### Stage 5 · Simulation Studio — replay the future
-
-| | |
-| --- | --- |
-| **Do** | Choose a seed, set a delay on a component, and run the experiment |
-| **See** | Seeded alternate timelines with experiment constraints |
-| **Why** | The same seed reproduces the same result, so experiments can be shared and checked |
-
-### Stage 6 · Chronos — compare three timelines
-
-| | |
-| --- | --- |
-| **Do** | Open Chronos after a simulation |
-| **See** | Baseline, disrupted and recovered timelines side by side |
-| **Why** | Shows the cost of disruption and how much a recovery actually wins back |
-
-### Stage 7 · Recovery Optimizer — search for fixes
-
-| | |
-| --- | --- |
-| **Do** | Set a deadline and a recovery budget, then run the optimizer |
-| **See** | A bounded search over recovery strategies, including **infeasible** ones with their evidence |
-| **Why** | You see not just the winner but everything that was ruled out |
-
-### Stage 8 · Axiom Verification — check the constraints
-
-| | |
-| --- | --- |
-| **Do** | Open Axiom for a candidate strategy |
-| **See** | Pass or fail against encoded constraints, with the exact violations listed |
-| **Why** | A recovery that busts the budget or misses the deadline is caught, with proof |
-
-> Verification here means checking against the **encoded model constraints**. It is not formal verification of real-world outcomes.
-
-### Stage 9 · Contract Intelligence — catch API drift
-
-| | |
-| --- | --- |
-| **Do** | Load two OpenAPI specifications to compare |
-| **See** | A compatibility assessment from selected drift rules |
-| **Why** | Dependencies are not only tickets; contract changes break teams too |
-
-### Stage 10 · Native Rovo — ask in plain language
-
-| | |
-| --- | --- |
-| **Do** | Open the **NexusTwin Intelligence** agent inside Jira |
-| **See** | Answers built from calculated structural risk and scenario evidence |
-| **Why** | Natural language on top of computed facts, never instead of them |
-
-Example prompts to try:
-
-```text
-Which component has the largest downstream exposure in DEMO?
-What happens if Payment API is delayed?
-Is this analysis based on demo data or a live project?
-```
-
-### Stage 11 · Execution Center — approve, never auto-run
-
-| | |
-| --- | --- |
-| **Do** | Save a feasible decision and open the Execution Center |
-| **See** | Saved proposals and an explicit approval boundary |
-| **Why** | Nothing is executed without a person confirming it |
-
-### Stage 12 · Live Jira — try it on real data
-
-| | |
-| --- | --- |
-| **Do** | Enter an authorized live project key |
-| **See** | Loaded items, blocking links and modeled scenarios. The recorded example shows 100 items and 5,050 scenarios |
-| **Why** | Same engines, real graph, with Jira remaining estimates feeding the simulation when available |
-
-<p align="right"><a href="#top">↑ back to top</a></p>
 
 ## Product screenshots
 
@@ -432,9 +163,143 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 > [!NOTE]
 > The recording includes synthetic experiments and a live Jira read from before the v2.1.0 model upgrade. The screenshot gallery documents that earlier interface; it does not show the newly added duration-coverage line or certify independent installation, forecast accuracy or successful live recovery-task execution.
 
-<p align="right"><a href="#top">↑ back to top</a></p>
+## Step-by-step guide
 
-<p align="center"><img src="docs/assets/dossier/sec-05.svg" width="100%" alt="Chapter 5: The intelligence loop"></p>
+A complete tour of all twelve modules, in the order a real team would use them. Each stage lists what to do, what you should see, and why it matters.
+
+> [!TIP]
+> Use the synthetic **AtlasPay** project (`DEMO`) for the tour. It is safe, repeatable and needs no Jira data.
+
+### Stage 1 · Mission Control — see the whole picture
+
+- **Do:** Open NexusTwin and land on Mission Control
+- **See:** An editorial dashboard that frames the resilience workflow
+- **Why:** One screen to orient: where is the project, and where does the workflow go next
+
+### Stage 2 · Digital Twin — read the dependency graph
+
+- **Do:** Open the Digital Twin and select **Payment API**
+- **See:** A directed graph with arrows from prerequisite to dependent; five downstream components are highlighted
+- **Why:** The twin is the foundation. Every later result is computed on this graph
+
+> The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
+
+### Stage 3 · Risk Intelligence — find the load-bearing pieces
+
+- **Do:** Open Risk Intelligence
+- **See:** Structural risk and downstream exposure per component, from weighted reach
+- **Why:** Highlights which items would hurt the most if they stalled, before anything goes wrong
+
+### Stage 4 · BlackSwan Lab — rehearse worst cases
+
+- **Do:** Open BlackSwan Lab and review the ranked list
+- **See:** Every single failure and every paired failure, ranked by impact
+- **Why:** Pairs reveal dangers that single-failure thinking misses
+
+### Stage 5 · Simulation Studio — replay the future
+
+- **Do:** Choose a seed, set a delay on a component, and run the experiment
+- **See:** Seeded alternate timelines with experiment constraints
+- **Why:** The same seed reproduces the same result, so experiments can be shared and checked
+
+### Stage 6 · Chronos — compare three timelines
+
+- **Do:** Open Chronos after a simulation
+- **See:** Baseline, disrupted and recovered timelines side by side
+- **Why:** Shows the cost of disruption and how much a recovery actually wins back
+
+### Stage 7 · Recovery Optimizer — search for fixes
+
+- **Do:** Set a deadline and a recovery budget, then run the optimizer
+- **See:** A bounded search over recovery strategies, including **infeasible** ones with their evidence
+- **Why:** You see not just the winner but everything that was ruled out
+
+### Stage 8 · Axiom Verification — check the constraints
+
+- **Do:** Open Axiom for a candidate strategy
+- **See:** Pass or fail against encoded constraints, with the exact violations listed
+- **Why:** A recovery that busts the budget or misses the deadline is caught, with proof
+
+> Verification here means checking against the **encoded model constraints**. It is not formal verification of real-world outcomes.
+
+### Stage 9 · Contract Intelligence — catch API drift
+
+- **Do:** Load two OpenAPI specifications to compare
+- **See:** A compatibility assessment from selected drift rules
+- **Why:** Dependencies are not only tickets; contract changes break teams too
+
+### Stage 10 · Native Rovo — ask in plain language
+
+- **Do:** Open the **NexusTwin Intelligence** agent inside Jira
+- **See:** Answers built from calculated structural risk and scenario evidence
+- **Why:** Natural language on top of computed facts, never instead of them
+
+Example prompts to try:
+
+```text
+Which component has the largest downstream exposure in DEMO?
+What happens if Payment API is delayed?
+Is this analysis based on demo data or a live project?
+```
+
+### Stage 11 · Execution Center — approve, never auto-run
+
+- **Do:** Save a feasible decision and open the Execution Center
+- **See:** Saved proposals and an explicit approval boundary
+- **Why:** Nothing is executed without a person confirming it
+
+### Stage 12 · Live Jira — try it on real data
+
+- **Do:** Enter an authorized live project key
+- **See:** Loaded items, blocking links and modeled scenarios. The recorded example shows 100 items and 5,050 scenarios
+- **Why:** Same engines, real graph, with Jira remaining estimates feeding the simulation when available
+
+## Meet Nexa, the AI ambassador
+
+<p align="center"><a href="https://nexustwin-voice-guide.vercel.app/"><img src="docs/assets/figures/fig-10-ambassador.svg" width="100%" alt="Nexa — monochrome NexusTwin live voice guide"></a></p>
+
+[**Talk to Nexa — fast Google-preferred voice**](https://nexustwin-voice-guide.vercel.app/) · [Ambassador source](ambassador/index.html) · [Voice setup and boundaries](docs/ambassador/AGENT_SETUP.md) · [Project knowledge base](docs/ambassador/KNOWLEDGE_BASE.md)
+
+- **Role:** Nexa is an independent, read-only technical documentation companion.
+- **Interface:** Its black, ivory and silver interface includes an illustrated wireframe runner, state-reactive vector orb, conversation console and a five-stage decision workflow.
+- **Hosting:** GitHub README links open the standalone guide; GitHub itself does not execute the voice interface.
+
+| Experience | Availability |
+| --- | --- |
+| Live voice Q&A | 50 curated answers and 208 indexed public documentation passages; Google Indian English Female preferred, then Google US English and other available system voices |
+| Voice controls | Browser speech by default, adjustable 0.92× pace, voice selector, preview and replay |
+| Startup | Capability checks without a speech-model download in default mode |
+| Continuous conversation | Opt-in microphone; reopens after each spoken reply; Stop ends the session |
+| Guided tour | Seven spoken chapters and original archived 99-second Priti recording |
+| Optional neural speech | Kokoro Heart via a separate worker; first use downloads model files and can be slower |
+| Boundaries | Deterministic source-linked retrieval, not an unrestricted LLM; no live Jira access or recovery execution |
+
+- **Cost:** No visitor API key or paid speech API integration is needed.
+- **Availability:** Browser voice and recognition availability vary and online voices may use network services.
+- **Run locally:** For local use, clone the repository and run `python3 -m http.server 8000` at its root, then open `http://localhost:8000/ambassador/`.
+- **Separation:** The separate voice companion does not alter the native Forge or Rovo product.
+- **Verification:** Code-level greeting, routing and speech-dispatch simulations passed; audible playback and rendering on individual devices remain unverified.
+
+<details>
+<summary><b>Read the seven-chapter narration map</b></summary>
+
+| Chapter | What Nexa explains |
+| --- | --- |
+| 1 · Welcome | The project thesis and the observe-to-approve loop |
+| 2 · Digital twin | AtlasPay, directed edges and Payment API's downstream reach |
+| 3 · BlackSwan and risk | Single and paired disruptions, structural exposure and scenario counts |
+| 4 · Seeded simulation | Reproducible timelines, real estimate coverage and fallback durations |
+| 5 · Optimize and verify | Depth-three recovery search, Axiom constraints and rejected candidates |
+| 6 · Rovo and approval | Read-only analysis and explicit human confirmation |
+| 7 · Evidence | The v2.1.0 checkpoint, verified checks and unresolved limitations |
+
+</details>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+<p align="center"><img src="docs/assets/codegeist-2026/part-03.svg" width="100%" alt="Part 03 — Intelligence, engineered"></p>
 
 ## The intelligence loop
 
@@ -452,8 +317,6 @@ The arrows point from prerequisite to dependent. Red means modeled reachability,
 2. A breadth-first walk follows the arrows to every dependent, then their dependents, and so on.
 3. Everything reached is the **blast radius** of that disruption.
 4. Components not reachable from the disruption are unaffected by it in the model.
-
-<p align="center"><img src="docs/assets/dossier/sec-06.svg" width="100%" alt="Chapter 6: Algorithmic engineering"></p>
 
 ## Algorithmic engineering
 
@@ -520,10 +383,6 @@ Always
 Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assumptions and reproduction. Verification refers to encoded model constraints, not formal verification of real-world outcomes.
 
 </details>
-
-<p align="right"><a href="#top">↑ back to top</a></p>
-
-<p align="center"><img src="docs/assets/dossier/sec-07.svg" width="100%" alt="Chapter 7: System architecture"></p>
 
 ## System architecture
 
@@ -613,11 +472,12 @@ sequenceDiagram
 | Synthetic is sealed | `DEMO` decisions cannot create live recovery tasks |
 | No new scopes in v2.1.0 | The release adds no new permissions or dependencies |
 
-<p align="center"><img src="docs/assets/dossier/sec-08.svg" width="100%" alt="Chapter 8: Atlassian Rovo"></p>
-
 ## Atlassian Rovo
 
-NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action reads graph context and returns calculated structural risk and scenario evidence. It must distinguish `DEMO` from live project data, disclose incomplete coverage and never approve or execute recovery. The owner confirmed native Rovo operation in the development demo site; independent production acceptance remains unverified.
+- **Native agent:** NexusTwin Intelligence is registered as a native Rovo agent.
+- **Analysis:** Its analysis action reads graph context and returns calculated structural risk and scenario evidence.
+- **Guardrails:** It must distinguish `DEMO` from live project data, disclose incomplete coverage and never approve or execute recovery.
+- **Evidence:** The owner confirmed native Rovo operation in the development demo site; independent production acceptance remains unverified.
 
 | The agent does | The agent never does |
 | --- | --- |
@@ -626,11 +486,40 @@ NexusTwin Intelligence is registered as a native Rovo agent. Its analysis action
 | Return scenario evidence | Present demo data as live data |
 | Disclose incomplete coverage | Hide gaps in what it knows |
 
-<p align="right"><a href="#top">↑ back to top</a></p>
+## Technology stack
 
-<p align="center"><img src="docs/assets/dossier/sec-09.svg" width="100%" alt="Chapter 9: Security and evidence"></p>
+<p align="center">
+  <img alt="Atlassian Forge" src="https://img.shields.io/badge/Atlassian-Forge-0052CC?style=flat-square&logo=atlassian&logoColor=white">
+  <img alt="Runs on Atlassian" src="https://img.shields.io/badge/Runs_on_Atlassian-eligible-0052CC?style=flat-square">
+  <img alt="Rovo" src="https://img.shields.io/badge/Native-Rovo_agent-6554C0?style=flat-square">
+  <img alt="Node" src="https://img.shields.io/badge/Node.js-24-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-18.3.1-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9.3-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-8.4.1-646CFF?style=flat-square&logo=vite&logoColor=white">
+</p>
+
+| Layer | Implementation |
+| --- | --- |
+| Runtime | Atlassian Forge, Node.js 24, ARM64 |
+| UI | React 18.3.1, TypeScript 5.9.3, Vite 8.4.1 |
+| Graph | React Flow 13.0.3, ELK 0.12.x |
+| Visualization | Recharts 3.11.3, Lucide |
+| Integration | Forge API 8.5.1, Bridge 7.4.0, Resolver 2.0.2 |
+| Persistence | Forge KVS 2.1.x |
+| Intelligence | JavaScript graph, simulation, optimization and verification engines |
+| AI | Native Rovo agent and read-only analysis action |
+| Testing | Node test runner; GitHub Actions; TypeScript/Vite build; Forge lint |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+<p align="center"><img src="docs/assets/codegeist-2026/part-04.svg" width="100%" alt="Part 04 — Evidence before claims"></p>
 
 ## Security and evidence
+
+<p align="center"><a href="docs/TESTING.md"><img src="docs/assets/dossier/release-v2.1.0.svg" width="100%" alt="Production v2.1.0 — 9 December 2026. 77/77 tests passed, zero reported npm vulnerabilities, zero Forge lint issues, Runs on Atlassian eligible. Demo recording reflects the earlier 69-test checkpoint."></a></p>
+<p align="center"><sub><a href="https://github.com/Manu577228/NexusTwin/actions/runs/48326533201">Passing CI</a> · <a href="https://nexustwin-alpha.vercel.app/#evidence">Live release evidence</a> · <a href="docs/TESTING.md">Verification record</a></sub></p>
 
 | Check | Recorded result | Basis |
 | --- | --- | --- |
@@ -667,8 +556,6 @@ cd static/mission-control && npm ci --include=dev && npm run build
 cd ../.. && forge lint
 ```
 
----
-
 ## Honesty ledger
 
 Trust is the product. This table keeps every claim tied to what was actually shown.
@@ -686,9 +573,89 @@ Trust is the product. This table keeps every claim tied to what was actually sho
 | Failure probabilities are calibrated | **Not claimed** |
 | Recovery runs autonomously | **Never claimed, and by design impossible** |
 
-<p align="right"><a href="#top">↑ back to top</a></p>
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
-<p align="center"><img src="docs/assets/dossier/sec-10.svg" width="100%" alt="Chapter 10: Repository map"></p>
+---
+
+<p align="center"><img src="docs/assets/codegeist-2026/part-05.svg" width="100%" alt="Part 05 — Build, install, explore"></p>
+
+## Installation
+
+### Option A — One-click install (recommended)
+
+**[Install NexusTwin for Jira](https://developer.atlassian.com/console/install/872c63f2-0458-4b6b-b7af-aa816625ca56?signature=AYABeHHx4Ax5Yd3B6imx6qQsVrUAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUifv8zIur2Y%2Fmjvu5v1XigAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDPcM3tA%2FJTOQrckbWgIBEIA7ld1GpZ3cFkn8hRHlRUKvmtU3q8j2MDq7V4eXToewdH16jHvtNupXiOnJMDgqdrWh8QBo51v8HospHoQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgFPK2tNg3Lb0WUXqPnLnCGsAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMmAVIHR76OSUNalmgAgEQgDveigmyT2RlS4Uu4W2S9IQg03nCWVNrARPaeXDFlpcrXi1DRYCZY4JjNaHiP2rMqslV2Fa09ABlS%2FIKlQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEASHcjNsXoIEfexC9aHqlpIMAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAyCdNmvFPwWShbpPPACARCAO3C5cbwDwD8NSc32wSYvk%2FH130Y3%2FDvnUgMWsczqXa%2BQavgQi0lKvwx4Q0pui3GQpVV%2BGoboKw%2FNEeCeAgAAAAAMAAAQAAAAAAAAAAAAAAAAADInrjWfTmLp4OqfYXH1z2%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADK5JZSccSqlopoLOTEtiU6Do3ovo%2B8eD7Wqka%2BiSZ64HjlbvNTWrhuFl9mrYf98XLtbzqifIkh3VKfEuNbb1YI7sY0%3D&product=jira)** — production distribution link (site administrator authorization required).
+
+[Privacy policy](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/privacy.html) · [Terms of service](https://nexustwin-legal-manu-bharadwajs-projects.vercel.app/terms.html)
+
+- **Production deployment:** Production v2.1.0 was deployed on 9 December 2026, as confirmed by the owner's Forge CLI. The release adds no new scopes or dependencies.
+- **Installation verified — 13 December 2026 (IST):** the developer successfully installed NexusTwin through its production distribution link in iPhone Safari. Atlassian confirmed installation, NexusTwin appeared under Jira Apps, and Mission Control, Chronos, Axiom and the live Jira integration interface opened. The developer retained a screen recording.
+- **Evidence boundary:** The recorded check verifies installation and mobile app access; it does not establish separate-tenant acceptance or full end-to-end functional certification.
+
+**Step by step:**
+
+| Step | Action | Result |
+| :-: | --- | --- |
+| 1 | Open the install link above while signed in as a **Jira site administrator** | The Atlassian consent screen appears |
+| 2 | Choose your Jira site and review the permissions | You see exactly what the app requests |
+| 3 | Select **Install** | NexusTwin is added to your site |
+| 4 | Open NexusTwin from Jira's apps menu | Mission Control loads |
+| 5 | Start with the project key `DEMO` | The synthetic AtlasPay twin appears, no real data touched |
+| 6 | Later, enter an authorized Jira project key | Live Jira data is read into the twin |
+
+> [!NOTE]
+> Synthetic `DEMO` decisions can never create live recovery tasks. Use live Jira only with a project you are authorized to read.
+
+### Option B — Developer setup
+
+<details>
+<summary><b>Expand the full developer guide</b></summary>
+
+<br>
+
+**Prerequisites**
+
+| Requirement | Notes |
+| --- | --- |
+| An Atlassian development site | Free to create; needed for `forge install` |
+| Forge CLI | Compatible version, signed in with `forge login` |
+| Node.js | The runtime targets Node.js 24 |
+| Git and npm | For cloning and installing |
+
+**Commands**
+
+```sh
+git clone https://github.com/Manu577228/NexusTwin.git
+cd NexusTwin
+git checkout main
+npm ci
+cd static/mission-control
+npm ci --include=dev
+npm run build
+cd ../..
+npm test
+forge lint
+forge deploy
+forge install
+```
+
+**What each command does**
+
+| Command | Purpose |
+| --- | --- |
+| `npm ci` | Clean, lockfile-exact install of the backend dependencies |
+| `npm ci --include=dev` (in `static/mission-control`) | Installs the frontend including build tooling |
+| `npm run build` | Produces the production Custom UI bundle with TypeScript and Vite |
+| `npm test` | Runs the full unit suite with the Node test runner |
+| `forge lint` | Validates the manifest and app against Forge rules |
+| `forge deploy` | Uploads the build to Atlassian |
+| `forge install` | Installs the deployed app onto your site |
+
+> [!WARNING]
+> The existing app registration belongs to its owner. Other developers need authorized access or their own Forge registration. No secrets belong in source control.
+
+See [the complete guide](docs/INSTALLATION.md).
+
+</details>
 
 ## Repository map
 
@@ -720,8 +687,6 @@ The legacy `static/hello-world` directory is not the active manifest resource an
 | [LIMITATIONS](docs/LIMITATIONS.md) | Boundaries of the model |
 | [Nexa setup](docs/ambassador/AGENT_SETUP.md) | Guided-tour hosting and optional conversational agent configuration |
 | [Nexa knowledge base](docs/ambassador/KNOWLEDGE_BASE.md) | Grounded project facts and evidence boundaries |
-
----
 
 ## Troubleshooting and FAQ
 
@@ -797,8 +762,6 @@ A recommendation is only as credible as the alternatives it beat. Showing infeas
 
 </details>
 
----
-
 ## Glossary
 
 | Term | Plain meaning |
@@ -817,15 +780,19 @@ A recommendation is only as credible as the alternatives it beat. Showing infeas
 | **KVS** | Forge key-value storage, where decisions are saved |
 | **Rovo** | Atlassian's AI platform; NexusTwin ships a native agent for it |
 
-<p align="right"><a href="#top">↑ back to top</a></p>
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
-<p align="center"><img src="docs/assets/dossier/sec-11.svg" width="100%" alt="Chapter 11: Limitations and credits"></p>
+---
+
+<p align="center"><img src="docs/assets/codegeist-2026/part-06.svg" width="100%" alt="Part 06 — Know the boundaries"></p>
 
 ## Limitations and credits
 
 <img src="docs/assets/dossier/note.svg" width="100%" alt="A verified decision is only as strong as the assumptions it was tested against.">
 
-This production-deployed hackathon application uses bounded graph coverage, available Jira remaining estimates with an illustrative fallback, illustrative costs and uncalibrated duration uncertainty. No real failure probabilities, guaranteed delivery dates or autonomous remediation are claimed. See [limitations](docs/LIMITATIONS.md). All animations are schematic; they are not screenshots of the deployed app. The cover figure is an illustrative topology, not AtlasPay data.
+- **Model scope:** This production-deployed hackathon application uses bounded graph coverage, available Jira remaining estimates with an illustrative fallback, illustrative costs and uncalibrated duration uncertainty.
+- **Not claimed:** No real failure probabilities, guaranteed delivery dates or autonomous remediation are claimed. See [limitations](docs/LIMITATIONS.md).
+- **Visual evidence:** All animations are schematic; they are not screenshots of the deployed app. The cover figure is an illustrative topology, not AtlasPay data.
 
 ---
 
