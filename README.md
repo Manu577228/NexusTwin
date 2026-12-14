@@ -591,33 +591,9 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 ### 🔄 One request, end to end
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"actorBkg":"#EAF2FF","actorBorder":"#0052CC","actorTextColor":"#172B4D","signalColor":"#6554C0","signalTextColor":"#172B4D","noteBkgColor":"#E7F7EF","noteBorderColor":"#16784A","noteTextColor":"#172B4D","sequenceNumberColor":"#ffffff","labelBoxBkgColor":"#F1EEFF","labelTextColor":"#172B4D"}}}%%
-sequenceDiagram
-    autonumber
-    actor U as User
-    participant UI as Mission Control (React)
-    participant R as Forge Resolver
-    participant J as Jira
-    participant E as Core Engines
-    participant K as Forge KVS
+<p align="center"><img src="docs/assets/dossier/request-sequence.svg" width="100%" alt="NexusTwin request sequence: 14 interactions across User, Mission Control, Forge Resolver, Jira, Core Engines and Forge KVS. Read project context, compute and verify recovery, save a decision; execution requires explicit human confirmation."></p>
 
-    U->>UI: Choose project and open the twin
-    UI->>R: Request project analysis
-    R->>J: Read issues and blocking links
-    J-->>R: Items, links, remaining estimates
-    R->>E: Build graph, run cascade, risk, scenarios
-    E-->>R: Results with coverage notes
-    R-->>UI: Render twin and evidence
-    U->>UI: Simulate, optimize, verify
-    UI->>R: Run seeded experiment
-    R->>E: NexusSim, NexusOptimize, Axiom
-    E-->>UI: Feasible and rejected candidates
-    U->>UI: Save a feasible decision
-    UI->>R: Persist decision
-    R->>K: Store with model version and replay inputs
-    Note over U,K: Nothing executes without explicit human confirmation
-```
+<p align="center"><sub><a href="docs/assets/dossier/request-sequence.svg">Open full-size vector sequence diagram</a></sub></p>
 
 ### 🔐 Trust boundaries
 
