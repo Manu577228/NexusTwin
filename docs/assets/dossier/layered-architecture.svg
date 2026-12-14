@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="966" viewBox="0 0 1200 966" role="img" aria-labelledby="title desc">
+<title id="title">NexusTwin layered system architecture</title>
+<desc id="desc">Jira Cloud reads and the read-only Rovo action enter the Jira and Rovo adapters, then the Forge resolver boundary. Pure core engines: NexusGraph and NexusCascade feed BlackSwan, NexusRisk and NexusSim with Chronos. DurationModel feeds simulation and NexusState supplies a fingerprint. Simulation feeds NexusOptimize then Axiom. Core results flow to Mission Control and Forge KVS; Mission Control requires explicit human approval.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#64748B"/></marker></defs>
+<rect x="1" y="1" width="1198" height="964" rx="22" fill="#F8FAFC" stroke="#D0D9E7" stroke-width="2"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+<text x="34" y="36" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#0052CC" letter-spacing="2">NEXUSTWIN / SYSTEM DESIGN</text>
+<text x="34" y="76" font-size="32" font-weight="750" fill="#172B4D">Layered architecture</text>
+<text x="1165" y="73" text-anchor="end" font-size="15" fill="#526581">Read → compute → review → approve</text>
+<path d="M34 93H1166" stroke="#D6DFEC"/>
+<!-- integration layer -->
+<rect x="28" y="108" width="1144" height="186" rx="15" fill="#FFFFFF" stroke="#D8E1ED"/>
+<text x="48" y="133" font-size="13" font-family="ui-monospace,Consolas,monospace" font-weight="700" letter-spacing="1.5" fill="#536680">01 / ATLASSIAN &amp; INTEGRATION</text>
+<path d="M284 172H343V203H396" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M284 251H343V203H396" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="317" y="163" text-anchor="middle" font-size="13" fill="#475569" font-weight="600" paint-order="stroke" stroke="#F8FAFC" stroke-width="5" stroke-linejoin="round">read</text>
+<path d="M668 203H822" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M978 234V300H600V324" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g><rect x="48" y="145" width="236" height="54" rx="10" fill="#EAF2FF" stroke="#2563EB" stroke-width="1.6"/><rect x="49" y="155" width="4" height="34" rx="2" fill="#2563EB"/><text x="166" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#173A71">Jira Cloud</text><text x="166" y="190" text-anchor="middle" font-size="14" fill="#475569">Issues + blocking links</text></g>
+<g><rect x="48" y="224" width="236" height="54" rx="10" fill="#F1EDFF" stroke="#7856CA" stroke-width="1.6"/><rect x="49" y="234" width="4" height="34" rx="2" fill="#7856CA"/><text x="166" y="249" text-anchor="middle" font-size="19" font-weight="700" fill="#49318B">Rovo agent</text><text x="166" y="269" text-anchor="middle" font-size="14" fill="#475569">Read-only analysis action</text></g>
+<g><rect x="396" y="172" width="272" height="62" rx="10" fill="#EAF2FF" stroke="#2563EB" stroke-width="1.6"/><rect x="397" y="182" width="4" height="42" rx="2" fill="#2563EB"/><text x="532" y="197" text-anchor="middle" font-size="19" font-weight="700" fill="#173A71">src/integrations</text><text x="532" y="217" text-anchor="middle" font-size="14" fill="#475569">Jira and Rovo adapters</text></g>
+<g><rect x="822" y="172" width="312" height="62" rx="10" fill="#EAF2FF" stroke="#2563EB" stroke-width="1.6"/><rect x="823" y="182" width="4" height="42" rx="2" fill="#2563EB"/><text x="978" y="197" text-anchor="middle" font-size="19" font-weight="700" fill="#173A71">src/resolvers</text><text x="978" y="217" text-anchor="middle" font-size="14" fill="#475569">Forge invocation boundary</text></g>
+<!-- pure core -->
+<rect x="28" y="324" width="1144" height="430" rx="15" fill="#FFFFFF" stroke="#CFC5F0" stroke-width="1.6"/>
+<text x="48" y="350" font-size="13" font-family="ui-monospace,Consolas,monospace" font-weight="700" letter-spacing="1.5" fill="#536680">02 / PURE INTELLIGENCE ENGINES</text>
+<text x="1147" y="350" text-anchor="end" fill="#62538C" font-size="14" font-weight="600">src/core · computation only</text>
+<path d="M245 428V450H145V486" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M245 428V450H355V486" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M375 397H555V486" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M960 428V457H682V486" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M875 517H750" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<text x="813" y="505" text-anchor="middle" font-size="13" fill="#475569" font-weight="600" paint-order="stroke" stroke="#F8FAFC" stroke-width="5" stroke-linejoin="round">fingerprint</text>
+<path d="M620 548V584" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M620 646V681" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g><rect x="115" y="366" width="260" height="62" rx="10" fill="#F1EDFF" stroke="#7856CA" stroke-width="1.6"/><rect x="116" y="376" width="4" height="42" rx="2" fill="#7856CA"/><text x="245" y="391" text-anchor="middle" font-size="17" font-weight="700" fill="#49318B">NexusGraph + NexusCascade</text><text x="245" y="411" text-anchor="middle" font-size="14" fill="#475569">Graph and propagation</text></g>
+<g><rect x="835" y="366" width="250" height="62" rx="10" fill="#E3F7FA" stroke="#07859A" stroke-width="1.6"/><rect x="836" y="376" width="4" height="42" rx="2" fill="#07859A"/><text x="960" y="391" text-anchor="middle" font-size="19" font-weight="700" fill="#075C6B">DurationModel</text><text x="960" y="411" text-anchor="middle" font-size="14" fill="#475569">Simulation duration inputs</text></g>
+<g><rect x="55" y="486" width="180" height="62" rx="10" fill="#FDECEF" stroke="#CA4560" stroke-width="1.6"/><rect x="56" y="496" width="4" height="42" rx="2" fill="#CA4560"/><text x="145" y="511" text-anchor="middle" font-size="19" font-weight="700" fill="#9D2740">BlackSwan</text><text x="145" y="531" text-anchor="middle" font-size="14" fill="#475569">Single + paired scenarios</text></g>
+<g><rect x="265" y="486" width="180" height="62" rx="10" fill="#FDECEF" stroke="#CA4560" stroke-width="1.6"/><rect x="266" y="496" width="4" height="42" rx="2" fill="#CA4560"/><text x="355" y="511" text-anchor="middle" font-size="19" font-weight="700" fill="#9D2740">NexusRisk</text><text x="355" y="531" text-anchor="middle" font-size="14" fill="#475569">Structural risk</text></g>
+<g><rect x="490" y="486" width="260" height="62" rx="10" fill="#E3F7FA" stroke="#07859A" stroke-width="1.6"/><rect x="491" y="496" width="4" height="42" rx="2" fill="#07859A"/><text x="620" y="511" text-anchor="middle" font-size="19" font-weight="700" fill="#075C6B">NexusSim + Chronos</text><text x="620" y="531" text-anchor="middle" font-size="14" fill="#475569">Simulation and comparison</text></g>
+<g><rect x="875" y="486" width="235" height="62" rx="10" fill="#F1EDFF" stroke="#7856CA" stroke-width="1.6"/><rect x="876" y="496" width="4" height="42" rx="2" fill="#7856CA"/><text x="992.5" y="511" text-anchor="middle" font-size="19" font-weight="700" fill="#49318B">NexusState</text><text x="992.5" y="531" text-anchor="middle" font-size="14" fill="#475569">Snapshot fingerprint</text></g>
+<g><rect x="490" y="584" width="260" height="62" rx="10" fill="#FFF3D9" stroke="#B77916" stroke-width="1.6"/><rect x="491" y="594" width="4" height="42" rx="2" fill="#B77916"/><text x="620" y="609" text-anchor="middle" font-size="19" font-weight="700" fill="#80520C">NexusOptimize</text><text x="620" y="629" text-anchor="middle" font-size="14" fill="#475569">Bounded recovery search</text></g>
+<g><rect x="490" y="681" width="260" height="55" rx="10" fill="#E5F7ED" stroke="#21865A" stroke-width="1.6"/><rect x="491" y="691" width="4" height="35" rx="2" fill="#21865A"/><text x="620" y="706" text-anchor="middle" font-size="19" font-weight="700" fill="#14613F">Axiom</text><text x="620" y="726" text-anchor="middle" font-size="14" fill="#475569">Constraint verification</text></g>
+<!-- output layer -->
+<rect x="28" y="779" width="1144" height="123" rx="15" fill="#FFFFFF" stroke="#D8E1ED"/>
+<text x="386" y="804" font-size="13" font-family="ui-monospace,Consolas,monospace" font-weight="700" letter-spacing="1.5" fill="#536680">03 / PRESENTATION / PERSISTENCE / APPROVAL</text>
+<path d="M600 754V767H205V832" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M600 754V767H1002V832" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M365 861H485" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="425" y="847" text-anchor="middle" font-size="13" fill="#475569" font-weight="600" paint-order="stroke" stroke="#F8FAFC" stroke-width="5" stroke-linejoin="round">explicit approval</text>
+<g><rect x="45" y="832" width="320" height="58" rx="10" fill="#EAF2FF" stroke="#2563EB" stroke-width="1.6"/><rect x="46" y="842" width="4" height="38" rx="2" fill="#2563EB"/><text x="205" y="857" text-anchor="middle" font-size="17" font-weight="700" fill="#173A71">static/mission-control</text><text x="205" y="877" text-anchor="middle" font-size="14" fill="#475569">React + Vite Custom UI</text></g>
+<g><rect x="485" y="832" width="230" height="58" rx="10" fill="#E5F7ED" stroke="#21865A" stroke-width="1.6"/><rect x="486" y="842" width="4" height="38" rx="2" fill="#21865A"/><text x="600" y="857" text-anchor="middle" font-size="19" font-weight="700" fill="#14613F">Human</text><text x="600" y="877" text-anchor="middle" font-size="14" fill="#475569">Explicit approval</text></g>
+<g><rect x="855" y="832" width="295" height="58" rx="10" fill="#E5F7ED" stroke="#21865A" stroke-width="1.6"/><rect x="856" y="842" width="4" height="38" rx="2" fill="#21865A"/><text x="1002.5" y="857" text-anchor="middle" font-size="19" font-weight="700" fill="#14613F">Forge KVS</text><text x="1002.5" y="877" text-anchor="middle" font-size="14" fill="#475569">Saved decisions</text></g>
+<!-- legend -->
+<path d="M34 920H1166" stroke="#D6DFEC"/>
+<rect x="48" y="937" width="10" height="10" rx="3" fill="#2563EB"/><text x="64" y="946" font-size="12.5" fill="#475569">Integration</text>
+<rect x="203" y="937" width="10" height="10" rx="3" fill="#7856CA"/><text x="219" y="946" font-size="12.5" fill="#475569">Graph / state / Rovo</text>
+<rect x="425" y="937" width="10" height="10" rx="3" fill="#07859A"/><text x="441" y="946" font-size="12.5" fill="#475569">Simulation</text>
+<rect x="577" y="937" width="10" height="10" rx="3" fill="#B77916"/><text x="593" y="946" font-size="12.5" fill="#475569">Optimization</text>
+<rect x="742" y="937" width="10" height="10" rx="3" fill="#21865A"/><text x="758" y="946" font-size="12.5" fill="#475569">Verification / human / storage</text>
+<rect x="1007" y="937" width="10" height="10" rx="3" fill="#CA4560"/><text x="1023" y="946" font-size="12.5" fill="#475569">Risk / scenarios</text>
+</g></svg>

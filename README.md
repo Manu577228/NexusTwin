@@ -585,43 +585,9 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 ### 🧅 Layered view
 
-**Color key:** 🟦 Atlassian and integration · 🟪 graph, state and Rovo · 🟦 simulation · 🟧 optimization · 🟩 verification, storage and human · 🟥 risk and scenarios
+<p align="center"><img src="docs/assets/dossier/layered-architecture.svg" width="100%" alt="Layered NexusTwin architecture: Jira and read-only Rovo through Forge integrations and resolvers, pure graph, risk, simulation, optimization and verification engines, then Mission Control, Forge KVS and explicit human approval."></p>
 
-```mermaid
-flowchart LR
-    J[("Jira Cloud<br/>issues + blocking links")] -->|read| I["src/integrations<br/>Jira and Rovo adapters"]
-    I --> R["src/resolvers<br/>Forge invocation boundary"]
-    R --> C
-
-    subgraph C["src/core · pure intelligence engines"]
-        direction TB
-        G["NexusGraph + NexusCascade"] --> B["BlackSwan"]
-        G --> K["NexusRisk"]
-        G --> S["NexusSim + Chronos"]
-        D["DurationModel"] --> S
-        S --> O["NexusOptimize"]
-        O --> A["Axiom"]
-        ST["NexusState"] -.fingerprint.-> S
-    end
-
-    C --> UI["static/mission-control<br/>React + Vite Custom UI"]
-    C --> V[("Forge KVS<br/>saved decisions")]
-    UI -->|explicit approval| H(["Human"])
-    RV["Rovo agent<br/>read-only analysis action"] --> I
-    classDef blue fill:#EAF2FF,stroke:#0052CC,color:#172B4D
-    classDef purple fill:#F1EEFF,stroke:#6554C0,color:#172B4D
-    classDef cyan fill:#E5F7FA,stroke:#007C91,color:#172B4D
-    classDef amber fill:#FFF4D8,stroke:#946200,color:#172B4D
-    classDef green fill:#E7F7EF,stroke:#16784A,color:#172B4D
-    classDef red fill:#FDECEF,stroke:#B42335,color:#172B4D
-    class J,I,R,UI blue
-    class G,ST,RV purple
-    class D,S cyan
-    class O amber
-    class A,H,V green
-    class B,K red
-    style C fill:#F8FAFC,stroke:#6554C0,color:#172B4D
-```
+<p align="center"><sub><a href="docs/assets/dossier/layered-architecture.svg">Open full-size vector diagram</a></sub></p>
 
 ### 🔄 One request, end to end
 
