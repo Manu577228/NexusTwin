@@ -66,56 +66,56 @@
 
 <a id="table-of-contents"></a>
 
-## <img src="docs/assets/readme-icons/contents.svg" width="20" height="20" alt=""> Table of contents
+## <img src="docs/assets/readme-icons/solid/contents.svg" width="28" height="28" alt=""> Table of contents
 
 | # | Chapter | What you will find |
 | :-: | --- | --- |
-| 00 | [<img src="docs/assets/readme-icons/bolt.svg" width="16" height="16" alt=""> Judge fast lane](#judge-fast-lane) | The 3-minute path through everything that matters |
-| 00+ | [<img src="docs/assets/readme-icons/microphone.svg" width="16" height="16" alt=""> Meet Nexa](#meet-nexa-the-ai-ambassador) | Seven-chapter voice guide and optional conversational agent |
-| 01 | [<img src="docs/assets/readme-icons/compass.svg" width="16" height="16" alt=""> The thesis](#the-thesis) | The problem, the idea, the five-step loop |
-| 02 | [<img src="docs/assets/readme-icons/compare.svg" width="16" height="16" alt=""> Why it is different](#why-nexustwin-is-different) | What it does that a dashboard or a chatbot does not |
-| 03 | [<img src="docs/assets/readme-icons/stack.svg" width="16" height="16" alt=""> Technology stack](#technology-stack) | Every layer and version |
-| 04 | [<img src="docs/assets/readme-icons/rocket.svg" width="16" height="16" alt=""> Installation](#installation) | One-click install and full developer setup |
-| 05 | [<img src="docs/assets/readme-icons/timer.svg" width="16" height="16" alt=""> Experience in 90 seconds](#experience-in-90-seconds) | The shortest demo |
-| 06 | [<img src="docs/assets/readme-icons/map.svg" width="16" height="16" alt=""> Step-by-step guide](#step-by-step-guide) | A complete 12-stage tour with expected results |
-| 07 | [<img src="docs/assets/readme-icons/image.svg" width="16" height="16" alt=""> Product screenshots](#product-screenshots) | Real frames from the recorded demo |
-| 08 | [<img src="docs/assets/readme-icons/wave.svg" width="16" height="16" alt=""> The intelligence loop](#the-intelligence-loop) | How a failure propagates |
-| 09 | [<img src="docs/assets/readme-icons/calculator.svg" width="16" height="16" alt=""> Algorithmic engineering](#algorithmic-engineering) | All nine engines, with the math of scenario counts |
-| 10 | [<img src="docs/assets/readme-icons/architecture.svg" width="16" height="16" alt=""> System architecture](#system-architecture) | Diagrams, data flow, trust boundaries |
-| 11 | [<img src="docs/assets/readme-icons/bot.svg" width="16" height="16" alt=""> Atlassian Rovo](#atlassian-rovo) | The native agent and what it may and may not do |
-| 12 | [<img src="docs/assets/readme-icons/shield.svg" width="16" height="16" alt=""> Security and evidence](#security-and-evidence) | Every claim next to its proof |
-| 13 | [<img src="docs/assets/readme-icons/scale.svg" width="16" height="16" alt=""> Honesty ledger](#honesty-ledger) | Exactly what is and is not claimed |
-| 14 | [<img src="docs/assets/readme-icons/folder.svg" width="16" height="16" alt=""> Repository map](#repository-map) | Where everything lives |
-| 15 | [<img src="docs/assets/readme-icons/stethoscope.svg" width="16" height="16" alt=""> Troubleshooting and FAQ](#troubleshooting-and-faq) | Fixes and answers |
-| 16 | [<img src="docs/assets/readme-icons/book.svg" width="16" height="16" alt=""> Glossary](#glossary) | Plain-language definitions |
-| 17 | [<img src="docs/assets/readme-icons/barrier.svg" width="16" height="16" alt=""> Limitations and credits](#limitations-and-credits) | The boundaries of the model |
+| 00 | [<img src="docs/assets/readme-icons/solid/bolt.svg" width="22" height="22" alt=""> Judge fast lane](#judge-fast-lane) | The 3-minute path through everything that matters |
+| 00+ | [<img src="docs/assets/readme-icons/solid/microphone.svg" width="22" height="22" alt=""> Meet Nexa](#meet-nexa-the-ai-ambassador) | Seven-chapter voice guide and optional conversational agent |
+| 01 | [<img src="docs/assets/readme-icons/solid/compass.svg" width="22" height="22" alt=""> The thesis](#the-thesis) | The problem, the idea, the five-step loop |
+| 02 | [<img src="docs/assets/readme-icons/solid/compare.svg" width="22" height="22" alt=""> Why it is different](#why-nexustwin-is-different) | What it does that a dashboard or a chatbot does not |
+| 03 | [<img src="docs/assets/readme-icons/solid/stack.svg" width="22" height="22" alt=""> Technology stack](#technology-stack) | Every layer and version |
+| 04 | [<img src="docs/assets/readme-icons/solid/rocket.svg" width="22" height="22" alt=""> Installation](#installation) | One-click install and full developer setup |
+| 05 | [<img src="docs/assets/readme-icons/solid/timer.svg" width="22" height="22" alt=""> Experience in 90 seconds](#experience-in-90-seconds) | The shortest demo |
+| 06 | [<img src="docs/assets/readme-icons/solid/map.svg" width="22" height="22" alt=""> Step-by-step guide](#step-by-step-guide) | A complete 12-stage tour with expected results |
+| 07 | [<img src="docs/assets/readme-icons/solid/image.svg" width="22" height="22" alt=""> Product screenshots](#product-screenshots) | Real frames from the recorded demo |
+| 08 | [<img src="docs/assets/readme-icons/solid/wave.svg" width="22" height="22" alt=""> The intelligence loop](#the-intelligence-loop) | How a failure propagates |
+| 09 | [<img src="docs/assets/readme-icons/solid/calculator.svg" width="22" height="22" alt=""> Algorithmic engineering](#algorithmic-engineering) | All nine engines, with the math of scenario counts |
+| 10 | [<img src="docs/assets/readme-icons/solid/architecture.svg" width="22" height="22" alt=""> System architecture](#system-architecture) | Diagrams, data flow, trust boundaries |
+| 11 | [<img src="docs/assets/readme-icons/solid/bot.svg" width="22" height="22" alt=""> Atlassian Rovo](#atlassian-rovo) | The native agent and what it may and may not do |
+| 12 | [<img src="docs/assets/readme-icons/solid/shield.svg" width="22" height="22" alt=""> Security and evidence](#security-and-evidence) | Every claim next to its proof |
+| 13 | [<img src="docs/assets/readme-icons/solid/scale.svg" width="22" height="22" alt=""> Honesty ledger](#honesty-ledger) | Exactly what is and is not claimed |
+| 14 | [<img src="docs/assets/readme-icons/solid/folder.svg" width="22" height="22" alt=""> Repository map](#repository-map) | Where everything lives |
+| 15 | [<img src="docs/assets/readme-icons/solid/stethoscope.svg" width="22" height="22" alt=""> Troubleshooting and FAQ](#troubleshooting-and-faq) | Fixes and answers |
+| 16 | [<img src="docs/assets/readme-icons/solid/book.svg" width="22" height="22" alt=""> Glossary](#glossary) | Plain-language definitions |
+| 17 | [<img src="docs/assets/readme-icons/solid/barrier.svg" width="22" height="22" alt=""> Limitations and credits](#limitations-and-credits) | The boundaries of the model |
 
 <img src="docs/assets/dossier/divider.svg" width="100%" alt="">
 
 <a id="judge-fast-lane"></a>
 
-## <img src="docs/assets/readme-icons/bolt.svg" width="20" height="20" alt=""> Judge fast lane
+## <img src="docs/assets/readme-icons/solid/bolt.svg" width="28" height="28" alt=""> Judge fast lane
 
 > [!TIP]
 > Short on time? This path shows the whole product in about **three minutes**.
 
-| <img src="docs/assets/readme-icons/timer.svg" width="16" height="16" alt=""> Minutes | <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> Do this | <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> You will see |
+| <img src="docs/assets/readme-icons/solid/timer.svg" width="22" height="22" alt=""> Minutes | <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> Do this | <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> You will see |
 | :-: | --- | --- |
 | **0:00** | Watch the [recorded walkthrough](https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link) or the [short YouTube demo](https://youtu.be/9xYdDPa3ROs?si=dSLe-BuClKYFp0L0) | The product running inside Jira |
 | **1:00** | Open [Experience in 90 seconds](#experience-in-90-seconds) | A synthetic company, AtlasPay, ready to explore |
 | **2:00** | Read the [Honesty ledger](#honesty-ledger) | Every claim, scoped to what was actually verified |
 | **3:00** | Open the [CI run](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) | Unit suite and frontend build passing |
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <a id="meet-nexa-the-ai-ambassador"></a>
 
-## <img src="docs/assets/readme-icons/microphone.svg" width="20" height="20" alt=""> Meet Nexa, the AI ambassador
+## <img src="docs/assets/readme-icons/solid/microphone.svg" width="28" height="28" alt=""> Meet Nexa, the AI ambassador
 
 <p align="center"><a href="https://nexustwin-voice-guide.vercel.app/"><img src="docs/assets/figures/fig-10-ambassador.svg" width="100%" alt="Nexa — monochrome NexusTwin live voice guide"></a></p>
 
 <p align="center">
-  <a href="https://nexustwin-voice-guide.vercel.app/"><b><img src="docs/assets/readme-icons/headphones.svg" width="16" height="16" alt=""> Talk to Nexa</b></a> &nbsp;·&nbsp;
+  <a href="https://nexustwin-voice-guide.vercel.app/"><b><img src="docs/assets/readme-icons/solid/headphones.svg" width="22" height="22" alt=""> Talk to Nexa</b></a> &nbsp;·&nbsp;
   <a href="ambassador/index.html">Ambassador source</a> &nbsp;·&nbsp;
   <a href="docs/ambassador/AGENT_SETUP.md">Voice setup and boundaries</a> &nbsp;·&nbsp;
   <a href="docs/ambassador/KNOWLEDGE_BASE.md">Project knowledge base</a>
@@ -123,7 +123,7 @@
 
 Nexa is an independent, **read-only** technical documentation companion. Its black, ivory and silver interface includes an illustrated wireframe runner, a state-reactive vector orb, a conversation console and a five-stage decision workflow. GitHub README links open the standalone guide; GitHub itself does not execute the voice interface.
 
-| <img src="docs/assets/readme-icons/sliders.svg" width="16" height="16" alt=""> Experience | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Availability |
+| <img src="docs/assets/readme-icons/solid/sliders.svg" width="22" height="22" alt=""> Experience | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Availability |
 | --- | --- |
 | **Live voice Q&A** | 50 curated answers and 208 indexed public documentation passages; Google Indian English Female preferred, then Google US English and other available system voices |
 | **Voice controls** | Browser speech by default, adjustable 0.92× pace, voice selector, preview and replay |
@@ -146,7 +146,7 @@ python3 -m http.server 8000
 ```
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/film.svg" width="16" height="16" alt=""> Read the seven-chapter narration map</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/film.svg" width="22" height="22" alt=""> Read the seven-chapter narration map</b></summary>
 
 <br>
 
@@ -162,51 +162,51 @@ python3 -m http.server 8000
 
 </details>
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-01.svg" width="100%" alt="Chapter 1: The thesis"></p>
 
 <a id="the-thesis"></a>
 
-## <img src="docs/assets/readme-icons/compass.svg" width="20" height="20" alt=""> The thesis
+## <img src="docs/assets/readme-icons/solid/compass.svg" width="28" height="28" alt=""> The thesis
 
 A work item rarely fails in isolation. Its dependents may lose time, a release may slip, and an apparently local decision can become an organizational problem. Jira already records *what blocks what*. Nobody can see what that adds up to.
 
 > **NexusTwin turns Jira blocking relationships into a living directed graph**, evaluates modeled disruptions on it, and presents recovery options with explicit constraints and evidence, so that people decide with the consequences already in front of them.
 
-### <img src="docs/assets/readme-icons/repeat.svg" width="18" height="18" alt=""> The five-step loop
+### <img src="docs/assets/readme-icons/solid/repeat.svg" width="24" height="24" alt=""> The five-step loop
 
-| <img src="docs/assets/readme-icons/observe.svg" width="16" height="16" alt=""> 01 Observe | <img src="docs/assets/readme-icons/disrupt.svg" width="16" height="16" alt=""> 02 Disrupt | <img src="docs/assets/readme-icons/simulate.svg" width="16" height="16" alt=""> 03 Simulate | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> 04 Verify | <img src="docs/assets/readme-icons/approve.svg" width="16" height="16" alt=""> 05 Approve |
+| <img src="docs/assets/readme-icons/solid/observe.svg" width="22" height="22" alt=""> 01 Observe | <img src="docs/assets/readme-icons/solid/disrupt.svg" width="22" height="22" alt=""> 02 Disrupt | <img src="docs/assets/readme-icons/solid/simulate.svg" width="22" height="22" alt=""> 03 Simulate | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> 04 Verify | <img src="docs/assets/readme-icons/solid/approve.svg" width="22" height="22" alt=""> 05 Approve |
 | --- | --- | --- | --- | --- |
 | Project graph | Single and paired failures | Seeded alternate timelines | Budget and deadline checks | Explicit human confirmation |
 | *What depends on what?* | *What if this breaks, or these two?* | *How could the schedule play out?* | *Does a recovery actually fit the limits?* | *A person decides. Always.* |
 
 > [!IMPORTANT]
 > **Production release v2.1.0 — 9 December 2026.**
-> - <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> **77/77** unit tests passed
-> - <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> **Zero** vulnerabilities reported by npm in the root and active frontend
-> - <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> TypeScript/Vite build passed; Forge lint reported **no issues**
-> - <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Owner's Forge CLI confirmed successful production deployment and eligibility for **Runs on Atlassian**
-> - <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> **Production installation and mobile Jira access passed on 13 December 2026 (IST)** in the developer's recorded installation check
+> - <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> **77/77** unit tests passed
+> - <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> **Zero** vulnerabilities reported by npm in the root and active frontend
+> - <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> TypeScript/Vite build passed; Forge lint reported **no issues**
+> - <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Owner's Forge CLI confirmed successful production deployment and eligibility for **Runs on Atlassian**
+> - <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> **Production installation and mobile Jira access passed on 13 December 2026 (IST)** in the developer's recorded installation check
 >
 > [Source checkpoint](https://github.com/Manu577228/NexusTwin/commit/5b8697d854a5108d5b6b326cac44ae346c396feb) · [Passing CI](https://github.com/Manu577228/NexusTwin/actions/runs/48326533201) · [Verification record](docs/TESTING.md)
 
-### <img src="docs/assets/readme-icons/sparkles.svg" width="18" height="18" alt=""> New in v2.1.0
+### <img src="docs/assets/readme-icons/solid/sparkles.svg" width="24" height="24" alt=""> New in v2.1.0
 
-| <img src="docs/assets/readme-icons/new.svg" width="16" height="16" alt=""> Upgrade | <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> What it means for you |
+| <img src="docs/assets/readme-icons/solid/new.svg" width="22" height="22" alt=""> Upgrade | <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> What it means for you |
 | --- | --- |
 | **Live Jira remaining estimates** | Simulation uses real remaining estimates when available, with explicit fallback coverage reporting |
 | **Order-stable seeds** | Seeded experiments are stable across equivalent graph insertion orders, so the same question gives the same answer |
 | **Unrounded Axiom bounds** | Verification uses full-precision worst-case bounds, so nothing passes on a rounding error |
 | **Replayable decisions** | Saved decisions retain the model version and replay inputs |
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <a id="why-nexustwin-is-different"></a>
 
-## <img src="docs/assets/readme-icons/compare.svg" width="20" height="20" alt=""> Why NexusTwin is different
+## <img src="docs/assets/readme-icons/solid/compare.svg" width="28" height="28" alt=""> Why NexusTwin is different
 
-| <img src="docs/assets/readme-icons/chart.svg" width="16" height="16" alt=""> A typical dashboard | <img src="docs/assets/readme-icons/chat.svg" width="16" height="16" alt=""> A generic AI chatbot | <img src="docs/assets/readme-icons/brain.svg" width="16" height="16" alt=""> **NexusTwin** |
+| <img src="docs/assets/readme-icons/solid/chart.svg" width="22" height="22" alt=""> A typical dashboard | <img src="docs/assets/readme-icons/solid/chat.svg" width="22" height="22" alt=""> A generic AI chatbot | <img src="docs/assets/readme-icons/solid/brain.svg" width="22" height="22" alt=""> **NexusTwin** |
 | --- | --- | --- |
 | Shows counts and status | Writes confident prose | **Computes** reach, scenarios and timelines on a real graph |
 | Reports what happened | May invent causes | Evaluates **what could happen**, with seeds you can replay |
@@ -215,7 +215,7 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 | Acts or does not | May act without asking | **Never executes without explicit human confirmation** |
 | Claims accuracy | Claims fluency | **Scopes every claim** to what was verified, and says what was not |
 
-### <img src="docs/assets/readme-icons/pin.svg" width="18" height="18" alt=""> Design principles
+### <img src="docs/assets/readme-icons/solid/pin.svg" width="24" height="24" alt=""> Design principles
 
 1. **Compute, don't guess.** Every number on screen comes from a deterministic engine, not from a language model.
 2. **Show the rejected.** A recovery plan is only trustworthy if you can see what was ruled out and why.
@@ -227,27 +227,27 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 
 <a id="technology-stack"></a>
 
-## <img src="docs/assets/readme-icons/stack.svg" width="20" height="20" alt=""> Technology stack
+## <img src="docs/assets/readme-icons/solid/stack.svg" width="28" height="28" alt=""> Technology stack
 
 | Layer | Implementation |
 | --- | --- |
-| <img src="docs/assets/readme-icons/simulate.svg" width="16" height="16" alt=""> **Runtime** | Atlassian Forge, Node.js 24, ARM64 |
-| <img src="docs/assets/readme-icons/monitor.svg" width="16" height="16" alt=""> **UI** | React 18.3.1, TypeScript 5.9.3, Vite 8.4.1 |
-| <img src="docs/assets/readme-icons/network.svg" width="16" height="16" alt=""> **Graph** | React Flow 13.0.3, ELK 0.12.x |
-| <img src="docs/assets/readme-icons/trend.svg" width="16" height="16" alt=""> **Visualization** | Recharts 3.11.3, Lucide |
-| <img src="docs/assets/readme-icons/plug.svg" width="16" height="16" alt=""> **Integration** | Forge API 8.5.1, Bridge 7.4.0, Resolver 2.0.2 |
-| <img src="docs/assets/readme-icons/storage.svg" width="16" height="16" alt=""> **Persistence** | Forge KVS 2.1.x |
-| <img src="docs/assets/readme-icons/brain.svg" width="16" height="16" alt=""> **Intelligence** | JavaScript graph, simulation, optimization and verification engines |
-| <img src="docs/assets/readme-icons/bot.svg" width="16" height="16" alt=""> **AI** | Native Rovo agent and read-only analysis action |
-| <img src="docs/assets/readme-icons/flask.svg" width="16" height="16" alt=""> **Testing** | Node test runner; GitHub Actions; TypeScript/Vite build; Forge lint |
+| <img src="docs/assets/readme-icons/solid/simulate.svg" width="22" height="22" alt=""> **Runtime** | Atlassian Forge, Node.js 24, ARM64 |
+| <img src="docs/assets/readme-icons/solid/monitor.svg" width="22" height="22" alt=""> **UI** | React 18.3.1, TypeScript 5.9.3, Vite 8.4.1 |
+| <img src="docs/assets/readme-icons/solid/network.svg" width="22" height="22" alt=""> **Graph** | React Flow 13.0.3, ELK 0.12.x |
+| <img src="docs/assets/readme-icons/solid/trend.svg" width="22" height="22" alt=""> **Visualization** | Recharts 3.11.3, Lucide |
+| <img src="docs/assets/readme-icons/solid/plug.svg" width="22" height="22" alt=""> **Integration** | Forge API 8.5.1, Bridge 7.4.0, Resolver 2.0.2 |
+| <img src="docs/assets/readme-icons/solid/storage.svg" width="22" height="22" alt=""> **Persistence** | Forge KVS 2.1.x |
+| <img src="docs/assets/readme-icons/solid/brain.svg" width="22" height="22" alt=""> **Intelligence** | JavaScript graph, simulation, optimization and verification engines |
+| <img src="docs/assets/readme-icons/solid/bot.svg" width="22" height="22" alt=""> **AI** | Native Rovo agent and read-only analysis action |
+| <img src="docs/assets/readme-icons/solid/flask.svg" width="22" height="22" alt=""> **Testing** | Node test runner; GitHub Actions; TypeScript/Vite build; Forge lint |
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-03.svg" width="100%" alt="Chapter 3: Installation"></p>
 
 <a id="installation"></a>
 
-## <img src="docs/assets/readme-icons/rocket.svg" width="20" height="20" alt=""> Installation
+## <img src="docs/assets/readme-icons/solid/rocket.svg" width="28" height="28" alt=""> Installation
 
 ### Option A — One-click install (recommended)
 
@@ -259,10 +259,10 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 
 **Deployment record**
 
-- <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Production v2.1.0 was deployed on **9 December 2026**, confirmed by the owner's Forge CLI.
-- <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> The release adds **no new scopes or dependencies**.
-- <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> **Installation verified, 13 December 2026 (IST):** the developer installed NexusTwin through its production distribution link in iPhone Safari. Atlassian confirmed installation, NexusTwin appeared under Jira Apps, and Mission Control, Chronos, Axiom and the live Jira integration interface opened. A screen recording was retained.
-- <img src="docs/assets/readme-icons/pending.svg" width="16" height="16" alt=""> This check verifies installation and mobile app access. It does **not** establish separate-tenant acceptance or full end-to-end functional certification.
+- <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Production v2.1.0 was deployed on **9 December 2026**, confirmed by the owner's Forge CLI.
+- <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> The release adds **no new scopes or dependencies**.
+- <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> **Installation verified, 13 December 2026 (IST):** the developer installed NexusTwin through its production distribution link in iPhone Safari. Atlassian confirmed installation, NexusTwin appeared under Jira Apps, and Mission Control, Chronos, Axiom and the live Jira integration interface opened. A screen recording was retained.
+- <img src="docs/assets/readme-icons/solid/pending.svg" width="22" height="22" alt=""> This check verifies installation and mobile app access. It does **not** establish separate-tenant acceptance or full end-to-end functional certification.
 
 **Step by step**
 
@@ -281,7 +281,7 @@ A work item rarely fails in isolation. Its dependents may lose time, a release m
 ### Option B — Developer setup
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/tools.svg" width="16" height="16" alt=""> Expand the full developer guide</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/tools.svg" width="22" height="22" alt=""> Expand the full developer guide</b></summary>
 
 <br>
 
@@ -330,18 +330,18 @@ See [the complete guide](docs/INSTALLATION.md).
 
 </details>
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-04.svg" width="100%" alt="Chapter 4: Experience in 90 seconds"></p>
 
 <a id="experience-in-90-seconds"></a>
 
-## <img src="docs/assets/readme-icons/timer.svg" width="20" height="20" alt=""> Experience in 90 seconds
+## <img src="docs/assets/readme-icons/solid/timer.svg" width="28" height="28" alt=""> Experience in 90 seconds
 
-1. <img src="docs/assets/readme-icons/puzzle.svg" width="16" height="16" alt=""> Open NexusTwin in Jira and start with synthetic **AtlasPay**: seven components, nine dependencies.
-2. <img src="docs/assets/readme-icons/target.svg" width="16" height="16" alt=""> Select **Payment API** and inspect five downstream components.
-3. <img src="docs/assets/readme-icons/swan.svg" width="16" height="16" alt=""> Explore **BlackSwan**, then simulate a delay and evaluate recovery effort against a deadline.
-4. <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Review rejected candidates and save a feasible decision.
+1. <img src="docs/assets/readme-icons/solid/puzzle.svg" width="22" height="22" alt=""> Open NexusTwin in Jira and start with synthetic **AtlasPay**: seven components, nine dependencies.
+2. <img src="docs/assets/readme-icons/solid/target.svg" width="22" height="22" alt=""> Select **Payment API** and inspect five downstream components.
+3. <img src="docs/assets/readme-icons/solid/swan.svg" width="22" height="22" alt=""> Explore **BlackSwan**, then simulate a delay and evaluate recovery effort against a deadline.
+4. <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Review rejected candidates and save a feasible decision.
 
 > Use live Jira only with an authorized project; synthetic decisions cannot create live recovery tasks. → [Detailed demo script](docs/DEMO.md)
 
@@ -349,7 +349,7 @@ See [the complete guide](docs/INSTALLATION.md).
 
 <a id="step-by-step-guide"></a>
 
-## <img src="docs/assets/readme-icons/map.svg" width="20" height="20" alt=""> Step-by-step guide
+## <img src="docs/assets/readme-icons/solid/map.svg" width="28" height="28" alt=""> Step-by-step guide
 
 A complete tour of all twelve modules, in the order a real team would use them. Each stage lists what to do, what you should see, and why it matters.
 
@@ -358,67 +358,67 @@ A complete tour of all twelve modules, in the order a real team would use them. 
 
 ### Stage 1 · Mission Control — see the whole picture
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Open NexusTwin and land on Mission Control
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** An editorial dashboard that frames the resilience workflow
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** One screen to orient: where is the project, and where does the workflow go next
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Open NexusTwin and land on Mission Control
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** An editorial dashboard that frames the resilience workflow
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** One screen to orient: where is the project, and where does the workflow go next
 
 ### Stage 2 · Digital Twin — read the dependency graph
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Open the Digital Twin and select **Payment API**
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** A directed graph with arrows from prerequisite to dependent; five downstream components are highlighted
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** The twin is the foundation. Every later result is computed on this graph
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Open the Digital Twin and select **Payment API**
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** A directed graph with arrows from prerequisite to dependent; five downstream components are highlighted
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** The twin is the foundation. Every later result is computed on this graph
 
 > The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
 
 ### Stage 3 · Risk Intelligence — find the load-bearing pieces
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Open Risk Intelligence
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Structural risk and downstream exposure per component, from weighted reach
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** Highlights which items would hurt the most if they stalled, before anything goes wrong
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Open Risk Intelligence
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Structural risk and downstream exposure per component, from weighted reach
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** Highlights which items would hurt the most if they stalled, before anything goes wrong
 
 ### Stage 4 · BlackSwan Lab — rehearse worst cases
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Open BlackSwan Lab and review the ranked list
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Every single failure and every paired failure, ranked by impact
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** Pairs reveal dangers that single-failure thinking misses
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Open BlackSwan Lab and review the ranked list
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Every single failure and every paired failure, ranked by impact
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** Pairs reveal dangers that single-failure thinking misses
 
 ### Stage 5 · Simulation Studio — replay the future
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Choose a seed, set a delay on a component, and run the experiment
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Seeded alternate timelines with experiment constraints
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** The same seed reproduces the same result, so experiments can be shared and checked
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Choose a seed, set a delay on a component, and run the experiment
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Seeded alternate timelines with experiment constraints
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** The same seed reproduces the same result, so experiments can be shared and checked
 
 ### Stage 6 · Chronos — compare three timelines
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Open Chronos after a simulation
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Baseline, disrupted and recovered timelines side by side
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** Shows the cost of disruption and how much a recovery actually wins back
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Open Chronos after a simulation
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Baseline, disrupted and recovered timelines side by side
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** Shows the cost of disruption and how much a recovery actually wins back
 
 ### Stage 7 · Recovery Optimizer — search for fixes
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Set a deadline and a recovery budget, then run the optimizer
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** A bounded search over recovery strategies, including **infeasible** ones with their evidence
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** You see not just the winner but everything that was ruled out
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Set a deadline and a recovery budget, then run the optimizer
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** A bounded search over recovery strategies, including **infeasible** ones with their evidence
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** You see not just the winner but everything that was ruled out
 
 ### Stage 8 · Axiom Verification — check the constraints
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Open Axiom for a candidate strategy
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Pass or fail against encoded constraints, with the exact violations listed
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** A recovery that busts the budget or misses the deadline is caught, with proof
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Open Axiom for a candidate strategy
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Pass or fail against encoded constraints, with the exact violations listed
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** A recovery that busts the budget or misses the deadline is caught, with proof
 
 > Verification here means checking against the **encoded model constraints**. It is not formal verification of real-world outcomes.
 
 ### Stage 9 · Contract Intelligence — catch API drift
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Load two OpenAPI specifications to compare
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** A compatibility assessment from selected drift rules
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** Dependencies are not only tickets; contract changes break teams too
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Load two OpenAPI specifications to compare
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** A compatibility assessment from selected drift rules
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** Dependencies are not only tickets; contract changes break teams too
 
 ### Stage 10 · Native Rovo — ask in plain language
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Open the **NexusTwin Intelligence** agent inside Jira
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Answers built from calculated structural risk and scenario evidence
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** Natural language on top of computed facts, never instead of them
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Open the **NexusTwin Intelligence** agent inside Jira
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Answers built from calculated structural risk and scenario evidence
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** Natural language on top of computed facts, never instead of them
 
 Example prompts to try:
 
@@ -430,21 +430,21 @@ Is this analysis based on demo data or a live project?
 
 ### Stage 11 · Execution Center — approve, never auto-run
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Save a feasible decision and open the Execution Center
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Saved proposals and an explicit approval boundary
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** Nothing is executed without a person confirming it
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Save a feasible decision and open the Execution Center
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Saved proposals and an explicit approval boundary
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** Nothing is executed without a person confirming it
 
 ### Stage 12 · Live Jira — try it on real data
 
-- <img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> **Do:** Enter an authorized live project key
-- <img src="docs/assets/readme-icons/eye.svg" width="16" height="16" alt=""> **See:** Loaded items, blocking links and modeled scenarios. The recorded example shows 100 items and 5,050 scenarios
-- <img src="docs/assets/readme-icons/bulb.svg" width="16" height="16" alt=""> **Why:** Same engines, real graph, with Jira remaining estimates feeding the simulation when available
+- <img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> **Do:** Enter an authorized live project key
+- <img src="docs/assets/readme-icons/solid/eye.svg" width="22" height="22" alt=""> **See:** Loaded items, blocking links and modeled scenarios. The recorded example shows 100 items and 5,050 scenarios
+- <img src="docs/assets/readme-icons/solid/bulb.svg" width="22" height="22" alt=""> **Why:** Same engines, real graph, with Jira remaining estimates feeding the simulation when available
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <a id="product-screenshots"></a>
 
-## <img src="docs/assets/readme-icons/image.svg" width="20" height="20" alt=""> Product screenshots
+## <img src="docs/assets/readme-icons/solid/image.svg" width="28" height="28" alt=""> Product screenshots
 
 The following frames are extracted from the recorded NexusTwin product demonstration inside Jira. They show the actual interface, not conceptual mockups. Captions and chapter labels are retained from the recording. Select any image to open the full-size screenshot.
 
@@ -475,18 +475,18 @@ The following frames are extracted from the recorded NexusTwin product demonstra
   </tr>
 </table>
 
-<p align="center"><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link"><b><img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> Full recorded walkthrough (Google Drive)</b></a> &nbsp;·&nbsp; <a href="https://youtu.be/9xYdDPa3ROs?si=dSLe-BuClKYFp0L0"><b><img src="docs/assets/readme-icons/play.svg" width="16" height="16" alt=""> Short YouTube demo</b></a></p>
+<p align="center"><a href="https://drive.google.com/file/d/15OBYOn4xugBcACSt6_7Qph3KrDXsL_uJ/view?usp=drive_link"><b><img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> Full recorded walkthrough (Google Drive)</b></a> &nbsp;·&nbsp; <a href="https://youtu.be/9xYdDPa3ROs?si=dSLe-BuClKYFp0L0"><b><img src="docs/assets/readme-icons/solid/play.svg" width="22" height="22" alt=""> Short YouTube demo</b></a></p>
 
 > [!NOTE]
 > The recording includes synthetic experiments and a live Jira read from before the v2.1.0 model upgrade. The screenshot gallery documents that earlier interface; it does not show the newly added duration-coverage line or certify independent installation, forecast accuracy or successful live recovery-task execution.
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-05.svg" width="100%" alt="Chapter 5: The intelligence loop"></p>
 
 <a id="the-intelligence-loop"></a>
 
-## <img src="docs/assets/readme-icons/wave.svg" width="20" height="20" alt=""> The intelligence loop
+## <img src="docs/assets/readme-icons/solid/wave.svg" width="28" height="28" alt=""> The intelligence loop
 
 ![Static AtlasPay dependency graph, red edges show the affected path and blue edges represent the unaffected gateway](docs/assets/dossier/cascade.svg)
 
@@ -494,7 +494,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 > The arrows point from prerequisite to dependent. Red means modeled reachability, not a prediction that an actual failure has occurred.
 
-### <img src="docs/assets/readme-icons/book.svg" width="18" height="18" alt=""> Reading a cascade in four sentences
+### <img src="docs/assets/readme-icons/solid/book.svg" width="24" height="24" alt=""> Reading a cascade in four sentences
 
 1. A component is marked as disrupted.
 2. A breadth-first walk follows the arrows to every dependent, then their dependents, and so on.
@@ -505,7 +505,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 <a id="algorithmic-engineering"></a>
 
-## <img src="docs/assets/readme-icons/calculator.svg" width="20" height="20" alt=""> Algorithmic engineering
+## <img src="docs/assets/readme-icons/solid/calculator.svg" width="28" height="28" alt=""> Algorithmic engineering
 
 | Fig. | Animation | Illustrates |
 | :-: | --- | --- |
@@ -516,21 +516,21 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 <sub>All animations are illustrated execution traces, not screen recordings.</sub>
 
-### <img src="docs/assets/readme-icons/gear.svg" width="18" height="18" alt=""> The nine engines
+### <img src="docs/assets/readme-icons/solid/gear.svg" width="24" height="24" alt=""> The nine engines
 
 | Engine | Method | Source |
 | --- | --- | --- |
-| <img src="docs/assets/readme-icons/network.svg" width="16" height="16" alt=""> `NexusGraph` / `NexusCascade` | BFS, adjacency sets, Kahn ordering | [graph](src/core/graph/NexusGraph.js) · [cascade](src/core/cascade/NexusCascade.js) |
-| <img src="docs/assets/readme-icons/swan.svg" width="16" height="16" alt=""> `BlackSwan` | Enumerate singles and pairs | [source](src/core/scenarios/BlackSwan.js) |
-| <img src="docs/assets/readme-icons/trend-down.svg" width="16" height="16" alt=""> `NexusRisk` | Weighted structural reach | [source](src/core/risk/NexusRisk.js) |
-| <img src="docs/assets/readme-icons/dice.svg" width="16" height="16" alt=""> `NexusSim` / `Chronos` | Seeded DAG scheduling, stable per-component draws, shared Jira duration inputs | [simulation](src/core/simulation/NexusSim.js) · [comparison](src/core/simulation/Chronos.js) |
-| <img src="docs/assets/readme-icons/search.svg" width="16" height="16" alt=""> `NexusOptimize` | Exhaustive three-level bounded search | [source](src/core/optimization/NexusOptimize.js) |
-| <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> `Axiom` | Constraint filtering, full-precision worst-case bounds and violation evidence | [source](src/core/verification/Axiom.js) |
-| <img src="docs/assets/readme-icons/hourglass.svg" width="16" height="16" alt=""> `DurationModel` | Jira remaining estimates converted at 8 work hours/day; 3-day fallback with coverage reporting | [source](src/core/simulation/DurationModel.js) |
-| <img src="docs/assets/readme-icons/fingerprint.svg" width="16" height="16" alt=""> `NexusState` | Canonical snapshot fingerprint | [source](src/core/state/NexusState.js) |
-| <img src="docs/assets/readme-icons/scroll.svg" width="16" height="16" alt=""> `SpecSync` | Selected OpenAPI drift rules | [source](src/core/contracts/SpecSync.js) |
+| <img src="docs/assets/readme-icons/solid/network.svg" width="22" height="22" alt=""> `NexusGraph` / `NexusCascade` | BFS, adjacency sets, Kahn ordering | [graph](src/core/graph/NexusGraph.js) · [cascade](src/core/cascade/NexusCascade.js) |
+| <img src="docs/assets/readme-icons/solid/swan.svg" width="22" height="22" alt=""> `BlackSwan` | Enumerate singles and pairs | [source](src/core/scenarios/BlackSwan.js) |
+| <img src="docs/assets/readme-icons/solid/trend-down.svg" width="22" height="22" alt=""> `NexusRisk` | Weighted structural reach | [source](src/core/risk/NexusRisk.js) |
+| <img src="docs/assets/readme-icons/solid/dice.svg" width="22" height="22" alt=""> `NexusSim` / `Chronos` | Seeded DAG scheduling, stable per-component draws, shared Jira duration inputs | [simulation](src/core/simulation/NexusSim.js) · [comparison](src/core/simulation/Chronos.js) |
+| <img src="docs/assets/readme-icons/solid/search.svg" width="22" height="22" alt=""> `NexusOptimize` | Exhaustive three-level bounded search | [source](src/core/optimization/NexusOptimize.js) |
+| <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> `Axiom` | Constraint filtering, full-precision worst-case bounds and violation evidence | [source](src/core/verification/Axiom.js) |
+| <img src="docs/assets/readme-icons/solid/hourglass.svg" width="22" height="22" alt=""> `DurationModel` | Jira remaining estimates converted at 8 work hours/day; 3-day fallback with coverage reporting | [source](src/core/simulation/DurationModel.js) |
+| <img src="docs/assets/readme-icons/solid/fingerprint.svg" width="22" height="22" alt=""> `NexusState` | Canonical snapshot fingerprint | [source](src/core/state/NexusState.js) |
+| <img src="docs/assets/readme-icons/solid/scroll.svg" width="22" height="22" alt=""> `SpecSync` | Selected OpenAPI drift rules | [source](src/core/contracts/SpecSync.js) |
 
-### <img src="docs/assets/readme-icons/hash.svg" width="18" height="18" alt=""> Where the scenario counts come from
+### <img src="docs/assets/readme-icons/solid/hash.svg" width="24" height="24" alt=""> Where the scenario counts come from
 
 `BlackSwan` enumerates every single component and every unordered pair. For *n* components that is **n + n(n−1)/2** scenarios.
 
@@ -542,7 +542,7 @@ The following frames are extracted from the recorded NexusTwin product demonstra
 
 The recorded live figures (10 and 5,050) match the formula exactly.
 
-### <img src="docs/assets/readme-icons/dice.svg" width="18" height="18" alt=""> Why seeded simulation matters
+### <img src="docs/assets/readme-icons/solid/dice.svg" width="24" height="24" alt=""> Why seeded simulation matters
 
 | Property | Benefit |
 | --- | --- |
@@ -551,7 +551,7 @@ The recorded live figures (10 and 5,050) match the formula exactly.
 | Insertion-order independence (v2.1.0) | Equivalent graphs built in a different order still produce the same experiment |
 | Model version stored with each decision | A saved decision can be replayed and audited later |
 
-### <img src="docs/assets/readme-icons/hourglass.svg" width="18" height="18" alt=""> How durations are chosen
+### <img src="docs/assets/readme-icons/solid/hourglass.svg" width="24" height="24" alt=""> How durations are chosen
 
 ```text
 If Jira has a remaining estimate for an item
@@ -563,7 +563,7 @@ Always
 ```
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/ruler.svg" width="16" height="16" alt=""> Mathematical detail and complexity</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/ruler.svg" width="22" height="22" alt=""> Mathematical detail and complexity</b></summary>
 
 <br>
 
@@ -571,31 +571,31 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 </details>
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-07.svg" width="100%" alt="Chapter 7: System architecture"></p>
 
 <a id="system-architecture"></a>
 
-## <img src="docs/assets/readme-icons/architecture.svg" width="20" height="20" alt=""> System architecture
+## <img src="docs/assets/readme-icons/solid/architecture.svg" width="28" height="28" alt=""> System architecture
 
 ![Jira ingestion, twin, simulation, verification and human approval](docs/assets/dossier/architecture.svg)
 
 <p align="center"><sub><a href="docs/assets/dossier/architecture.gif">Animated 4K version</a> · <i>Illustrated execution trace, not a screen recording.</i> · <a href="docs/ARCHITECTURE.md">Architecture and trust boundaries</a> · <a href="docs/ATLAS.md">All twelve vector architecture plates</a></sub></p>
 
-### <img src="docs/assets/readme-icons/layers.svg" width="18" height="18" alt=""> Layered view
+### <img src="docs/assets/readme-icons/solid/layers.svg" width="24" height="24" alt=""> Layered view
 
 <p align="center"><img src="docs/assets/dossier/layered-architecture.svg" width="100%" alt="Layered NexusTwin architecture: Jira and read-only Rovo through Forge integrations and resolvers, pure graph, risk, simulation, optimization and verification engines, then Mission Control, Forge KVS and explicit human approval."></p>
 
 <p align="center"><sub><a href="docs/assets/dossier/layered-architecture.svg">Open full-size vector diagram</a></sub></p>
 
-### <img src="docs/assets/readme-icons/refresh.svg" width="18" height="18" alt=""> One request, end to end
+### <img src="docs/assets/readme-icons/solid/refresh.svg" width="24" height="24" alt=""> One request, end to end
 
 <p align="center"><img src="docs/assets/dossier/request-sequence.svg" width="100%" alt="NexusTwin request sequence: 14 interactions across User, Mission Control, Forge Resolver, Jira, Core Engines and Forge KVS. Read project context, compute and verify recovery, save a decision; execution requires explicit human confirmation."></p>
 
 <p align="center"><sub><a href="docs/assets/dossier/request-sequence.svg">Open full-size vector sequence diagram</a></sub></p>
 
-### <img src="docs/assets/readme-icons/trust.svg" width="18" height="18" alt=""> Trust boundaries
+### <img src="docs/assets/readme-icons/solid/trust.svg" width="24" height="24" alt=""> Trust boundaries
 
 | Boundary | Rule |
 | --- | --- |
@@ -609,24 +609,24 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 <a id="atlassian-rovo"></a>
 
-## <img src="docs/assets/readme-icons/bot.svg" width="20" height="20" alt=""> Atlassian Rovo
+## <img src="docs/assets/readme-icons/solid/bot.svg" width="28" height="28" alt=""> Atlassian Rovo
 
 **NexusTwin Intelligence** is registered as a native Rovo agent. Its analysis action reads graph context and returns calculated structural risk and scenario evidence. It must distinguish `DEMO` from live project data, disclose incomplete coverage and never approve or execute recovery. The owner confirmed native Rovo operation in the development demo site; independent production acceptance remains unverified.
 
-| <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> The agent does | <img src="docs/assets/readme-icons/ban.svg" width="16" height="16" alt=""> The agent never does |
+| <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> The agent does | <img src="docs/assets/readme-icons/solid/ban.svg" width="22" height="22" alt=""> The agent never does |
 | --- | --- |
 | Read graph context | Approve a recovery |
 | Return calculated structural risk | Execute a recovery |
 | Return scenario evidence | Present demo data as live data |
 | Disclose incomplete coverage | Hide gaps in what it knows |
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-09.svg" width="100%" alt="Chapter 9: Security and evidence"></p>
 
 <a id="security-and-evidence"></a>
 
-## <img src="docs/assets/readme-icons/shield.svg" width="20" height="20" alt=""> Security and evidence
+## <img src="docs/assets/readme-icons/solid/shield.svg" width="28" height="28" alt=""> Security and evidence
 
 | Check | Recorded result | Basis |
 | --- | --- | --- |
@@ -645,7 +645,7 @@ Read [the algorithm notes](docs/ALGORITHMS.md) for equations, complexity, assump
 
 <p align="center"><a href="docs/SECURITY.md">Security model</a> &nbsp;·&nbsp; <a href="docs/TESTING.md">Testing and reproduction</a></p>
 
-### <img src="docs/assets/readme-icons/microscope.svg" width="18" height="18" alt=""> External AI-assisted source verification — 13 December 2026
+### <img src="docs/assets/readme-icons/solid/microscope.svg" width="24" height="24" alt=""> External AI-assisted source verification — 13 December 2026
 
 <p align="center"><a href="docs/INDEPENDENT_VERIFICATION.md"><img src="docs/assets/dossier/independent-verification.svg" width="100%" alt="28 of 28 additional source checks passed: 8 graph, 9 simulation, 11 mocked execution; developer installation verified separately; independent live tenant acceptance pending."></a></p>
 
@@ -653,7 +653,7 @@ A separate AI-assisted review executed the JavaScript source at [9455cb3](https:
 
 <p align="center"><a href="docs/INDEPENDENT_VERIFICATION.md">Full verification record</a> &nbsp;·&nbsp; <a href="tests/independent/source-verification.test.mjs">Reproduction harness</a></p>
 
-### <img src="docs/assets/readme-icons/repeat.svg" width="18" height="18" alt=""> Reproduce the evidence yourself
+### <img src="docs/assets/readme-icons/solid/repeat.svg" width="24" height="24" alt=""> Reproduce the evidence yourself
 
 ```sh
 npm ci
@@ -666,31 +666,31 @@ cd ../.. && forge lint
 
 <a id="honesty-ledger"></a>
 
-## <img src="docs/assets/readme-icons/scale.svg" width="20" height="20" alt=""> Honesty ledger
+## <img src="docs/assets/readme-icons/solid/scale.svg" width="28" height="28" alt=""> Honesty ledger
 
 > [!IMPORTANT]
 > **Trust is the product.** This table keeps every claim tied to what was actually shown.
 
 | Statement | Status |
 | --- | :-: |
-| The unit suite passes (77/77) and CI is green | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Verified |
-| Production v2.1.0 is deployed and eligible for Runs on Atlassian | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Verified by owner's Forge CLI |
-| Live Jira reads and simulations work on the owner's sites | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Confirmed by owner |
-| A live simulation decision can be saved | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Confirmed by owner |
-| Native Rovo works on the development demo site | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> Confirmed by owner |
-| Production distribution link installs NexusTwin and opens the app | <img src="docs/assets/readme-icons/check.svg" width="16" height="16" alt=""> **Passed — verified by developer on iPhone Safari, 13 December 2026 (IST)** |
-| Live recovery tasks can be created in Jira | <img src="docs/assets/readme-icons/pending.svg" width="16" height="16" alt=""> **Not independently verified** |
-| Forecasts match real-world delivery dates | <img src="docs/assets/readme-icons/ban.svg" width="16" height="16" alt=""> **Not claimed** |
-| Failure probabilities are calibrated | <img src="docs/assets/readme-icons/ban.svg" width="16" height="16" alt=""> **Not claimed** |
-| Recovery runs autonomously | <img src="docs/assets/readme-icons/ban.svg" width="16" height="16" alt=""> **Never claimed, and by design impossible** |
+| The unit suite passes (77/77) and CI is green | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Verified |
+| Production v2.1.0 is deployed and eligible for Runs on Atlassian | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Verified by owner's Forge CLI |
+| Live Jira reads and simulations work on the owner's sites | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Confirmed by owner |
+| A live simulation decision can be saved | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Confirmed by owner |
+| Native Rovo works on the development demo site | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> Confirmed by owner |
+| Production distribution link installs NexusTwin and opens the app | <img src="docs/assets/readme-icons/solid/check.svg" width="22" height="22" alt=""> **Passed — verified by developer on iPhone Safari, 13 December 2026 (IST)** |
+| Live recovery tasks can be created in Jira | <img src="docs/assets/readme-icons/solid/pending.svg" width="22" height="22" alt=""> **Not independently verified** |
+| Forecasts match real-world delivery dates | <img src="docs/assets/readme-icons/solid/ban.svg" width="22" height="22" alt=""> **Not claimed** |
+| Failure probabilities are calibrated | <img src="docs/assets/readme-icons/solid/ban.svg" width="22" height="22" alt=""> **Not claimed** |
+| Recovery runs autonomously | <img src="docs/assets/readme-icons/solid/ban.svg" width="22" height="22" alt=""> **Never claimed, and by design impossible** |
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-10.svg" width="100%" alt="Chapter 10: Repository map"></p>
 
 <a id="repository-map"></a>
 
-## <img src="docs/assets/readme-icons/folder.svg" width="20" height="20" alt=""> Repository map
+## <img src="docs/assets/readme-icons/solid/folder.svg" width="28" height="28" alt=""> Repository map
 
 | Location | Responsibility |
 | --- | --- |
@@ -707,7 +707,7 @@ cd ../.. && forge lint
 
 <sub>The legacy `static/hello-world` directory is not the active manifest resource and is excluded from the active frontend audit claim.</sub>
 
-### <img src="docs/assets/readme-icons/books.svg" width="18" height="18" alt=""> Documentation index
+### <img src="docs/assets/readme-icons/solid/books.svg" width="24" height="24" alt=""> Documentation index
 
 | Document | Read it for |
 | --- | --- |
@@ -725,10 +725,10 @@ cd ../.. && forge lint
 
 <a id="troubleshooting-and-faq"></a>
 
-## <img src="docs/assets/readme-icons/stethoscope.svg" width="20" height="20" alt=""> Troubleshooting and FAQ
+## <img src="docs/assets/readme-icons/solid/stethoscope.svg" width="28" height="28" alt=""> Troubleshooting and FAQ
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/lock.svg" width="16" height="16" alt=""> I cannot install the app</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/lock.svg" width="22" height="22" alt=""> I cannot install the app</b></summary>
 
 <br>
 
@@ -737,7 +737,7 @@ The install link requires **site administrator** authorization on the target Jir
 </details>
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/inbox.svg" width="16" height="16" alt=""> The app opens but shows no data</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/inbox.svg" width="22" height="22" alt=""> The app opens but shows no data</b></summary>
 
 <br>
 
@@ -746,7 +746,7 @@ Start with the project key `DEMO` to confirm the app works. For a live project, 
 </details>
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/hash.svg" width="16" height="16" alt=""> The numbers look different from the screenshots</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/hash.svg" width="22" height="22" alt=""> The numbers look different from the screenshots</b></summary>
 
 <br>
 
@@ -755,7 +755,7 @@ The screenshots come from the recording made before the v2.1.0 upgrade. v2.1.0 u
 </details>
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/tools.svg" width="16" height="16" alt=""> <code>forge deploy</code> fails in developer setup</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/tools.svg" width="22" height="22" alt=""> <code>forge deploy</code> fails in developer setup</b></summary>
 
 <br>
 
@@ -764,7 +764,7 @@ Build the frontend first (`npm run build` inside `static/mission-control`), run 
 </details>
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/crystal.svg" width="16" height="16" alt=""> Is this predicting when my project will slip?</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/crystal.svg" width="22" height="22" alt=""> Is this predicting when my project will slip?</b></summary>
 
 <br>
 
@@ -773,7 +773,7 @@ No. It models **what could happen** under stated assumptions. Costs are illustra
 </details>
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/bot.svg" width="16" height="16" alt=""> Can the AI agent change my Jira data?</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/bot.svg" width="22" height="22" alt=""> Can the AI agent change my Jira data?</b></summary>
 
 <br>
 
@@ -782,7 +782,7 @@ No. The Rovo action is read-only and the agent must never approve or execute rec
 </details>
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/network.svg" width="16" height="16" alt=""> Why a graph and not just a report?</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/network.svg" width="22" height="22" alt=""> Why a graph and not just a report?</b></summary>
 
 <br>
 
@@ -791,7 +791,7 @@ Impact travels along dependencies. A graph makes second- and third-order effects
 </details>
 
 <details>
-<summary><b><img src="docs/assets/readme-icons/ban.svg" width="16" height="16" alt=""> Why are rejected options shown?</b></summary>
+<summary><b><img src="docs/assets/readme-icons/solid/ban.svg" width="22" height="22" alt=""> Why are rejected options shown?</b></summary>
 
 <br>
 
@@ -801,7 +801,7 @@ A recommendation is only as credible as the alternatives it beat. Showing infeas
 
 <a id="glossary"></a>
 
-## <img src="docs/assets/readme-icons/book.svg" width="20" height="20" alt=""> Glossary
+## <img src="docs/assets/readme-icons/solid/book.svg" width="28" height="28" alt=""> Glossary
 
 | Term | Plain meaning |
 | --- | --- |
@@ -819,13 +819,13 @@ A recommendation is only as credible as the alternatives it beat. Showing infeas
 | **KVS** | Forge key-value storage, where decisions are saved |
 | **Rovo** | Atlassian's AI platform; NexusTwin ships a native agent for it |
 
-<p align="right"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> back to top</a></p>
 
 <p align="center"><img src="docs/assets/dossier/sec-11.svg" width="100%" alt="Chapter 11: Limitations and credits"></p>
 
 <a id="limitations-and-credits"></a>
 
-## <img src="docs/assets/readme-icons/barrier.svg" width="20" height="20" alt=""> Limitations and credits
+## <img src="docs/assets/readme-icons/solid/barrier.svg" width="28" height="28" alt=""> Limitations and credits
 
 <img src="docs/assets/dossier/note.svg" width="100%" alt="A verified decision is only as strong as the assumptions it was tested against.">
 
@@ -837,4 +837,4 @@ This production-deployed hackathon application uses bounded graph coverage, avai
 
 <p align="center"><sub>Designed and built by <a href="https://github.com/Manu577228"><b>Manu Bharadwaj</b></a> · Atlassian Codegeist 2026</sub></p>
 
-<p align="center"><a href="#top"><img src="docs/assets/readme-icons/arrow-up.svg" width="16" height="16" alt=""> Back to top</a></p>
+<p align="center"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="22" height="22" alt=""> Back to top</a></p>
