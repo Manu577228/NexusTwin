@@ -31,7 +31,7 @@ npm run build
 | contracts | Selected OpenAPI drift cases |
 | model-hardening | Estimate coverage, deterministic equivalent graphs, precision boundaries, replay inputs and legacy strict decisions |
 
-These are unit tests, not browser or live tenant certification. Recorded UI evidence is available in the [README gallery](../PROJECT_GUIDE.md#product-screenshots). Pending independent runtime/connector verification: native Rovo action, Jira issue creation and duplicate protection, persisted history reload, cross-account/tenant access, external installation and post-deployment v2.1.0 live smoke tests.
+These are unit tests, not browser or live tenant certification. Recorded UI evidence is available in the [README gallery](../README.md#product-screenshots). Pending independent runtime/connector verification: native Rovo action, Jira issue creation and duplicate protection, persisted history reload, cross-account/tenant access, external installation and post-deployment v2.1.0 live smoke tests.
 
 ## v2 regression gate
 
